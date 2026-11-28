@@ -1,0 +1,33 @@
+name: win5 collect (過去のWIN5の対象レースと払戻を集める)
+
+# 2026-11-29 ご主人様「2年くらい遡って検証出来る？」→「良いよ！」→「執事君が出来ないの？」(追加を執事に依頼)
+# 紙上の検証・研究用。netkeiba の WIN5 ページを1.2秒に1回のゆっくりした間隔で読む。保存済みの日は飛ばす。毎週月曜の朝に週末の分を足す。
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        default: "2024-11-01"
+      end:
+        default: "2026-12-31"
+  schedule:
+    - cron: "23 1 * * 1"   # 月曜 10:23 JST
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: python (システムのPythonを使う)
+        run: python3 -m venv "$HOME/venv" && echo "$HOME/venv/bin" >> "$GITHUB_PATH"
+      - run: pip install requests
+      - run: python -m src.tools.win5_collect --start "${{ inputs.start || '2024-11-01' }}" --end "${{ inputs.end || '2026-12-31' }}" --max-minutes 100
+      - name: save
+        if: always()
+        run: |
+          git config user.name "predictor-bot"
+          git config user.email "bot@example.com"
+          git add keiba/win5
+          git commit -q -m "chore: win5 data" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push -q && exit 0; sleep $((i*5)); done
+          exit 1
