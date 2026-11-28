@@ -33,7 +33,26 @@ function formText(pl) {
   return `<span class="nw">本線 <b>${esc(ls[0].form)}</b></span>${ls.length > 1 ? `　押さえ ${ls.slice(1).map((l) => `<span class="nw">${esc(l.form)}</span>`).join("・")}` : ""}`;   // 【2026-11-15】買い目の途中で折り返さない
 }
 const planHit = (race, key) => (race.result ? (race.result.plans || {})[key] : null);
-const grade = (g) => (g && g !== "一般" ? `<span class="grade ${esc(g)}">${esc(g)}</span>` : "");
+// 【2026-11-27】グレードのマーク(公式サイトと同じ形と色。SG・PG1はひし形、G1〜G3・一般は四角)
+const GRADE_MARK = { SG: ["SG", "dia", "sg"], PG1: ["G1", "dia", "g1"], G1: ["G1", "sq", "g1"], G2: ["G2", "sq", "g2"], G3: ["G3", "sq", "g3"], "一般": ["一般", "sq", "ip"] };
+// 11/27までの日は、グレードを読み違えて全部「一般」で記録しているので出さない(ユーザー決定 2026-11-28)
+const GRADE_FROM = "20261128";
+const grade = (g, d) => { if (d && String(d) < GRADE_FROM) return ""; const m = GRADE_MARK[g]; return m ? `<span class="gmark ${m[1]} ${m[2]}" title="${esc(g)}">${m[0]}</span>` : ""; };
+// 【2026-11-28】会場の札(種類・時間帯)。marks = {time: morning|day|nighter|midnight, kinds: [lady, rookie, master]}。無い日は出さない
+const SVG_ICON = {
+  morning: '<path d="M3 17h18M7 17a5 5 0 0 1 10 0M12 5v3M5.6 9.6l1.8 1.8M18.4 9.6l-1.8 1.8M8 21h8"/>',
+  day: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+  nighter: '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',
+  midnight: '<path d="M17 15.5A7 7 0 1 1 8.5 5a5.5 5.5 0 0 0 8.5 10.5z"/><path d="M18 3l.7 1.6 1.6.7-1.6.7L18 7.6l-.7-1.6-1.6-.7 1.6-.7z"/>',
+};
+const TIME_NAME = { morning: "モーニング", day: "デイ", nighter: "ナイター", midnight: "ミッドナイト" };
+const KIND_NAME = { lady: "女子", rookie: "ルーキー", master: "マスター" };
+const raceMarks = (m) => {
+  if (!m || !m.time) return "";
+  const t = TIME_NAME[m.time] ? `<span class="rmark t-${m.time}"><svg viewBox="0 0 24 24" aria-hidden="true">${SVG_ICON[m.time]}</svg>${TIME_NAME[m.time]}</span>` : "";
+  const k = (m.kinds || []).filter((x) => KIND_NAME[x]).map((x) => `<span class="rmark k-${x}">${KIND_NAME[x]}</span>`).join("");
+  return `<div class="rmarks">${t}${k}</div>`;
+};
 const hhmm = (iso) => (iso ? iso.slice(11, 16) : "-");
 
 function resultBadge(race) {
