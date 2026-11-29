@@ -176,11 +176,8 @@ def main():
     except Exception as e:
         print(f"組み合わせ計算の失敗: {e}")
     print(msg)
-    try:
-        from src.notify.notifier import notify_discord
-        notify_discord(msg)
-    except Exception as e:
-        print(f"通知失敗: {e}")
+    # 2026-11-30 ご主人様「この報告は、もう必要無いよ！」→ Discordへの通知は止める。
+    # 採点と tanfuku_eval.csv への記録は続ける(ログには出る)。
 
 
 if __name__ == "__main__":
