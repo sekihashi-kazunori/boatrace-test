@@ -1,7 +1,24 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": null,
+ "pending": {
+  "stadium_code": "07",
+  "race_number": 7,
+  "name": "蒲郡",
+  "alloc": [
+   [
+    "1-2-4",
+    5000
+   ],
+   [
+    "1-4-2",
+    5000
+   ]
+  ],
+  "stake": 10000,
+  "chain_races": [],
+  "date": "2026-11-29"
+ },
  "log": [
   {
    "result": "失敗",
