@@ -25,8 +25,11 @@ GOAL = 2  # 2連チャン
 KORO = {"dir": DIR, "start": START, "goal": GOAL, "label": "コロガシ(練習)", "bt": "v_koro"}
 # 2026-11-27夜 ご主人様「3連ちゃんはS評価のみでやるように！」: 夢コロガシは1戦目だけでなく2戦目・3戦目も自信Sのレースだけで買う
 # (当たった払戻は、次の自信Sのレースまで持ち越す。その日に無ければ翌日の自信Sへ)
+# 2026-11-29 ご主人様「3連目のレースはオッズ低くても良いから的中しなさい🎯」(100万でなくて良い):
+# 夢コロガシの3戦目(最後のレース)だけは、3連単2点ではなく、同じ3艇の3連複1点に払戻の全額を賭ける。
+# 11/21〜29の自信Sのコロガシ37Rで 3連単2点の的中18R(49%) / 同じ3艇の3連複1点 22R(59%)。3連複は平均2.2倍と低いが、1点なのでトリガミは無い
 YUME = {"dir": os.path.join("plans", "korogashi_yume"), "start": 10000, "goal": 3, "label": "夢コロガシ", "bt": "v_koro3",
-        "s_only": True}
+        "s_only": True, "trio_last": True}
 
 
 def _path(d: date, cfg: dict | None = None) -> str:
@@ -77,12 +80,35 @@ def resolve(d: date, st: dict, cfg: dict | None = None) -> tuple[bool, str]:
         return True, ""
     from src.tools.day_trend import result
     rd = date.fromisoformat(pend["date"]) if pend.get("date") else d
-    r = result(pend["stadium_code"], int(pend["race_number"]), rd)
-    if not r:
-        return False, ""
-    tri, pay = r
-    back = sum(a * pay // 100 for c, a in pend["alloc"] if c == tri)
     name = f"{pend['name']}{pend['race_number']}R"
+    if any("=" in c for c, _a in pend["alloc"]):
+        # 2026-11-29: 3連複(夢コロガシ3戦目)は公式の結果ページで3連複の払戻・返還・中止まで見て精算する
+        from src.results.fetch_results import RaceCancelledError, fetch_race_result
+        from src.results.refund import is_refund
+        try:
+            rr = fetch_race_result(rd, pend["stadium_code"], int(pend["race_number"]))
+        except RaceCancelledError:
+            rr = None
+        except Exception:
+            return False, ""
+        if rr is not None and not rr.trio_payout and not rr.refund_boats:
+            return False, ""  # 3連複の払戻がまだ読めない
+        refund = rr is None or any(is_refund(c, rr.refund_boats) for c, _a in pend["alloc"])
+        if refund:
+            # 中止・返還: 掛け金がそのまま戻る。連チャンは進めず、同じ金額で次の自信Sにもう一度挑む
+            st["pending"] = None  # bank は賭ける前のまま(賭けた時に減らしていない)
+            return True, f"🎲 {lab} {name} 返還(中止・欠場)。{pend['stake']:,}円が戻ったので、次の自信Sでもう一度{st['chain'] + 1}戦目"
+        tri = rr.finish_order
+        back = sum(a * rr.trio_payout // 100 for c, a in pend["alloc"]
+                   if "=" in c and sorted(c.split("=")) == sorted(tri.split("-")))
+        back += sum(a * rr.trifecta_payout // 100 for c, a in pend["alloc"] if c == tri)
+        pay = rr.trio_payout or rr.trifecta_payout
+    else:
+        r = result(pend["stadium_code"], int(pend["race_number"]), rd)
+        if not r:
+            return False, ""
+        tri, pay = r
+        back = sum(a * pay // 100 for c, a in pend["alloc"] if c == tri)
     if back:
         st["chain"] += 1
         st["bank"] = back

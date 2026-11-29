@@ -1164,12 +1164,16 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
         bank = int(st["bank"])
         # 2026-11-15 本予想と同じく、安い目に厚く・高い目は薄く
         alloc = ai3.allocate_even(picks, odds_s, total=bank // 100 * 100)
+        # 2026-11-29 ご主人様「3連目のレースはオッズ低くても良いから的中しなさい🎯」:
+        # 夢コロガシの最後のレースは、同じ3艇の3連複1点に全額(3連単2点より当たりやすい。src/tools/korogashi.py の YUME)
+        if cfg.get("trio_last") and int(st.get("chain", 0)) == goal - 1:
+            alloc = [("=".join(sorted(picks[0][0].split("-"))), bank // 100 * 100)]
         tickets, lines = [], []
         for c, a in alloc:
             o = odds_s.get(c)
             tickets.append(BetTicket(race_date=str(target_date), session=session_name, stadium_code=stadium_code,
                                      race_number=race_number, combination=c, amount=a, bet_type=cfg["bt"], odds=o))
-            lines.append(f"・{c} {a:,}円" + (f"({o}倍)" if o else ""))
+            lines.append(("・3連複 " if "=" in c else "・") + f"{c} {a:,}円" + (f"({o}倍)" if o else ""))
         save_bet_tickets(state, tickets)
         stake = sum(a for _c, a in alloc)
         st["pending"] = {"stadium_code": stadium_code, "race_number": int(race_number), "name": stadium_name,
