@@ -1,24 +1,7 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": {
-  "stadium_code": "24",
-  "race_number": 10,
-  "name": "大村",
-  "alloc": [
-   [
-    "1-4-2",
-    6100
-   ],
-   [
-    "1-2-4",
-    3900
-   ]
-  ],
-  "stake": 10000,
-  "chain_races": [],
-  "date": "2026-11-29"
- },
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -47,6 +30,13 @@
    "result": "失敗",
    "races": [
     "若松8R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "大村10R"
    ],
    "final": 0
   }
