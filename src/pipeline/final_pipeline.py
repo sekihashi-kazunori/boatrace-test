@@ -1162,12 +1162,8 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
             K.save(target_date, st, cfg)  # 1戦目が外れた後は、次の自信Sまで待つ
             return
         bank = int(st["bank"])
-        # 2026-11-29 ご主人様「夢のコロガシ3連目は慎重に頼むよ！」: 最後のレースは払戻の半分を手元に残し、半分で勝負
-        kept = 0
-        if cfg.get("keep_last") and int(st.get("chain", 0)) == goal - 1:
-            kept = bank - int(bank * (1 - float(cfg["keep_last"]))) // 100 * 100
         # 2026-11-15 本予想と同じく、安い目に厚く・高い目は薄く
-        alloc = ai3.allocate_even(picks, odds_s, total=(bank - kept) // 100 * 100)
+        alloc = ai3.allocate_even(picks, odds_s, total=bank // 100 * 100)
         tickets, lines = [], []
         for c, a in alloc:
             o = odds_s.get(c)
@@ -1178,11 +1174,11 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
         stake = sum(a for _c, a in alloc)
         st["pending"] = {"stadium_code": stadium_code, "race_number": int(race_number), "name": stadium_name,
                          "alloc": alloc, "stake": stake, "chain_races": st.get("chain_races", []),
-                         "date": str(target_date), "kept": kept}
+                         "date": str(target_date)}
         K.save(target_date, st, cfg)
         n = st["chain"] + 1
         msg = (f"🎲 **{lab}({n}戦目)** {stadium_name}{race_number}R" + (f"(締切{deadline})" if deadline else "")
-               + f"  元手{stake:,}円" + (f"(慎重に半分勝負・{kept:,}円は手元に確保)" if kept else "") + "\n" + "\n".join(lines)
+               + f"  元手{stake:,}円\n" + "\n".join(lines)
                + (f"\n※{n}戦目。当たれば{goal}連チャン成功！" if n >= goal
                   else f"\n※{n}戦目。当たったら払戻を全部、次の" + ("自信Sのレース" if cfg.get("s_only") else "本予想レース") + f"へ({goal}連チャンが目標)"))
         print(msg)

@@ -25,11 +25,8 @@ GOAL = 2  # 2連チャン
 KORO = {"dir": DIR, "start": START, "goal": GOAL, "label": "コロガシ(練習)", "bt": "v_koro"}
 # 2026-11-27夜 ご主人様「3連ちゃんはS評価のみでやるように！」: 夢コロガシは1戦目だけでなく2戦目・3戦目も自信Sのレースだけで買う
 # (当たった払戻は、次の自信Sのレースまで持ち越す。その日に無ければ翌日の自信Sへ)
-# 2026-11-29 ご主人様「夢のコロガシ3連目は慎重に頼むよ！」「自信持って慎重にやりなよ！」(11/29 徳山1R→唐津2Rで2連勝・85,070円):
-# 3戦目(最後のレース)は払戻の半分を手元に残し、残り半分で勝負する。外れても半分は残る(final に入れる)。
-# 11/21〜29の自信Sのコロガシ38Rで3連単2点の的中は18R(47%)。全額だと半分以上の確率で全部なくなるため
 YUME = {"dir": os.path.join("plans", "korogashi_yume"), "start": 10000, "goal": 3, "label": "夢コロガシ", "bt": "v_koro3",
-        "s_only": True, "keep_last": 0.5}
+        "s_only": True}
 
 
 def _path(d: date, cfg: dict | None = None) -> str:
@@ -85,26 +82,21 @@ def resolve(d: date, st: dict, cfg: dict | None = None) -> tuple[bool, str]:
         return False, ""
     tri, pay = r
     back = sum(a * pay // 100 for c, a in pend["alloc"] if c == tri)
-    kept = int(pend.get("kept", 0))  # 2026-11-29: 夢コロガシ3戦目で手元に残した分
     name = f"{pend['name']}{pend['race_number']}R"
     if back:
         st["chain"] += 1
-        st["bank"] = back + kept
+        st["bank"] = back
         msg = f"🎲 {lab} {name} ◎的中 {tri}({pay:,}円) → {pend['stake']:,}円が{back:,}円に！ {st['chain']}連チャン"
-        if kept:
-            msg += f"(手元に残した{kept:,}円と合わせて{back + kept:,}円)"
         if st["chain"] >= goal:
-            st["log"].append({"result": "成功", "races": pend.get("chain_races", []) + [name], "final": back + kept})
-            msg += f"\n🎉 {goal}連チャン成功！ {start:,}円 → {back + kept:,}円。次は{start:,}円からやり直し"
+            st["log"].append({"result": "成功", "races": pend.get("chain_races", []) + [name], "final": back})
+            msg += f"\n🎉 {goal}連チャン成功！ {start:,}円 → {back:,}円。次は{start:,}円からやり直し"
             st["bank"], st["chain"] = start, 0
             st["chain_races"] = []
         else:
             st["chain_races"] = pend.get("chain_races", []) + [name]
     else:
-        st["log"].append({"result": "失敗", "races": pend.get("chain_races", []) + [name], "final": kept})
+        st["log"].append({"result": "失敗", "races": pend.get("chain_races", []) + [name], "final": 0})
         msg = f"🎲 {lab} {name} ×外れ(結果{tri})。{st['chain']}連チャンで終了、次は{start:,}円から"
-        if kept:
-            msg += f"(手元に残した{kept:,}円は確保)"
         st["bank"], st["chain"] = start, 0
         st["chain_races"] = []
     st["pending"] = None
