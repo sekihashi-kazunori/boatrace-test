@@ -743,6 +743,55 @@ def _run_sel(state, target_date, session_name, stadium_code, race_number, odds_m
             print(f"執事の采配 {bt} の保存失敗: {e}")
 
 
+# 2026-11-30 ご主人様「この人は良いね！」「良いよ！」: さん吉さん(元手3,000円競艇)の型を紙上で記録する(v_sankichi・集計外)。
+# さん吉さんは 1号艇の頭を固定し、2着3着を3艇で広く(1-235-235)取りつつ、本線の裏表だけ厚く買う(1-3-2に1,500円など)。
+# 当たる配当は6〜28倍が多く、執事の「堅いが安い」レースとは選び方が違う。
+#  買い方: 頭1号艇固定。2着3着は執事の上位3艇の6点。本線の裏表2点に各300円、残り4点に各100円(計1,000円)
+#  選び方: 1号艇の1着確率が SANKICHI_P1 以上 かつ 6点の期待値(確率×締切前オッズ×金額の合計÷1,000円)が SANKICHI_EV 以上
+# 2026年5〜10月 約2.7万Rの試算(オッズは最終オッズなので甘め): 全レースで買うと81.6%。
+#  1着確率50%以上×期待値1.0以上 → 1日約13R・的中32%・99% / 70%以上×0.9以上 → 1日約5R・的中44%・107%。
+#  まずは広い方(50%・1.0)で記録し、毎晩の答え合わせで確率・期待値の帯ごとに確かめて絞る
+SANKICHI_P1 = 0.5
+SANKICHI_EV = 1.0
+
+
+def _run_sankichi(state, target_date, session_name, stadium_code, race_number, rows, weather, odds_s, odds_map,
+                  stadium_name="") -> None:
+    try:
+        import itertools as _it
+        from src.models import ai3
+        if not odds_s:
+            return
+        pp = ai3.probs(rows, int(stadium_code), int(race_number), (weather or {}).get("wind"),
+                       (weather or {}).get("wave")) or {}
+        if not pp:
+            return
+        p1 = sum(v for k, v in pp.items() if k.startswith("1-"))
+        if p1 < SANKICHI_P1:
+            return
+        best = max(_it.combinations("23456", 3),
+                   key=lambda t: sum(pp.get(f"1-{x}-{y}", 0) for x, y in _it.permutations(t, 2)))
+        a, b = max(_it.combinations(best, 2),
+                   key=lambda t: pp.get(f"1-{t[0]}-{t[1]}", 0) + pp.get(f"1-{t[1]}-{t[0]}", 0))
+        c = next(x for x in best if x not in (a, b))
+        plan = [(f"1-{a}-{b}", 300), (f"1-{b}-{a}", 300), (f"1-{a}-{c}", 100), (f"1-{b}-{c}", 100),
+                (f"1-{c}-{a}", 100), (f"1-{c}-{b}", 100)]
+        if any(not odds_s.get(cb) for cb, _s in plan):
+            return
+        ev = sum(pp.get(cb, 0) * odds_s[cb] * s for cb, s in plan) / 1000
+        if ev < SANKICHI_EV:
+            print(f"さん吉型 {stadium_name}{race_number}R: 見送り(1着確率{p1 * 100:.0f}% 期待値{ev:.2f})")
+            return
+        save_bet_tickets(state, [BetTicket(race_date=str(target_date), session=session_name, stadium_code=stadium_code,
+                                           race_number=race_number, combination=cb, amount=s, bet_type="v_sankichi",
+                                           odds=(odds_map or {}).get(tuple(map(int, cb.split("-")))))
+                                 for cb, s in plan])
+        print(f"さん吉型 {stadium_name}{race_number}R: 1着確率{p1 * 100:.0f}% 期待値{ev:.2f} "
+              + " ".join(f"{cb} {s}円" for cb, s in plan))
+    except Exception as e:
+        print(f"さん吉型の記録失敗 {race_number}R: {e}")
+
+
 # 2026-11-06 ご主人様OK: 1-456-456 の新システム。会場×級×R帯を掘り下げ、前後の期間で両方100%超え(128% / 124%)。
 # 江戸川・児島・津・尼崎・宮島・戸田 × 1号艇B級 × 9〜12R → 1-456-456 6点×100円。
 BOX1456_RULES = [("v_1456b", "江戸川児島津尼崎宮島戸田×1号艇B級×9〜12R 1-456-456")]
@@ -871,6 +920,8 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         top6, tier, ana = res
         print(f"執事の本予想 {stadium_name}{race_number}R: 一番の買い目{top6[0][0]} 確率{top6[0][1] * 100:.1f}% 級{tier} 本予想レース{force}")
         _save_tier(target_date, stadium_code, race_number, tier, top6[0][0], top6[0][1])
+        _run_sankichi(state, target_date, session_name, stadium_code, race_number, rows, weather, odds_s, odds_map,
+                      stadium_name)
         _run_kaigi(state, target_date, session_name, stadium_code, race_number, odds_map, top6, stadium_name)
         if not tier and not force:
             return
