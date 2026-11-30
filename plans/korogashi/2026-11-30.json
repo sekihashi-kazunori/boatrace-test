@@ -1,24 +1,7 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": {
-  "stadium_code": "07",
-  "race_number": 10,
-  "name": "蒲郡",
-  "alloc": [
-   [
-    "1-2-4",
-    7800
-   ],
-   [
-    "1-4-2",
-    2200
-   ]
-  ],
-  "stake": 10000,
-  "chain_races": [],
-  "date": "2026-11-30"
- },
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -42,6 +25,13 @@
     "丸亀8R"
    ],
    "final": 80520
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "蒲郡10R"
+   ],
+   "final": 0
   }
  ],
  "chain_races": []
