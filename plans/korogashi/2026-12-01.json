@@ -1,28 +1,16 @@
 {
- "bank": 24700,
- "chain": 1,
- "pending": {
-  "stadium_code": "20",
-  "race_number": 5,
-  "name": "若松",
-  "alloc": [
-   [
-    "1-2-4",
-    17400
+ "bank": 10000,
+ "chain": 0,
+ "pending": null,
+ "log": [
+  {
+   "result": "失敗",
+   "races": [
+    "尼崎12R",
+    "若松5R"
    ],
-   [
-    "1-4-2",
-    7300
-   ]
-  ],
-  "stake": 24700,
-  "chain_races": [
-   "尼崎12R"
-  ],
-  "date": "2026-12-01"
- },
- "log": [],
- "chain_races": [
-  "尼崎12R"
- ]
+   "final": 0
+  }
+ ],
+ "chain_races": []
 }
