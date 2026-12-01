@@ -1,22 +1,24 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 23400,
+ "chain": 1,
  "pending": {
-  "stadium_code": "07",
-  "race_number": 11,
-  "name": "蒲郡",
+  "stadium_code": "12",
+  "race_number": 12,
+  "name": "住之江",
   "alloc": [
    [
     "1-2-3",
-    5500
+    16800
    ],
    [
     "1-3-2",
-    4500
+    6600
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 23400,
+  "chain_races": [
+   "蒲郡11R"
+  ],
   "date": "2026-12-01"
  },
  "log": [
@@ -29,5 +31,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "蒲郡11R"
+ ]
 }
