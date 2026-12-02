@@ -920,6 +920,8 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         top6, tier, ana = res
         print(f"執事の本予想 {stadium_name}{race_number}R: 一番の買い目{top6[0][0]} 確率{top6[0][1] * 100:.1f}% 級{tier} 本予想レース{force}")
         _save_tier(target_date, stadium_code, race_number, tier, top6[0][0], top6[0][1])
+        hon = _run_hit(state, target_date, session_name, stadium_code, race_number, rows, weather, odds_s, odds_map,
+                       stadium_name)
         _run_sankichi(state, target_date, session_name, stadium_code, race_number, rows, weather, odds_s, odds_map,
                       stadium_name)
         _run_kaigi(state, target_date, session_name, stadium_code, race_number, odds_map, top6, stadium_name)
@@ -1120,6 +1122,10 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         # 2026-11-08 ご主人様指示: 「AI」と呼ばない。執事が責任を持って出す予想として、根拠(レースの中身)も添える
         why = ai3.reasons(rows, [c for c, _p in top6], (weather or {}).get("wind"))
         lab = {"S": "自信S", "A": "自信A", "B": "自信B"}.get(tier, "本命レース") + ("・👩レディース" if ladies else "")
+        if hon is not None:  # 2026-12-02夜: 似たレースの本命率(src/tools/similar_races.py)
+            lab += (f"・🎯的中率重視(似たレースの本命率{hon * 100:.0f}%)" if hon >= HIT_HON
+                    else f"・⚠️荒れ注意(似たレースの本命率{hon * 100:.0f}%)" if hon < 0.2
+                    else f"・似たレースの本命率{hon * 100:.0f}%")
         lines = [("・逆転の穴 " if c == ana2 else "・4号艇2着の押さえ " if c == yon else "・万舟の押さえ " if c == man else "・穴 " if ana and c == ana[0] else "・鉄板 ") + x
                  for (c, _p), x in zip(picks, lines)]
         _save_tier(target_date, stadium_code, race_number, tier, top6[0][0], top6[0][1], main=True)
@@ -1142,9 +1148,63 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         # 2026-11-25 ご主人様「10000円を3回コロガシ」「やってみるか！」: 夢コロガシ(10,000円・3連チャン目標)も同じレースで
         from src.tools.korogashi import YUME
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
-                  ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=YUME)
+                  ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=YUME, hon=hon)
     except Exception as e:
         print(f"執事の本予想の失敗 {race_number}R: {e}")
+
+
+# 2026-12-02夜 ご主人様「的中率が高いアプリを作りたかった！」→ 執事の提案に「良いよ！」:
+# 執事が読んだ全レースで「似たレースの本命率」(src/tools/similar_races.py、claude.ai の似たレース検索アプリと同じ計算)を出し、
+#  ・plans/honmei/日付.csv に残す(毎晩の答え合わせで帯ごとの的中率を測る)
+#  ・本命率 HIT_HON 以上のレースは「🎯的中率重視」として、執事の確率で一番来そうな3連複2点を各100円(v_hit・紙上)
+#  ・本予想の通知に本命率を添える。夢コロガシの3戦目は本命率 YUME_LAST_HON 以上の自信Sだけ(_run_koro)
+# 2026年6〜10月の2.2万R(人気上位の目): 本命率50%以上で3連複2点54%・60%以上59%(全レース43%)。回収率はどの帯でも約76〜81%
+HIT_HON = 0.5
+YUME_LAST_HON = 0.4
+HIT_RULES = [("v_hit", "🎯的中率重視(似たレースの本命率50%以上・執事の3連複2点・各100円)")]
+
+
+def _run_hit(state, target_date, session_name, stadium_code, race_number, rows, weather, odds_s, odds_map,
+             stadium_name=""):
+    hon = None
+    try:
+        from src.tools.similar_races import honmei_rate
+        hon = honmei_rate(odds_s)
+        if hon is None:
+            return None
+        import csv as _csv
+        d = os.path.join("plans", "honmei")
+        os.makedirs(d, exist_ok=True)
+        p = os.path.join(d, f"{target_date}.csv")
+        new = not os.path.exists(p)
+        with open(p, "a", encoding="utf-8", newline="") as f:
+            w = _csv.writer(f)
+            if new:
+                w.writerow(["stadium_code", "race_number", "honmei", "updated"])
+            w.writerow([str(stadium_code).zfill(2), int(race_number), f"{hon:.3f}",
+                        datetime.now(JST).strftime("%H:%M:%S")])
+        print(f"似たレース {stadium_name}{race_number}R: 本命率{hon * 100:.0f}%")
+        if hon < HIT_HON:
+            return hon
+        import itertools as _it
+        from src.models import ai3
+        pp = ai3.probs(rows, int(stadium_code), int(race_number), (weather or {}).get("wind"),
+                       (weather or {}).get("wave")) or {}
+        if not pp:
+            return hon
+        tp = {}
+        for k, v in pp.items():
+            t = "=".join(sorted(k.split("-")))
+            tp[t] = tp.get(t, 0) + v
+        best = sorted(tp, key=lambda t: -tp[t])[:2]
+        save_bet_tickets(state, [BetTicket(race_date=str(target_date), session=session_name, stadium_code=stadium_code,
+                                           race_number=race_number, combination=t, amount=100, bet_type="v_hit",
+                                           odds=None) for t in best])
+        print(f"🎯的中率重視 {stadium_name}{race_number}R: 本命率{hon * 100:.0f}% 3連複 "
+              + " / ".join(f"{t}({tp[t] * 100:.0f}%)" for t in best))
+    except Exception as e:
+        print(f"的中率重視の記録失敗 {race_number}R: {e}")
+    return hon
 
 
 # 2026-11-27夜 ご主人様「良いよ！」: 自信S/A/Bがどこにも残らず、自信別の的中率が測れなかった(朝・昼のログにも出ない)。
@@ -1181,7 +1241,7 @@ KORO_RULES = [("v_koro", "コロガシ練習(10,000円から・1戦目は自信S
 
 
 def _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name, ana,
-              deadline=None, is_s=True, cfg=None) -> None:
+              deadline=None, is_s=True, cfg=None, hon=None) -> None:
     try:
         from src.models import ai3
         from src.tools import korogashi as K
@@ -1211,6 +1271,15 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
             return
         if not is_s and int(st.get("chain", 0)) == 0:
             K.save(target_date, st, cfg)  # 1戦目が外れた後は、次の自信Sまで待つ
+            return
+        # 2026-12-02夜 ご主人様「的中率が高いアプリを作りたかった！」「良いよ！」: 夢コロガシの3戦目(最後)は、
+        # 自信Sでも「似たレースの本命率」(src/tools/similar_races.py)が YUME_LAST_HON 未満なら買わず、次の自信Sへ持ち越す。
+        # 11/28〜12/2の自信Sの本予想: 本命率40%以上 9Rで3連複6本(67%) / 40%未満 5Rで1本(数は少ない)
+        if (cfg.get("trio_last") and int(st.get("chain", 0)) == goal - 1 and hon is not None
+                and hon < YUME_LAST_HON):
+            K.save(target_date, st, cfg)
+            print(f"{lab}: {stadium_name}{race_number}R は似たレースの本命率{hon * 100:.0f}%で荒れやすいので、"
+                  f"3戦目は見送り(払戻{int(st['bank']):,}円は次の自信Sへ)")
             return
         bank = int(st["bank"])
         # 2026-11-15 本予想と同じく、安い目に厚く・高い目は薄く
