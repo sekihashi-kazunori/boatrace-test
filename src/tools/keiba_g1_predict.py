@@ -19,6 +19,7 @@ F_POS = {'F': .321, 'M': .122, 'B': .118}                     # 近走の4角位
 F_AGE = {3: .278, 7: .107}                                    # 3歳 27.8%(roman_keiba)、7歳以上 3/28(lu_keiba)
 F_REP = .44                                                   # このレースで3着内の経験あり(18頭中8頭)
 F_WAKU = {1: .246, 2: .246, 3: .246, 6: .136, 7: .136, 8: .136}  # 1-3枠 / 6-8枠(枠順確定後)
+BLOOD = {10: 1.06, 9: 1.03, 8: 1.0, 7: .97, 6: .94}   # 血統の点数(水上学さん、10点満点)。検証前なので小さく
 TRAIN = {'S': 1.15, 'A+': 1.10, 'A': 1.06, 'B': 1.0, 'C': .93, 'D': .87}
 
 def factors(h, waku=None):
@@ -34,6 +35,7 @@ def factors(h, waku=None):
     m = 1.0
     for k, v in out.items(): m *= v ** ALPHA
     tm = (sum(tr)/len(tr)) if tr else 1.0
+    if h.get('blood'): tm *= BLOOD.get(int(h['blood']), 1.0)
     return m * tm, out, tm
 
 
@@ -83,7 +85,7 @@ def main():
     print('| 馬 | 単勝 | オッズだけの3着内 | 執事の勝率 | 執事の3着内 | 倍率 | 効いた材料 |'); print('|---|---|---|---|---|---|---|')
     for i in sorted(range(len(H)), key=lambda i: -top3.get(i, 0)):
         f, tm = detail[i]
-        mat = ' '.join(f'{k}{v**ALPHA:.2f}' for k, v in f.items()) + (f' 調教{tm:.2f}' if tm != 1 else '')
+        mat = ' '.join(f'{k}{v**ALPHA:.2f}' for k, v in f.items()) + (f' 調教・血統{tm:.2f}' if tm != 1 else '')
         print(f'| {names[i]} | {H[i][a.odds]} | {bt[i]*100:.1f}% | {win.get(i,0)*100:.1f}% | {top3.get(i,0)*100:.1f}% | ×{mult[i]:.2f} | {mat} |')
     print('\n## 3連複 上位(見込み配当は市場のハービル式×0.75)')
     rows = []
