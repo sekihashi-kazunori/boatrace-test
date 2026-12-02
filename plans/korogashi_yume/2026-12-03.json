@@ -1,0 +1,12 @@
+{
+ "bank": 57720,
+ "chain": 2,
+ "pending": null,
+ "log": [],
+ "chain_races": [
+  "尼崎12R",
+  "蒲郡11R"
+ ],
+ "carried_from": "2026-12-02",
+ "carried_chain": 2
+}
