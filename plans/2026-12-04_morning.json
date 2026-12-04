@@ -1,28 +1,10 @@
 [
  {
-  "stadium_code": "21",
-  "race_number": 6,
-  "stadium_name": "芦屋",
-  "deadline": "11:02",
-  "score": 0.3711,
-  "main": false,
-  "gen": true
- },
- {
   "stadium_code": "23",
   "race_number": 1,
   "stadium_name": "唐津",
   "deadline": "08:35",
-  "score": 0.3344,
-  "main": false,
-  "gen": true
- },
- {
-  "stadium_code": "21",
-  "race_number": 8,
-  "stadium_name": "芦屋",
-  "deadline": "12:01",
-  "score": 0.2601,
+  "score": 0.3584,
   "main": false,
   "gen": true
  },
@@ -31,43 +13,169 @@
   "race_number": 1,
   "stadium_name": "芦屋",
   "deadline": "08:47",
-  "score": 0.2473,
+  "score": 0.3273,
   "main": false,
   "gen": true
  },
  {
   "stadium_code": "21",
-  "race_number": 3,
+  "race_number": 8,
   "stadium_name": "芦屋",
-  "deadline": "09:39",
-  "score": 0.2254,
+  "deadline": "12:01",
+  "score": 0.3022,
   "main": false,
   "gen": true
+ },
+ {
+  "stadium_code": "23",
+  "race_number": 3,
+  "stadium_name": "唐津",
+  "deadline": "09:27",
+  "score": 0.2822,
+  "main": false,
+  "gen": true
+ },
+ {
+  "stadium_code": "23",
+  "race_number": 10,
+  "stadium_name": "唐津",
+  "deadline": "12:58",
+  "score": 0.2754,
+  "main": false,
+  "gen": true
+ },
+ {
+  "stadium_code": "21",
+  "race_number": 2,
+  "stadium_name": "芦屋",
+  "deadline": "09:13",
+  "score": 0.2744,
+  "main": false,
+  "gen": true
+ },
+ {
+  "stadium_code": "21",
+  "race_number": 10,
+  "stadium_name": "芦屋",
+  "deadline": "13:02",
+  "score": 0.2699,
+  "main": false,
+  "gen": true
+ },
+ {
+  "stadium_code": "21",
+  "race_number": 6,
+  "stadium_name": "芦屋",
+  "deadline": "11:02",
+  "score": 0.2535,
+  "main": false,
+  "gen": false
  },
  {
   "stadium_code": "21",
   "race_number": 5,
   "stadium_name": "芦屋",
   "deadline": "10:33",
-  "score": 0.199,
+  "score": 0.2473,
   "main": false,
-  "gen": true
+  "gen": false
+ },
+ {
+  "stadium_code": "23",
+  "race_number": 7,
+  "stadium_name": "唐津",
+  "deadline": "11:21",
+  "score": 0.2463,
+  "main": false,
+  "gen": false
  },
  {
   "stadium_code": "21",
-  "race_number": 7,
+  "race_number": 3,
   "stadium_name": "芦屋",
-  "deadline": "11:32",
-  "score": 0.0738,
+  "deadline": "09:39",
+  "score": 0.2429,
   "main": false,
-  "gen": true
+  "gen": false
+ },
+ {
+  "stadium_code": "23",
+  "race_number": 6,
+  "stadium_name": "唐津",
+  "deadline": "10:52",
+  "score": 0.2387,
+  "main": false,
+  "gen": false
  },
  {
   "stadium_code": "21",
   "race_number": 4,
   "stadium_name": "芦屋",
   "deadline": "10:05",
-  "score": 0.0449,
+  "score": 0.2382,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "23",
+  "race_number": 8,
+  "stadium_name": "唐津",
+  "deadline": "11:50",
+  "score": 0.2285,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "23",
+  "race_number": 5,
+  "stadium_name": "唐津",
+  "deadline": "10:23",
+  "score": 0.2226,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "23",
+  "race_number": 4,
+  "stadium_name": "唐津",
+  "deadline": "09:53",
+  "score": 0.2173,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "21",
+  "race_number": 7,
+  "stadium_name": "芦屋",
+  "deadline": "11:32",
+  "score": 0.2156,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "23",
+  "race_number": 2,
+  "stadium_name": "唐津",
+  "deadline": "09:01",
+  "score": 0.2022,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "23",
+  "race_number": 9,
+  "stadium_name": "唐津",
+  "deadline": "12:19",
+  "score": 0.1982,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "21",
+  "race_number": 9,
+  "stadium_name": "芦屋",
+  "deadline": "12:30",
+  "score": 0.1244,
   "main": false,
   "gen": false
  }
