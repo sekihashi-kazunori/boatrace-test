@@ -29,7 +29,10 @@ KORO = {"dir": DIR, "start": START, "goal": GOAL, "label": "コロガシ(練習)
 # 夢コロガシの3戦目(最後のレース)だけは、3連単2点ではなく、同じ3艇の3連複1点に払戻の全額を賭ける。
 # 11/21〜29の自信Sのコロガシ37Rで 3連単2点の的中18R(49%) / 同じ3艇の3連複1点 22R(59%)。3連複は平均2.2倍と低いが、1点なのでトリガミは無い
 YUME = {"dir": os.path.join("plans", "korogashi_yume"), "start": 10000, "goal": 3, "label": "夢コロガシ", "bt": "v_koro3",
-        "s_only": True, "trio_last": True}
+        "s_only": True, "trio_last": True, "no_carry": True}
+# 2026-12-04夜 ご主人様「あと夢は日にち持ち越ししたらダメだよ！」: 夢コロガシは日をまたいで持ち越さない(no_carry)。
+# その日のうちに3連チャンにならなかった連チャンは、翌朝 前日の log に「日またぎ終了」(final=その時の払戻)として閉じ、
+# 今日は10,000円の1戦目からやり直す(手元に戻った額として数える)。通常のコロガシ(2連チャン)の持ち越しはこれまでどおり。
 
 
 def _path(d: date, cfg: dict | None = None) -> str:
@@ -55,7 +58,13 @@ def load(d: date, cfg: dict | None = None) -> dict:
                 if not ok:
                     return st
                 save(prev_d, prev, cfg)
-            if int(prev.get("chain", 0)) >= 1:
+            if int(prev.get("chain", 0)) >= 1 and cfg.get("no_carry"):
+                prev["log"].append({"result": "日またぎ終了", "races": list(prev.get("chain_races", [])),
+                                    "final": int(prev["bank"])})
+                print(f"{cfg['label']}: {prev_d} の{prev['chain']}連チャン({int(prev['bank']):,}円)は持ち越さず終了")
+                prev["bank"], prev["chain"], prev["chain_races"] = cfg["start"], 0, []
+                save(prev_d, prev, cfg)
+            elif int(prev.get("chain", 0)) >= 1:
                 st.update(bank=int(prev["bank"]), chain=int(prev["chain"]),
                           chain_races=list(prev.get("chain_races", [])), carried_from=str(prev_d),
                           carried_chain=int(prev["chain"]))
