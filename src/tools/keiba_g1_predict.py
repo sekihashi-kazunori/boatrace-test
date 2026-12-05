@@ -31,7 +31,7 @@ def factors(h, waku=None):
     elif age >= 7: out['年齢'] = F_AGE[7]/BASE
     if h['repeater'] == '1': out['リピーター'] = F_REP/BASE
     if waku in F_WAKU: out['枠'] = F_WAKU[waku]/BASE
-    tr = [TRAIN[h[k]] for k in ('train_shougai', 'train_kenshiro', 'train_akira', 'train_final') if h[k]]
+    tr = [TRAIN[h[k]] for k in ('train_shougai', 'train_kenshiro', 'train_akira', 'train_final', 'train_keibadays') if h.get(k)]
     m = 1.0
     for k, v in out.items(): m *= v ** ALPHA
     tm = (sum(tr)/len(tr)) if tr else 1.0
