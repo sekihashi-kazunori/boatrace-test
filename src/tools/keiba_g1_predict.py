@@ -36,6 +36,9 @@ def factors(h, waku=None):
     for k, v in out.items(): m *= v ** ALPHA
     tm = (sum(tr)/len(tr)) if tr else 1.0
     if h.get('blood'): tm *= BLOOD.get(int(h['blood']), 1.0)
+    # 道悪の補正(2026-12-05 ご主人様「天候見ながら的確に分析して」)。列 wet: 稍重〜不良のダート成績と脚質から 0.95〜1.05。
+    # オッズにも一部入っているので小さく、調教・血統と同じ欄にまとめる
+    if h.get('wet'): tm *= float(h['wet'])
     return m * tm, out, tm
 
 
@@ -72,7 +75,7 @@ def main():
     a = ap.parse_args()
     H = [h for h in csv.DictReader(open(a.csv, encoding='utf-8')) if a.all or h['likely_out'] != '1']
     draw = dict(x.split('=') for x in a.draw.split(',') if x)
-    names = [h['horse'] for h in H]
+    names = [(h['umaban'] + h['horse']) if h.get('umaban') else h['horse'] for h in H]
     q = [0.8/float(h[a.odds]) for h in H]; s = sum(q); mkt = [x/s for x in q]
     mult = []; detail = []
     for h in H:
@@ -85,7 +88,7 @@ def main():
     print('| 馬 | 単勝 | オッズだけの3着内 | 執事の勝率 | 執事の3着内 | 倍率 | 効いた材料 |'); print('|---|---|---|---|---|---|---|')
     for i in sorted(range(len(H)), key=lambda i: -top3.get(i, 0)):
         f, tm = detail[i]
-        mat = ' '.join(f'{k}{v**ALPHA:.2f}' for k, v in f.items()) + (f' 調教・血統{tm:.2f}' if tm != 1 else '')
+        mat = ' '.join(f'{k}{v**ALPHA:.2f}' for k, v in f.items()) + (f' 調教・血統・道悪{tm:.2f}' if tm != 1 else '')
         print(f'| {names[i]} | {H[i][a.odds]} | {bt[i]*100:.1f}% | {win.get(i,0)*100:.1f}% | {top3.get(i,0)*100:.1f}% | ×{mult[i]:.2f} | {mat} |')
     print('\n## 3連複 上位(見込み配当は市場のハービル式×0.75)')
     rows = []
