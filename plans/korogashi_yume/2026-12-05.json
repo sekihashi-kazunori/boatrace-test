@@ -1,28 +1,16 @@
 {
- "bank": 24500,
- "chain": 1,
- "pending": {
-  "stadium_code": "08",
-  "race_number": 12,
-  "name": "常滑",
-  "alloc": [
-   [
-    "1-2-4",
-    13500
+ "bank": 10000,
+ "chain": 0,
+ "pending": null,
+ "log": [
+  {
+   "result": "失敗",
+   "races": [
+    "徳山11R",
+    "常滑12R"
    ],
-   [
-    "1-4-2",
-    11000
-   ]
-  ],
-  "stake": 24500,
-  "chain_races": [
-   "徳山11R"
-  ],
-  "date": "2026-12-05"
- },
- "log": [],
- "chain_races": [
-  "徳山11R"
- ]
+   "final": 0
+  }
+ ],
+ "chain_races": []
 }
