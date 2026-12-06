@@ -5,6 +5,27 @@ const WEEK = ["日", "月", "火", "水", "木", "金", "土"];
 const qs = (k) => new URLSearchParams(location.search).get(k);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
+// 【2026-12-05】選手名から選手ページ(/senshu/登録番号.html)へ飛べるようにする(ユーザー決定「どこからも飛べるように」)。
+//   名前 → 登録番号の表は data/racer_ids.json(tools/build_racer_pages.py が毎朝作る。同じ名前の選手が2人以上いる名前は入れない)
+let RACER_IDS = {};
+const normName = (s) => String(s || "").replace(/[\s\u3000]+/g, "");
+async function loadRacerIds() {
+  try { RACER_IDS = await getJSON("racer_ids.json"); } catch { RACER_IDS = {}; }
+}
+// inLink = すでにリンクの中に置く名前(リンクの入れ子にしないため、押したときに移る形にする)
+function racerName(name, inLink = false) {
+  const id = RACER_IDS[normName(name)];
+  if (!id) return esc(name || "");
+  return inLink ? `<span class="rlink" role="link" tabindex="0" data-senshu="${id}">${esc(name)}</span>`
+    : `<a class="rlink" href="/senshu/${id}.html">${esc(name)}</a>`;
+}
+document.addEventListener("click", (e) => {
+  const t = e.target.closest && e.target.closest("[data-senshu]");
+  if (!t) return;
+  e.preventDefault(); e.stopPropagation();
+  location.href = `/senshu/${t.dataset.senshu}.html`;
+}, true);
+
 async function getJSON(name) {
   // 数分ごとに更新されるので、ブラウザに古い版を使わせない
   const r = await fetch(`data/${name}?t=${Math.floor(Date.now() / 60000)}`);
