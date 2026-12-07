@@ -1,0 +1,123 @@
+"""的中率80%を目指す仕組み(2026-12-07夜 ご主人様「諦めないで的中率80%を目指すシステムを作りなさい！」)。
+
+レースごとに、執事のボートの見立て(odds_snapshots.probs_json = 展示・モーター・選手・場×枠から出した3連単の確率)と
+世間の見立て(締切前の3連単オッズから出した確率)を半分ずつ混ぜ、券種ごとに「一番来そうな1点」の確率を出す。
+その確率がしきい値以上のレースだけを「🎯80%候補」とする。
+
+答え合わせ(11/4〜12/7 の 4,322R。しきい値は 11/4〜25 で決め、11/26〜12/7 の答えを見ていない分で確かめた):
+  単勝(ほぼ1号艇)   確率0.676以上 → 1日約15R・的中83%
+  拡連複(1-2・1-3など) 確率0.548以上 → 1日約8R・的中82%
+  参考: 3連単2点(裏表)はどの絞り方でも最高35%前後、3連複1点は45%前後、2連複1点は上位1%で70%前後。
+        3着まで当てる券種では80%に届かない(世間のオッズが一番固いレースでも同じ)。
+注意: 単勝・拡連複の配当(1.1〜1.5倍ほど)はこの環境のデータに無いので、回収率はまだ分からない。紙上で測る。
+
+    python -m src.tools.hit80 2026-12-07          # その日の候補と答え合わせを表示し plans/hit80/日付.csv に保存
+    python -m src.tools.hit80 2026-11-26 2026-12-07  # 期間の集計
+"""
+from __future__ import annotations
+
+import csv
+import itertools
+import json
+import os
+import sqlite3
+import sys
+from collections import defaultdict
+from datetime import date, timedelta
+
+W_MARKET = 0.5
+THR = {"単勝": 0.676, "拡連複": 0.548}
+P3 = ["-".join(map(str, x)) for x in itertools.permutations(range(1, 7), 3)]
+SN = {"01": "桐生", "02": "戸田", "03": "江戸川", "04": "平和島", "05": "多摩川", "06": "浜名湖", "07": "蒲郡", "08": "常滑",
+      "09": "津", "10": "三国", "11": "びわこ", "12": "住之江", "13": "尼崎", "14": "鳴門", "15": "丸亀", "16": "児島",
+      "17": "宮島", "18": "徳山", "19": "下関", "20": "若松", "21": "芦屋", "22": "福岡", "23": "唐津", "24": "大村"}
+
+
+def blend(odds: dict, probs: dict) -> dict | None:
+    """3連単の オッズ{組:倍率} と 執事の確率{組:確率} → 混ぜた確率{組:確率}。データが足りなければ None"""
+    inv = {a: 1 / float(odds[a]) for a in P3 if odds.get(a)}
+    if len(inv) < 100 or len(probs) < 100:
+        return None
+    zi = sum(inv.values())
+    zp = sum(float(probs.get(a, 0)) for a in P3)
+    return {a: W_MARKET * inv.get(a, 0) / zi + (1 - W_MARKET) * float(probs.get(a, 0)) / zp for a in P3}
+
+
+def best(p: dict) -> dict:
+    """券種ごとの一番来そうな1点 {券種: (買い目, 確率)}"""
+    m = defaultdict(lambda: defaultdict(float))
+    for t, v in p.items():
+        a, b, c = t.split("-")
+        m["単勝"][a] += v
+        for x, y in itertools.combinations(sorted(a + b + c), 2):
+            m["拡連複"][f"{x}={y}"] += v
+    return {k: max(d.items(), key=lambda x: x[1]) for k, d in m.items()}
+
+
+def pick(odds: dict, probs: dict) -> list[tuple[str, str, float]]:
+    """80%候補 [(券種, 買い目, 確率)]。無ければ []"""
+    p = blend(odds, probs)
+    if p is None:
+        return []
+    return [(k, tk, v) for k, (tk, v) in best(p).items() if v >= THR[k]]
+
+
+def hit(kind: str, tk: str, tri: str) -> bool:
+    a, b, c = tri.split("-")
+    if kind == "単勝":
+        return tk == a
+    return set(tk.split("=")) <= {a, b, c}
+
+
+def run_day(d: str, db: str = "state.db") -> list[dict]:
+    con = sqlite3.connect(db)
+    last = {}
+    for s, n, o, p in con.execute("select stadium_code,race_number,odds_json,probs_json from odds_snapshots "
+                                  "where race_date=? order by id", (d,)):
+        last[(s, int(n))] = (o, p)
+    res = {}
+    rp = os.path.join("plans", "day_results", f"{d}.csv")
+    if os.path.exists(rp):
+        for r in csv.DictReader(open(rp, encoding="utf-8")):
+            res[(r["stadium_code"], int(r["race_number"]))] = r["trifecta"]
+    out = []
+    for k, (o, p) in sorted(last.items()):
+        try:
+            cand = pick(json.loads(o), json.loads(p or "{}"))
+        except Exception:
+            continue
+        for kind, tk, v in cand:
+            tri = res.get(k, "")
+            out.append(dict(stadium_code=k[0], race_number=k[1], kind=kind, ticket=tk, prob=round(v, 3),
+                            result=tri, hit=("" if not tri or len(tri) != 5 else int(hit(kind, tk, tri)))))
+    if out:
+        os.makedirs(os.path.join("plans", "hit80"), exist_ok=True)
+        with open(os.path.join("plans", "hit80", f"{d}.csv"), "w", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=list(out[0]))
+            w.writeheader()
+            w.writerows(out)
+    return out
+
+
+def main(argv: list[str]) -> None:
+    a = date.fromisoformat(argv[0])
+    b = date.fromisoformat(argv[1]) if len(argv) > 1 else a
+    tot = defaultdict(lambda: [0, 0])
+    d = a
+    while d <= b:
+        rows = run_day(str(d))
+        if a == b:
+            for r in rows:
+                print(f"{SN.get(r['stadium_code'], r['stadium_code'])}{r['race_number']}R {r['kind']} {r['ticket']} "
+                      f"確率{r['prob']:.0%} 結果{r['result'] or '待ち'} {'○' if r['hit'] == 1 else ('×' if r['hit'] == 0 else '')}")
+        for r in rows:
+            if r["hit"] != "":
+                tot[r["kind"]][0] += 1
+                tot[r["kind"]][1] += r["hit"]
+        d += timedelta(days=1)
+    for k, (n, h) in tot.items():
+        print(f"【{a}〜{b}】{k}: {n}R 的中{h} 的中率{h / n:.0%}" if n else f"{k}: 0R")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
