@@ -1,6 +1,6 @@
 {
- "bank": 41400,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": null,
  "log": [
   {
@@ -16,9 +16,14 @@
     "宮島8R"
    ],
    "final": 0
+  },
+  {
+   "result": "日またぎ終了",
+   "races": [
+    "宮島9R"
+   ],
+   "final": 41400
   }
  ],
- "chain_races": [
-  "宮島9R"
- ]
+ "chain_races": []
 }
