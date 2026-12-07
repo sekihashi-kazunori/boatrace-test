@@ -1143,12 +1143,9 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         # 2026-11-23 ご主人様「コロガシは必ずやりなさい！1レースやって2レース目をやらないなんてお門違い」:
         # 1戦目は自信Sだけ。1戦目が当たったら、2戦目も次の自信Sの本予想レースで買う(2026-12-07夜 ご主人様「コロガシの時はSのレースで！」。korogashi.py の KORO の s_only)。
         # その日に本予想レースが残っていなければ、翌日の最初の本予想レースへ持ち越す(korogashi.load)
-        _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
-                  ana[0] if ana else None, deadline, is_s=(tier == "S"))
-        # 2026-11-25 ご主人様「10000円を3回コロガシ」「やってみるか！」: 夢コロガシ(10,000円・3連チャン目標)も同じレースで
-        from src.tools.korogashi import YUME
-        _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
-                  ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=YUME, hon=hon)
+        # 2026-12-07夜 ご主人様「まずはやってみましょう」: コロガシ・夢コロガシは本予想の自信Sではなく、
+        # 🎯80%候補(新しい自信S・src/tools/hit80.py)のレースで、3連複4点7割+3連単4点3割の配分で買う(_run_hit80)。
+        # ここ(本予想)からは呼ばない
     except Exception as e:
         print(f"執事の本予想の失敗 {race_number}R: {e}")
 
@@ -1236,12 +1233,59 @@ def _save_tier(target_date, stadium_code, race_number, tier, top, prob, main=Fal
 
 
 # 2026-11-10 ご主人様「Sレースで2連チャンの練習してみるか」: コロガシ練習(紙上・集計外)。中身は src/tools/korogashi.py
-KORO_RULES = [("v_koro", "コロガシ練習(10,000円から・1戦目も2戦目も自信Sだけ・集計外)"),
-              ("v_koro3", "夢コロガシ(10,000円から・3連チャン目標・1〜3戦目すべて自信Sだけ・集計外)")]
+KORO_RULES = [("v_koro", "コロガシ練習(10,000円から・1戦目も2戦目も🎯80%候補(新・自信S)だけ・3連複4点7割+3連単4点3割・集計外)"),
+              ("v_koro3", "夢コロガシ(10,000円から・3連チャン目標・1〜3戦目すべて🎯80%候補(新・自信S)だけ・3連複4点7割+3連単4点3割・集計外)")]
+
+
+# 2026-12-07夜 ご主人様「諦めないで的中率80%を目指すシステムを作りなさい！」「3連単と3連複と新システムで組んでみれば？」
+# 「10000円を、その4パターンで配分すれば」「まずはやってみましょう」:
+# 全レースで、執事の見立て(_save_snapshot と同じ確率)と締切前オッズを半分ずつ混ぜ、拡連複の一番来そうな1点が 0.548 以上なら
+# 🎯80%候補(新しい自信S)。そのレースで 3連複 上位4点に7割・3連単 上位4点に3割(払戻そろえ)を10,000円で紙上記録(v_hit80)し、
+# コロガシ(v_koro)・夢コロガシ(v_koro3)もこのレースだけで同じ配分で買う。
+# 答え合わせ(11/26〜12/7 99R・1日約8R): 拡連複82% / 8点のどれか的中81%・当たって増えた率54%・回収87%(3連複の配当は推定)
+HIT80_RULES = [("v_hit80", "🎯80%候補(新・自信S) 3連複4点7割+3連単4点3割・10,000円(紙上)")]
+HIT80_AMT = 10000
+
+
+def _run_hit80(state, target_date, session_name, stadium_code, race_number, odds_map, indexed, stadium_name="",
+               deadline=None) -> None:
+    try:
+        from src.tools import hit80 as H
+        from src.betting.allocation import _harville3
+        if indexed is None or not ({"p1", "p2", "p3"} <= set(indexed.columns)):
+            return
+        probs = {"-".join(map(str, k)): v for k, v in _harville3(indexed).items()}
+        odds_s = {"-".join(map(str, k)): float(o) for k, o in (odds_map or {}).items() if o}
+        cand = H.pick(odds_s, probs)
+        kak = next(((tk, v) for k, tk, v in cand if k == "拡連複"), None)
+        if not kak:
+            return
+        alloc = H.alloc80(odds_s, probs, HIT80_AMT)
+        if not alloc:
+            return
+        save_bet_tickets(state, [BetTicket(race_date=str(target_date), session=session_name, stadium_code=stadium_code,
+                                           race_number=race_number, combination=c, amount=a, bet_type="v_hit80",
+                                           odds=odds_s.get(c)) for c, a in alloc])
+        tan = next(((tk, v) for k, tk, v in cand if k == "単勝"), None)
+        msg = (f"🎯 **80%候補(新・自信S)** {stadium_name}{race_number}R" + (f"(締切{deadline})" if deadline else "")
+               + f"\n拡連複 {kak[0]} 確率{kak[1] * 100:.0f}%" + (f" / 単勝 {tan[0]} 確率{tan[1] * 100:.0f}%" if tan else "")
+               + "\n【10,000円の配分】\n" + "\n".join(("・3連複 " if "=" in c else "・3連単 ") + f"{c} {a:,}円" for c, a in alloc)
+               + "\n※紙上")
+        print(msg)
+        notify_discord(msg)
+        time.sleep(1.2)
+        from src.tools.korogashi import YUME
+        fn = lambda total: H.alloc80(odds_s, probs, total)
+        _run_koro(state, target_date, session_name, stadium_code, race_number, [], odds_s, stadium_name, None,
+                  deadline, is_s=True, alloc_fn=fn)
+        _run_koro(state, target_date, session_name, stadium_code, race_number, [], odds_s, stadium_name, None,
+                  deadline, is_s=True, cfg=YUME, alloc_fn=fn)
+    except Exception as e:
+        print(f"80%候補の失敗 {race_number}R: {e}")
 
 
 def _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name, ana,
-              deadline=None, is_s=True, cfg=None, hon=None) -> None:
+              deadline=None, is_s=True, cfg=None, hon=None, alloc_fn=None) -> None:
     try:
         from src.models import ai3
         from src.tools import korogashi as K
@@ -1275,7 +1319,7 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
         # 2026-12-02夜 ご主人様「的中率が高いアプリを作りたかった！」「良いよ！」: 夢コロガシの3戦目(最後)は、
         # 自信Sでも「似たレースの本命率」(src/tools/similar_races.py)が YUME_LAST_HON 未満なら買わず、次の自信Sへ持ち越す。
         # 11/28〜12/2の自信Sの本予想: 本命率40%以上 9Rで3連複6本(67%) / 40%未満 5Rで1本(数は少ない)
-        if (cfg.get("trio_last") and int(st.get("chain", 0)) == goal - 1 and hon is not None
+        if (alloc_fn is None and cfg.get("trio_last") and int(st.get("chain", 0)) == goal - 1 and hon is not None
                 and hon < YUME_LAST_HON):
             K.save(target_date, st, cfg)
             print(f"{lab}: {stadium_name}{race_number}R は似たレースの本命率{hon * 100:.0f}%で荒れやすいので、"
@@ -1283,11 +1327,18 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
             return
         bank = int(st["bank"])
         # 2026-11-15 本予想と同じく、安い目に厚く・高い目は薄く
-        alloc = ai3.allocate_even(picks, odds_s, total=bank // 100 * 100)
+        alloc = ai3.allocate_even(picks, odds_s, total=bank // 100 * 100) if alloc_fn is None else []
         # 2026-11-29 ご主人様「3連目のレースはオッズ低くても良いから的中しなさい🎯」:
         # 夢コロガシの最後のレースは、同じ3艇の3連複1点に全額(3連単2点より当たりやすい。src/tools/korogashi.py の YUME)
-        if cfg.get("trio_last") and int(st.get("chain", 0)) == goal - 1:
+        if alloc_fn is None and cfg.get("trio_last") and int(st.get("chain", 0)) == goal - 1:
             alloc = [("=".join(sorted(picks[0][0].split("-"))), bank // 100 * 100)]
+        # 2026-12-07夜: 🎯80%候補のレースでは、どの戦目も 3連複4点7割+3連単4点3割(src/tools/hit80.py の alloc80)
+        if alloc_fn is not None:
+            alloc = alloc_fn(bank // 100 * 100)
+            if not alloc:
+                K.save(target_date, st, cfg)
+                print(f"{lab}: {stadium_name}{race_number}R は配分が作れないので見送り")
+                return
         tickets, lines = [], []
         for c, a in alloc:
             o = odds_s.get(c)
@@ -1890,6 +1941,8 @@ def run_final(target_date: date | None = None, model_path: str = "model.txt", db
         _run_1456b(state, target_date, session_name, stadium_code, race_number, odds_map, card)
         _run_edo15(state, target_date, session_name, stadium_code, race_number, odds_map, before_info)
         _run_venue(state, target_date, session_name, stadium_code, race_number, odds_map, card, weather)
+        _run_hit80(state, target_date, session_name, stadium_code, race_number, odds_map, indexed, stadium_name,
+                   race.get("deadline"))
         _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_map, card, before_info, weather,
                  stadium_name, force=main_race, deadline=race.get("deadline"))
 

@@ -145,3 +145,42 @@ def main(argv: list[str]) -> None:
 
 if __name__ == "__main__":
     main(sys.argv[1:])
+
+
+def trio_odds_est(odds: dict) -> dict:
+    """3連単オッズから3連複の倍率を見積もる(3連複のオッズは取っていないため。0.75÷世間の確率)"""
+    inv = {a: 1 / float(odds[a]) for a in P3 if odds.get(a)}
+    z = sum(inv.values()) or 1.0
+    m = defaultdict(float)
+    for a, v in inv.items():
+        m["=".join(sorted(a.split("-")))] += v / z
+    return {k: 0.75 / v for k, v in m.items() if v > 0}
+
+
+def alloc80(odds: dict, probs: dict, total: int) -> list[tuple[str, int]]:
+    """2026-12-07夜 ご主人様「10000円を、その4パターンで配分すれば」「まずはやってみましょう」:
+    3連複 上位4点に7割・3連単 上位4点に3割。それぞれの中は、どれが当たっても払戻がそろうように 1/オッズ で配分(100円単位)。
+    答え合わせ(拡連複の候補 99R): 的中81%・当たって増えた率54%・回収87%(3連複の配当は推定)。"""
+    p = blend(odds, probs)
+    if p is None or total < 800:
+        return []
+    t3, tr = combos(p)
+    to = trio_odds_est(odds)
+    o = {t: float(odds[t]) for t in t3 if odds.get(t)}
+    o.update({s: to[s] for s in tr if s in to})
+    if len(o) < 8:
+        return []
+    a = sum(1 / o[s] for s in tr)
+    b = sum(1 / o[t] for t in t3)
+    w = {**{s: 0.7 * (1 / o[s]) / a for s in tr}, **{t: 0.3 * (1 / o[t]) / b for t in t3}}
+    units = total // 100
+    alloc = {t: max(1, int(units * w[t])) for t in w}
+    while sum(alloc.values()) > units:  # 多すぎたら一番厚い目から減らす
+        k = max(alloc, key=lambda t: alloc[t])
+        alloc[k] -= 1
+    rest = units - sum(alloc.values())
+    for t in sorted(w, key=lambda t: -w[t])[:rest]:  # 余りは確率の高い順に100円ずつ
+        alloc[t] += 1
+    while sum(alloc.values()) < units:
+        alloc[tr[0]] += 1
+    return [(t, n * 100) for t, n in alloc.items() if n > 0]
