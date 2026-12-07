@@ -9,6 +9,9 @@
   拡連複(1-2・1-3など) 確率0.548以上 → 1日約8R・的中82%
   参考: 3連単2点(裏表)はどの絞り方でも最高35%前後、3連複1点は45%前後、2連複1点は上位1%で70%前後。
         3着まで当てる券種では80%に届かない(世間のオッズが一番固いレースでも同じ)。
+2026-12-07夜 ご主人様「3連単と3連複と新システムで組んでみれば？」: 拡連複の候補レース(1日約8R)で、混ぜた確率の
+  3連複 上位4点 → 的中81%(推定回収83〜87%)、3連単 上位4点 → 的中52〜56%・回収91〜97%(3連単は実際の配当で計算)。
+  3連単だけで80%にするには上位16点が要り、回収は65〜74%に落ちる。組み合わせは kind "3連複4点"・"3連単4点" として記録する。
 注意: 単勝・拡連複の配当(1.1〜1.5倍ほど)はこの環境のデータに無いので、回収率はまだ分からない。紙上で測る。
 
     python -m src.tools.hit80 2026-12-07          # その日の候補と答え合わせを表示し plans/hit80/日付.csv に保存
@@ -59,11 +62,27 @@ def pick(odds: dict, probs: dict) -> list[tuple[str, str, float]]:
     p = blend(odds, probs)
     if p is None:
         return []
-    return [(k, tk, v) for k, (tk, v) in best(p).items() if v >= THR[k]]
+    out = [(k, tk, v) for k, (tk, v) in best(p).items() if v >= THR[k]]
+    if any(k == "拡連複" for k, _t, _v in out):
+        t3, tr = combos(p)
+        out += [("3連単4点", " ".join(t3), sum(p[t] for t in t3)), ("3連複4点", " ".join(tr), sum(v for t, v in p.items() if "=".join(sorted(t.split("-"))) in tr))]
+    return out
+
+
+def combos(p: dict, n: int = 4) -> tuple[list[str], list[str]]:
+    """混ぜた確率の 3連単 上位n点 と 3連複 上位n点"""
+    tri = defaultdict(float)
+    for t, v in p.items():
+        tri["=".join(sorted(t.split("-")))] += v
+    return sorted(p, key=lambda t: -p[t])[:n], sorted(tri, key=lambda t: -tri[t])[:n]
 
 
 def hit(kind: str, tk: str, tri: str) -> bool:
     a, b, c = tri.split("-")
+    if kind == "3連単4点":
+        return tri in tk.split(" ")
+    if kind == "3連複4点":
+        return "=".join(sorted(tri.split("-"))) in tk.split(" ")
     if kind == "単勝":
         return tk == a
     return set(tk.split("=")) <= {a, b, c}
@@ -75,11 +94,12 @@ def run_day(d: str, db: str = "state.db") -> list[dict]:
     for s, n, o, p in con.execute("select stadium_code,race_number,odds_json,probs_json from odds_snapshots "
                                   "where race_date=? order by id", (d,)):
         last[(s, int(n))] = (o, p)
-    res = {}
+    res, pay = {}, {}
     rp = os.path.join("plans", "day_results", f"{d}.csv")
     if os.path.exists(rp):
         for r in csv.DictReader(open(rp, encoding="utf-8")):
             res[(r["stadium_code"], int(r["race_number"]))] = r["trifecta"]
+            pay[(r["stadium_code"], int(r["race_number"]))] = int(r["payout"] or 0)
     out = []
     for k, (o, p) in sorted(last.items()):
         try:
@@ -89,7 +109,8 @@ def run_day(d: str, db: str = "state.db") -> list[dict]:
         for kind, tk, v in cand:
             tri = res.get(k, "")
             out.append(dict(stadium_code=k[0], race_number=k[1], kind=kind, ticket=tk, prob=round(v, 3),
-                            result=tri, hit=("" if not tri or len(tri) != 5 else int(hit(kind, tk, tri)))))
+                            result=tri, hit=("" if not tri or len(tri) != 5 else int(hit(kind, tk, tri))),
+                            tri_pay=(pay.get(k, "") if kind == "3連単4点" else "")))
     if out:
         os.makedirs(os.path.join("plans", "hit80"), exist_ok=True)
         with open(os.path.join("plans", "hit80", f"{d}.csv"), "w", encoding="utf-8", newline="") as f:
@@ -102,7 +123,7 @@ def run_day(d: str, db: str = "state.db") -> list[dict]:
 def main(argv: list[str]) -> None:
     a = date.fromisoformat(argv[0])
     b = date.fromisoformat(argv[1]) if len(argv) > 1 else a
-    tot = defaultdict(lambda: [0, 0])
+    tot = defaultdict(lambda: [0, 0, 0])
     d = a
     while d <= b:
         rows = run_day(str(d))
@@ -114,9 +135,12 @@ def main(argv: list[str]) -> None:
             if r["hit"] != "":
                 tot[r["kind"]][0] += 1
                 tot[r["kind"]][1] += r["hit"]
+                if r["kind"] == "3連単4点" and r["hit"]:
+                    tot[r["kind"]][2] += int(r["tri_pay"] or 0)
         d += timedelta(days=1)
-    for k, (n, h) in tot.items():
-        print(f"【{a}〜{b}】{k}: {n}R 的中{h} 的中率{h / n:.0%}" if n else f"{k}: 0R")
+    for k, (n, h, ret) in tot.items():
+        extra = f" 回収{ret / (n * 400):.0%}" if k == "3連単4点" and n else ""
+        print(f"【{a}〜{b}】{k}: {n}R 的中{h} 的中率{h / n:.0%}{extra}" if n else f"{k}: 0R")
 
 
 if __name__ == "__main__":
