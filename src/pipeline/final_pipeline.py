@@ -1141,7 +1141,7 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         except Exception as e:
             print(f"執事の本予想の通知失敗: {e}")
         # 2026-11-23 ご主人様「コロガシは必ずやりなさい！1レースやって2レース目をやらないなんてお門違い」:
-        # 1戦目は自信Sだけ。1戦目が当たったら、2戦目は次の本予想レース(自信を問わない)で必ず買う。
+        # 1戦目は自信Sだけ。1戦目が当たったら、2戦目も次の自信Sの本予想レースで買う(2026-12-07夜 ご主人様「コロガシの時はSのレースで！」。korogashi.py の KORO の s_only)。
         # その日に本予想レースが残っていなければ、翌日の最初の本予想レースへ持ち越す(korogashi.load)
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=(tier == "S"))
@@ -1236,7 +1236,7 @@ def _save_tier(target_date, stadium_code, race_number, tier, top, prob, main=Fal
 
 
 # 2026-11-10 ご主人様「Sレースで2連チャンの練習してみるか」: コロガシ練習(紙上・集計外)。中身は src/tools/korogashi.py
-KORO_RULES = [("v_koro", "コロガシ練習(10,000円から・1戦目は自信S・2戦目は次の本予想で必ず・集計外)"),
+KORO_RULES = [("v_koro", "コロガシ練習(10,000円から・1戦目も2戦目も自信Sだけ・集計外)"),
               ("v_koro3", "夢コロガシ(10,000円から・3連チャン目標・1〜3戦目すべて自信Sだけ・集計外)")]
 
 
