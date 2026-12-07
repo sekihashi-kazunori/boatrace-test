@@ -256,7 +256,9 @@ def run_settle(session_name: str, target_date: date | None = None, is_last_sessi
     if is_last_session_of_day:
         # 2026-10-17 ご主人様指示: 最終振り返りはモーニング・デイ・ナイター・合計の収支を出す
         msgs = [session_breakdown(engine, target_date, "main")]  # 当日・累積・日別推移を1通で
-        msgs.append(verify_summary(engine, target_date))
+        # 2026-12-08 ご主人様「今日から実験枠の報告は終了とする！但しデータとしては蓄積するように!」:
+        # 検証枠・実験枠のまとめ(verify_summary)はDiscordに出さない。紙上の記録(bet_tickets)はこれまでどおり続ける
+        # msgs.append(verify_summary(engine, target_date))
         # 2026-10-22 ご主人様指示: 予想屋さん(スクショから書き起こした分)も今日の収支に出す
         # 2026-11-04 ご主人様指示で予想屋さんの収支報告はやめる
         for msg in msgs:

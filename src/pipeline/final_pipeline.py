@@ -1637,9 +1637,7 @@ def _run_minamo(state, target_date, session_name, stadium_code, race_number, odd
                + f"  {row.get('marks', '')}\n" + "\n".join(lines)
                + f"\n投資：{len(combos) * 200:,}円／{len(combos)}点 ※紙上\n"
                + f"【根拠】みなもさんのこの場の成績 {n}R中{h}的中・回収率{ret * 100:.0f}%(昨日まで)")
-        print(msg)
-        notify_discord(msg)
-        time.sleep(1.2)
+        print(msg)  # 2026-12-08 ご主人様「実験枠の報告は終了」: 記録だけ続け、Discordには出さない
     except Exception as e:
         print(f"みなも×強い場の失敗 {race_number}R: {e}")
 
