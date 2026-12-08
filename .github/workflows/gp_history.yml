@@ -1,0 +1,37 @@
+name: gp history (グランプリの過去の全レースを集める・研究用)
+
+# 2026-12-08 ご主人様「5年は少ないな！もっと遡れるか？」「良いよ!」: 公式サイトの結果ページからグランプリ(旧 賞金王決定戦)の節の全レースを集める。
+# 結果は plans/gp_history/races.csv(1行1艇)と meets.csv。取得済みの年は飛ばす(続きから何度でも動かせる)
+permissions:
+  contents: write
+
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        required: true
+        default: "2002"
+      end:
+        required: true
+        default: "2025"
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: python (システムのPythonを使う。setup-pythonのPythonだと公式サイトが403で弾く)
+        run: python3 -m venv "$HOME/venv" && echo "$HOME/venv/bin" >> "$GITHUB_PATH"
+      - run: pip install -e .
+      - name: atsume
+        run: python -m src.tools.gp_history ${{ inputs.start }} ${{ inputs.end }}
+      - name: hozon
+        if: always()
+        run: |
+          git config user.name "predictor-bot"
+          git config user.email "bot@example.com"
+          git add plans/gp_history
+          git commit -q -m "chore: gp history ${{ inputs.start }}-${{ inputs.end }}" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push -q && exit 0; sleep $((i*5)); done
+          exit 1
