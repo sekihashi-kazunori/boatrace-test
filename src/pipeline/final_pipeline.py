@@ -1143,9 +1143,15 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         # 2026-11-23 ご主人様「コロガシは必ずやりなさい！1レースやって2レース目をやらないなんてお門違い」:
         # 1戦目は自信Sだけ。1戦目が当たったら、2戦目も次の自信Sの本予想レースで買う(2026-12-07夜 ご主人様「コロガシの時はSのレースで！」。korogashi.py の KORO の s_only)。
         # その日に本予想レースが残っていなければ、翌日の最初の本予想レースへ持ち越す(korogashi.load)
-        # 2026-12-07夜 ご主人様「まずはやってみましょう」: コロガシ・夢コロガシは本予想の自信Sではなく、
-        # 🎯80%候補(新しい自信S・src/tools/hit80.py)のレースで、3連複4点7割+3連単4点3割の配分で買う(_run_hit80)。
-        # ここ(本予想)からは呼ばない
+        # 2026-12-08夜 ご主人様「昨日までの買い目に戻して!」「的中しても利益無さすぎてコロガシの意味無い！」:
+        # 12/8の1日だけ🎯80%候補(3連複4点7割+3連単4点3割)で転がしたが、当たっても +3〜8% しか増えなかったため、
+        # コロガシ・夢コロガシは元どおり本予想の自信Sのレースで、本予想と同じ3連単2点(裏表)で買う。
+        # (2戦目も自信Sだけ = 2026-12-07夜「コロガシの時はSのレースで！」は続ける。80%候補 v_hit80 は紙上の記録だけ続ける)
+        _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
+                  ana[0] if ana else None, deadline, is_s=(tier == "S"))
+        from src.tools.korogashi import YUME
+        _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
+                  ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=YUME, hon=hon)
     except Exception as e:
         print(f"執事の本予想の失敗 {race_number}R: {e}")
 
@@ -1233,15 +1239,15 @@ def _save_tier(target_date, stadium_code, race_number, tier, top, prob, main=Fal
 
 
 # 2026-11-10 ご主人様「Sレースで2連チャンの練習してみるか」: コロガシ練習(紙上・集計外)。中身は src/tools/korogashi.py
-KORO_RULES = [("v_koro", "コロガシ練習(10,000円から・1戦目も2戦目も🎯80%候補(新・自信S)だけ・3連複4点7割+3連単4点3割・集計外)"),
-              ("v_koro3", "夢コロガシ(10,000円から・3連チャン目標・1〜3戦目すべて🎯80%候補(新・自信S)だけ・3連複4点7割+3連単4点3割・集計外)")]
+KORO_RULES = [("v_koro", "コロガシ練習(10,000円から・1戦目も2戦目も自信Sだけ・3連単2点・集計外)"),
+              ("v_koro3", "夢コロガシ(10,000円から・3連チャン目標・1〜3戦目すべて自信Sだけ・集計外)")]
 
 
 # 2026-12-07夜 ご主人様「諦めないで的中率80%を目指すシステムを作りなさい！」「3連単と3連複と新システムで組んでみれば？」
 # 「10000円を、その4パターンで配分すれば」「まずはやってみましょう」:
 # 全レースで、執事の見立て(_save_snapshot と同じ確率)と締切前オッズを半分ずつ混ぜ、拡連複の一番来そうな1点が 0.548 以上なら
 # 🎯80%候補(新しい自信S)。そのレースで 3連複 上位4点に7割・3連単 上位4点に3割(払戻そろえ)を10,000円で紙上記録(v_hit80)し、
-# コロガシ(v_koro)・夢コロガシ(v_koro3)もこのレースだけで同じ配分で買う。
+# (12/8の1日だけコロガシもこの配分で買ったが、12/8夜 ご主人様「昨日までの買い目に戻して!」で元に戻した)
 # 答え合わせ(11/26〜12/7 99R・1日約8R): 拡連複82% / 8点のどれか的中81%・当たって増えた率54%・回収87%(3連複の配当は推定)
 HIT80_RULES = [("v_hit80", "🎯80%候補(新・自信S) 3連複4点7割+3連単4点3割・10,000円(紙上)")]
 HIT80_AMT = 10000
@@ -1274,12 +1280,7 @@ def _run_hit80(state, target_date, session_name, stadium_code, race_number, odds
         print(msg)
         notify_discord(msg)
         time.sleep(1.2)
-        from src.tools.korogashi import YUME
-        fn = lambda total: H.alloc80(odds_s, probs, total)
-        _run_koro(state, target_date, session_name, stadium_code, race_number, [], odds_s, stadium_name, None,
-                  deadline, is_s=True, alloc_fn=fn)
-        _run_koro(state, target_date, session_name, stadium_code, race_number, [], odds_s, stadium_name, None,
-                  deadline, is_s=True, cfg=YUME, alloc_fn=fn)
+        # 2026-12-08夜 ご主人様「昨日までの買い目に戻して!」: コロガシはここ(80%候補)では買わない(本予想の自信Sで買う)
     except Exception as e:
         print(f"80%候補の失敗 {race_number}R: {e}")
 
