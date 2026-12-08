@@ -164,7 +164,7 @@ def main(a: int, b: int) -> None:
                             break  # その日は開催なし・結果なし
                         continue
                     for r in rows:
-                        w.writerow({"year": y, "date": str(d), "jcd": jcd, "rno": rno, **{c: r.get(c, "") for c in COLS[4:]}})
+                        w.writerow({"year": y, "date": str(d), "jcd": jcd, "rno": rno, **{c: r.get(c, "") for c in COLS[5:]}, "meet": r.get("meet", "")})
                     n += 1
                 f.flush()
             print(y, jcd, title, f"{n}R 取得")
