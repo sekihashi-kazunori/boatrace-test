@@ -122,7 +122,7 @@ def koro_message(engine, target_date: date, bt: str = "v_koro", goal: int = 2, t
     try:
         import json as _json, os as _os
         from src.tools import korogashi as _K
-        _cfg = _K.YUME if bt == _K.YUME["bt"] else _K.KORO
+        _cfg = _K.YUME if bt == _K.YUME["bt"] else _K.KORO_S if bt == _K.KORO_S["bt"] else _K.KORO
         _p = _os.path.join(_cfg["dir"], f"{target_date}.json")
         if _os.path.exists(_p):
             _st = _json.load(open(_p, encoding="utf-8"))

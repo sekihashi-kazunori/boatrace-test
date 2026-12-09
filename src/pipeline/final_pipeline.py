@@ -1150,8 +1150,13 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         # 12/8の1日だけ🎯80%候補(3連複4点7割+3連単4点3割)で転がしたが、当たっても +3〜8% しか増えなかったため、
         # コロガシ・夢コロガシは元どおり本予想の自信Sのレースで、本予想と同じ3連単2点(裏表)で買う。
         # (2戦目も自信Sだけ = 2026-12-07夜「コロガシの時はSのレースで！」は続ける。80%候補 v_hit80 は紙上の記録だけ続ける)
+        # 2026-12-09夜 ご主人様「コロガシで確実な利益を出そう！」→「良いよ!」: 通常のコロガシは本予想の全レースで買う
+        # (src/tools/korogashi.py の KORO。比較: 本予想の全レース 239回 回収110% / 自信Sだけ 26回 139%)。自信Sだけは KORO_S で並べて記録
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
-                  ana[0] if ana else None, deadline, is_s=(tier == "S"))
+                  ana[0] if ana else None, deadline, is_s=True)
+        from src.tools.korogashi import KORO_S
+        _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
+                  ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=KORO_S)
         from src.tools.korogashi import YUME
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=YUME, hon=hon)
@@ -1242,7 +1247,8 @@ def _save_tier(target_date, stadium_code, race_number, tier, top, prob, main=Fal
 
 
 # 2026-11-10 ご主人様「Sレースで2連チャンの練習してみるか」: コロガシ練習(紙上・集計外)。中身は src/tools/korogashi.py
-KORO_RULES = [("v_koro", "コロガシ練習(10,000円から・1戦目も2戦目も自信Sだけ・3連単2点・集計外)"),
+KORO_RULES = [("v_koro", "コロガシ(10,000円から・本予想の全レース・3連単2点・集計外)"),
+              ("v_koro_s", "コロガシ比較(10,000円から・自信Sだけ・3連単2点・集計外)"),
               ("v_koro3", "夢コロガシ(10,000円から・3連チャン目標・1〜3戦目すべて自信Sだけ・集計外)")]
 
 
