@@ -1109,16 +1109,19 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         # 2026-11-21 ご主人様「本予想出す時に3連単と3連複を出せば？」: 執事は3艇の顔ぶれは掴めるが順番を外しやすい
         # (11/4〜の本予想137R: 1番手の3艇で3連複1点なら 的中38.0%・回収91.2% / 3連単2点 28.5%・82.6%)。
         # 1番手の3艇の3連複1点(TRIO_AMT円)を本予想と一緒に出す(bet_type='gen_trio'、組は '1=2=3' の形)
+        # 2026-12-09夜 ご主人様「3連複で回収率下がるなら、やらなければ良いだけでしょ！」: 本予想から3連複をやめ、3連単2点だけにする。
+        # 比較(11/21〜12/9 の本予想320R・同じレース): 3連単だけ 的中33.1%・当たった時の倍率中央2.70倍・回収98.4% /
+        #   3連単+3連複 的中40.0%・2.27倍・回収95.3%。3連複の部分だけだと 前半(11/21〜30)回収91.6%・後半(12/1〜9)96.3% で、
+        #   どちらの期間も100%未満(=やめた方が収支が良くなる)。データは紙上の記録 v_trio(実験枠・報告外)として残す。
         trio = None
         try:
             # 2026-11-26夜 ご主人様OK: 3連複は本予想の3連単(裏表)と同じ3艇にそろえる(住之江1Rで 1-2-3/1-3-2 なのに 1=2=4 だった)
-            trio = "=".join(sorted(picks[0][0].split("-")))
+            _trio = "=".join(sorted(picks[0][0].split("-")))
             save_bet_tickets(state, [BetTicket(race_date=str(target_date), session=session_name,
-                                               stadium_code=stadium_code, race_number=race_number, combination=trio,
-                                               amount=TRIO_AMT, bet_type="gen_trio", odds=None)])
+                                               stadium_code=stadium_code, race_number=race_number, combination=_trio,
+                                               amount=TRIO_AMT, bet_type="v_trio", odds=None)])
         except Exception as e:
-            print(f"3連複の記録失敗: {e}")
-            trio = None
+            print(f"3連複(紙上の記録)の失敗: {e}")
         # 2026-11-08 ご主人様指示: 「AI」と呼ばない。執事が責任を持って出す予想として、根拠(レースの中身)も添える
         why = ai3.reasons(rows, [c for c, _p in top6], (weather or {}).get("wind"))
         lab = {"S": "自信S", "A": "自信A", "B": "自信B"}.get(tier, "本命レース") + ("・👩レディース" if ladies else "")
