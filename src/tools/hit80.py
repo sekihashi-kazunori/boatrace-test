@@ -184,3 +184,30 @@ def alloc80(odds: dict, probs: dict, total: int) -> list[tuple[str, int]]:
     while sum(alloc.values()) < units:
         alloc[tr[0]] += 1
     return [(t, n * 100) for t, n in alloc.items() if n > 0]
+
+
+def alloc_tan4(odds: dict, probs: dict, total: int, n: int = 4) -> list[tuple[str, int]]:
+    """2026-12-09夜 ご主人様「良いよ！」(🎯80%候補の買い目を3連単4点だけにする):
+    混ぜた確率の3連単 上位4点に、どれが当たっても払戻がそろうよう 1/オッズ で配分(100円単位)。3連複は買わない。
+    比較(11/4〜12/9 の候補241R・1レース1万円・3連単は実際の配当。前半11/4〜25で見て、後半11/26〜12/9で確かめ):
+      今まで(3連複4点7割+3連単4点3割): 的中 約80%・当たって増えた率46〜56%・倍率中央1.1倍・回収 80.9% / 87.0%(3連複は推定配当)
+      3連単4点だけ                      : 的中 50〜58%・当たって増えた率46〜56%・倍率中央1.6倍・回収 79.5% / 95.5%
+    前半・後半とも100%を超える買い目はまだ無い。紙上で測り続ける。"""
+    p = blend(odds, probs)
+    if p is None or total < 100 * n:
+        return []
+    t3 = [t for t in sorted(p, key=lambda t: -p[t])[:n] if odds.get(t)]
+    if len(t3) < n:
+        return []
+    w = {t: 1 / float(odds[t]) for t in t3}
+    s = sum(w.values())
+    units = total // 100
+    alloc = {t: max(1, int(units * w[t] / s)) for t in t3}
+    while sum(alloc.values()) > units:
+        k = max(alloc, key=lambda t: alloc[t])
+        alloc[k] -= 1
+    for t in sorted(t3, key=lambda t: -w[t]):  # 余りはオッズの低い(払戻が少ない)目から100円ずつ
+        if sum(alloc.values()) >= units:
+            break
+        alloc[t] += 1
+    return [(t, a * 100) for t, a in alloc.items() if a > 0]

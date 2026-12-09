@@ -1252,7 +1252,10 @@ KORO_RULES = [("v_koro", "コロガシ練習(10,000円から・1戦目も2戦目
 # 🎯80%候補(新しい自信S)。そのレースで 3連複 上位4点に7割・3連単 上位4点に3割(払戻そろえ)を10,000円で紙上記録(v_hit80)し、
 # (12/8の1日だけコロガシもこの配分で買ったが、12/8夜 ご主人様「昨日までの買い目に戻して!」で元に戻した)
 # 答え合わせ(11/26〜12/7 99R・1日約8R): 拡連複82% / 8点のどれか的中81%・当たって増えた率54%・回収87%(3連複の配当は推定)
-HIT80_RULES = [("v_hit80", "🎯80%候補(新・自信S) 3連複4点7割+3連単4点3割・10,000円(紙上)")]
+# 2026-12-09夜 ご主人様「80%は始めたばかりだろ！回収率悪いのは、お前の買い目が、悪いだけだろ！」→ 比較表を見て「良いよ！」:
+# 12/10から買い目を「3連単 上位4点だけ(払戻そろえ)」に変更(src/tools/hit80.py の alloc_tan4。候補241Rで回収 前半79.5%/後半95.5%、
+# 今までの配分は 80.9%/87.0%(推定))。12/8〜9の実績(今までの配分)は12R 的中10・当たって増えた6・回収88.3%。
+HIT80_RULES = [("v_hit80", "🎯80%候補(新・自信S) 3連単4点(払戻そろえ)・10,000円(紙上)")]
 HIT80_AMT = 10000
 
 
@@ -1269,7 +1272,7 @@ def _run_hit80(state, target_date, session_name, stadium_code, race_number, odds
         kak = next(((tk, v) for k, tk, v in cand if k == "拡連複"), None)
         if not kak:
             return
-        alloc = H.alloc80(odds_s, probs, HIT80_AMT)
+        alloc = H.alloc_tan4(odds_s, probs, HIT80_AMT)
         if not alloc:
             return
         save_bet_tickets(state, [BetTicket(race_date=str(target_date), session=session_name, stadium_code=stadium_code,
