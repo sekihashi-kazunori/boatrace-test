@@ -1,7 +1,26 @@
 {
  "bank": 10300,
  "chain": 1,
- "pending": null,
+ "pending": {
+  "stadium_code": "22",
+  "race_number": 1,
+  "name": "福岡",
+  "alloc": [
+   [
+    "1-2-3",
+    6800
+   ],
+   [
+    "1-3-2",
+    3500
+   ]
+  ],
+  "stake": 10300,
+  "chain_races": [
+   "福岡7R"
+  ],
+  "date": "2026-12-09"
+ },
  "log": [],
  "chain_races": [
   "福岡7R"
