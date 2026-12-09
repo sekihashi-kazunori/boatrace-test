@@ -1,6 +1,6 @@
 {
- "bank": 10300,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": null,
  "log": [
   {
@@ -10,9 +10,14 @@
     "尼崎5R"
    ],
    "final": 0
+  },
+  {
+   "result": "日またぎ終了",
+   "races": [
+    "福岡7R"
+   ],
+   "final": 10300
   }
  ],
- "chain_races": [
-  "福岡7R"
- ]
+ "chain_races": []
 }

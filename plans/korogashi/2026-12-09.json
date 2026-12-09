@@ -1,0 +1,11 @@
+{
+ "bank": 10300,
+ "chain": 1,
+ "pending": null,
+ "log": [],
+ "chain_races": [
+  "福岡7R"
+ ],
+ "carried_from": "2026-12-08",
+ "carried_chain": 1
+}
