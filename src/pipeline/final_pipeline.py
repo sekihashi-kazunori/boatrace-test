@@ -1157,9 +1157,13 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         from src.tools.korogashi import KORO_S
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=KORO_S)
-        from src.tools.korogashi import YUME
+        # 2026-12-09夜 ご主人様「良いけど的中率下がらないか？」: 夢コロガシも本予想の全レース・3戦目も3連単2点
+        # (korogashi.py の YUME。比較: 221回 回収132% / 今までの3戦目3連複 107%)。今までの夢は YUME_S で並べて記録
+        from src.tools.korogashi import YUME, YUME_S
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
-                  ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=YUME, hon=hon)
+                  ana[0] if ana else None, deadline, is_s=True, cfg=YUME, hon=hon)
+        _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
+                  ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=YUME_S, hon=hon)
     except Exception as e:
         print(f"執事の本予想の失敗 {race_number}R: {e}")
 
@@ -1249,7 +1253,8 @@ def _save_tier(target_date, stadium_code, race_number, tier, top, prob, main=Fal
 # 2026-11-10 ご主人様「Sレースで2連チャンの練習してみるか」: コロガシ練習(紙上・集計外)。中身は src/tools/korogashi.py
 KORO_RULES = [("v_koro", "コロガシ(10,000円から・本予想の全レース・3連単2点・集計外)"),
               ("v_koro_s", "コロガシ比較(10,000円から・自信Sだけ・3連単2点・集計外)"),
-              ("v_koro3", "夢コロガシ(10,000円から・3連チャン目標・1〜3戦目すべて自信Sだけ・集計外)")]
+              ("v_koro3", "夢コロガシ(10,000円から・3連チャン目標・本予想の全レース・3戦目も3連単2点・集計外)"),
+              ("v_koro3_s", "夢コロガシ比較(10,000円から・自信Sだけ・3戦目3連複1点・集計外)")]
 
 
 # 2026-12-07夜 ご主人様「諦めないで的中率80%を目指すシステムを作りなさい！」「3連単と3連複と新システムで組んでみれば？」
