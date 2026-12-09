@@ -1,9 +1,15 @@
 {
- "bank": 20460,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": null,
- "log": [],
- "chain_races": [
-  "福岡1R"
- ]
+ "log": [
+  {
+   "result": "日またぎ終了",
+   "races": [
+    "福岡1R"
+   ],
+   "final": 20460
+  }
+ ],
+ "chain_races": []
 }
