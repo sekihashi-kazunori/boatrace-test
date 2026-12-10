@@ -1096,6 +1096,27 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
                                          for c in (f"1-{_x4}-4", f"1-{_y4}-4")])
         except Exception as e:
             print(f"4号艇攻め枠の記録失敗: {e}")
+        # 2026-12-11 ご主人様「本予想は今買い目2だけど、4から6にすれば？」「コロガシも今の2点掛けだと難しい」→ 比較表を見て「良いけど」:
+        # 4点版の本予想(v_gen4)と4点版のコロガシ(v_koro4)を紙上で並べて測る(本番の2点はそのまま)。
+        # 4点 = 執事の見立てと締切前オッズを半分ずつ混ぜた確率(🎯80%候補と同じ hit80.blend)の3連単 上位4点・均等買い。
+        # 比較(本予想の318R 11/21〜12/10・1レース1万円・実際の配当。条件は結果を見て選んだものではない):
+        #   今の2点  : 的中31% 倍率中央2.8倍 回収 前半83.5%/後半108.7%(全体95.3%)
+        #   4点(上位4): 的中53% 倍率中央1.6倍 回収 前半84.9%/後半105.0%(全体94.3%)
+        #   6点は 84〜85%(均等なら78〜82%)で入れない
+        #   コロガシ(2連チャン・元手1万): 今の2点 成功10〜14%・成功時 約8.7万円・回収86%/125%
+        #                                  4点     成功28〜36%・成功時 約2.3〜3.2万円・回収76%/112%
+        # 答えを見ていない12/11からの成績で今の2点を上回れば、比較表をご主人様に見せて入れ替えを相談する
+        try:
+            _t4 = _blend_top4(state, target_date, stadium_code, race_number, odds_s)
+            if _t4:
+                save_bet_tickets(state, [BetTicket(race_date=str(target_date), session=session_name,
+                                                   stadium_code=stadium_code, race_number=race_number, combination=c,
+                                                   amount=100, bet_type="v_gen4", odds=odds_s.get(c)) for c in _t4])
+                from src.tools.korogashi import KORO4
+                _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
+                          None, deadline, is_s=True, cfg=KORO4, alloc_fn=lambda t, _c=_t4: _even_alloc(_c, t))
+        except Exception as e:
+            print(f"4点版の本予想・コロガシの記録失敗: {e}")
         try:  # 旧・上位2点(2着固定)の記録(紙上・各100円)
             save_bet_tickets(state, [BetTicket(race_date=str(target_date), session=session_name,
                                                stadium_code=stadium_code, race_number=race_number, combination=c,
@@ -1307,6 +1328,8 @@ KORO_RULES = [("v_koro", "コロガシ(10,000円から・本予想の全レー�
 # 12/10から買い目を「3連単 上位4点だけ(払戻そろえ)」に変更(src/tools/hit80.py の alloc_tan4。候補241Rで回収 前半79.5%/後半95.5%、
 # 今までの配分は 80.9%/87.0%(推定))。12/8〜9の実績(今までの配分)は12R 的中10・当たって増えた6・回収88.3%。
 NEW_IDEA_RULES = [("v_yon", "4号艇攻め枠(1号艇頭・1-本予想の2艇-4・各100円・紙上)"),
+                  ("v_gen4", "4点版の本予想(混ぜた確率の3連単上位4点・各100円・紙上)"),
+                  ("v_koro4", "4点版のコロガシ(10,000円から・本予想の全レース・上位4点均等・2連チャン・紙上)"),
                   ("v_slot", "枠の外の本予想(朝・夕方の時間枠で見送ったレース・本予想と同じ2点・紙上)")]
 HIT80_RULES = [("v_hit80", "🎯80%候補(新・自信S) 3連単4点(払戻そろえ)・10,000円(紙上)")]
 HIT80_AMT = 10000
@@ -1344,6 +1367,30 @@ def _run_hit80(state, target_date, session_name, stadium_code, race_number, odds
         print(f"80%候補の失敗 {race_number}R: {e}")
 
 
+def _blend_top4(state, target_date, stadium_code, race_number, odds_s, n: int = 4) -> list[str] | None:
+    """2026-12-11: 4点版の本予想(v_gen4)・コロガシ(v_koro4)の買い目。このレースの最新の odds_snapshots の執事の確率
+    (_save_snapshot = 🎯80%候補と同じ)と締切前オッズを半分ずつ混ぜた確率(hit80.blend)の3連単 上位n点。"""
+    from src.tools import hit80 as H
+    with OrmSession(state) as db:
+        snap = db.scalars(select(OddsSnapshot).where(
+            OddsSnapshot.race_date == str(target_date), OddsSnapshot.stadium_code == stadium_code,
+            OddsSnapshot.race_number == int(race_number)).order_by(OddsSnapshot.id.desc())).first()
+    probs = json.loads(snap.probs_json) if snap is not None and snap.probs_json else {}
+    p = H.blend(odds_s, probs)
+    if not p:
+        return None
+    return sorted(p, key=lambda t: -p[t])[:n]
+
+
+def _even_alloc(combos: list[str], total: int) -> list[tuple[str, int]]:
+    """均等買い(100円単位)。割り切れない100円は上の目から1つずつ足す。"""
+    units = total // 100
+    if units < len(combos):
+        return []
+    base, extra = divmod(units, len(combos))
+    return [(c, (base + (1 if i < extra else 0)) * 100) for i, c in enumerate(combos)]
+
+
 def _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name, ana,
               deadline=None, is_s=True, cfg=None, hon=None, alloc_fn=None) -> None:
     try:
@@ -1360,15 +1407,17 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
             ok, rep = K.resolve(target_date, st, cfg)
             if rep:
                 print(rep)
-                notify_discord(rep)
-                time.sleep(1.2)
+                if not cfg.get("quiet"):  # 2026-12-11: 紙上の比較(v_koro4)は通知しない
+                    notify_discord(rep)
+                    time.sleep(1.2)
             K.save(target_date, st, cfg)
             return
         ok, rep = K.resolve(target_date, st, cfg)
         if rep:
             print(rep)
-            notify_discord(rep)
-            time.sleep(1.2)
+            if not cfg.get("quiet"):
+                notify_discord(rep)
+                time.sleep(1.2)
         if not ok:
             K.save(target_date, st, cfg)
             print(f"{lab}: 前のレースの結果待ちなので {stadium_name}{race_number}R は見送り(次の本予想レースで)")
@@ -1417,8 +1466,9 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
                + (f"\n※{n}戦目。当たれば{goal}連チャン成功！" if n >= goal
                   else f"\n※{n}戦目。当たったら払戻を全部、次の" + ("自信Sのレース" if cfg.get("s_only") else "本予想レース") + f"へ({goal}連チャンが目標)"))
         print(msg)
-        notify_discord(msg)
-        time.sleep(1.2)
+        if not cfg.get("quiet"):
+            notify_discord(msg)
+            time.sleep(1.2)
     except Exception as e:
         print(f"{(cfg or {}).get('label', 'コロガシ')}の失敗 {race_number}R: {e}")
 

@@ -47,6 +47,12 @@ YUME = {"dir": os.path.join("plans", "korogashi_yume"), "start": 10000, "goal": 
         "s_only": False, "all_main": True, "trio_last": False, "no_carry": True}
 YUME_S = {"dir": os.path.join("plans", "korogashi_yume_s"), "start": 10000, "goal": 3, "label": "夢コロガシ(自信Sだけ・比較)",
           "bt": "v_koro3_s", "s_only": True, "trio_last": True, "no_carry": True}
+# 2026-12-11 ご主人様「コロガシも今の2点掛けだと難しいと思う！」→ 比較表を見て「良いけど」:
+# 4点版のコロガシ(紙上・比較・通知なし)。本予想の全レースで、混ぜた確率の3連単 上位4点に均等(final_pipeline の _blend_top4)。
+# 2連チャン・日またぎ持ち越しありは通常のコロガシと同じ。比較(11/21〜12/10・元手1万・実際の配当):
+#   今の2点 成功10〜14%・成功時 約8.7万円・回収 前半86%/後半125% / 4点 成功28〜36%・成功時 約2.3〜3.2万円・回収76%/112%
+KORO4 = {"dir": os.path.join("plans", "korogashi4"), "start": START, "goal": GOAL, "label": "コロガシ4点(紙上・比較)",
+         "bt": "v_koro4", "s_only": False, "all_main": True, "quiet": True}
 # 2026-12-04夜 ご主人様「あと夢は日にち持ち越ししたらダメだよ！」: 夢コロガシは日をまたいで持ち越さない(no_carry)。
 # その日のうちに3連チャンにならなかった連チャンは、翌朝 前日の log に「日またぎ終了」(final=その時の払戻)として閉じ、
 # 今日は10,000円の1戦目からやり直す(手元に戻った額として数える)。通常のコロガシ(2連チャン)の持ち越しはこれまでどおり。
