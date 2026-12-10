@@ -1,26 +1,7 @@
 {
- "bank": 37200,
- "chain": 1,
- "pending": {
-  "stadium_code": "17",
-  "race_number": 5,
-  "name": "宮島",
-  "alloc": [
-   [
-    "1-2-6",
-    23200
-   ],
-   [
-    "1-6-2",
-    14000
-   ]
-  ],
-  "stake": 37200,
-  "chain_races": [
-   "宮島4R"
-  ],
-  "date": "2026-12-10"
- },
+ "bank": 10000,
+ "chain": 0,
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -28,9 +9,15 @@
     "尼崎1R"
    ],
    "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "宮島4R",
+    "宮島5R"
+   ],
+   "final": 0
   }
  ],
- "chain_races": [
-  "宮島4R"
- ]
+ "chain_races": []
 }
