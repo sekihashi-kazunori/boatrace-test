@@ -873,6 +873,20 @@ def _run_venue(state, target_date, session_name, stadium_code, race_number, odds
 AI3_RULES = [("ai3", "執事の本予想(レースの中身から・自信上位5%) 3連単 鉄板6点+穴1点・1R約1,500円")]
 
 
+def _main_two(rows, stadium_code, race_number, weather, top6) -> list[str]:
+    """本予想と同じ決め方の3連単2点(頭は執事の1番手、2着3着は裏表2点の確率の合計が一番高い2艇)。v_slot 用"""
+    import itertools as _it
+    from src.models import ai3
+    a_ = top6[0][0].split("-")[0]
+    pa = ai3.probs(rows, int(stadium_code), int(race_number), (weather or {}).get("wind"), (weather or {}).get("wave")) or {}
+    if not pa:
+        b_, c_ = top6[0][0].split("-")[1:]
+        return [top6[0][0], f"{a_}-{c_}-{b_}"]
+    oth = [str(l) for l in range(1, 7) if str(l) != a_]
+    x, y = max(_it.combinations(oth, 2), key=lambda t: pa.get(f"{a_}-{t[0]}-{t[1]}", 0) + pa.get(f"{a_}-{t[1]}-{t[0]}", 0))
+    return sorted((f"{a_}-{x}-{y}", f"{a_}-{y}-{x}"), key=lambda c: -pa.get(c, 0))
+
+
 def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_map, card, before_info, weather,
              stadium_name="", force=False, deadline=None) -> None:
     try:
@@ -958,11 +972,23 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         _now = datetime.now(ZoneInfo("Asia/Tokyo"))
         # 2026-11-16: 1日15Rに。15時までは5R・17時までは10Rまでにして、17時からのナイターに最低5R残す
         # 2026-11-21: 1日20Rまでに合わせて 15時まで7R・17時まで14R(ナイターに最低6R残す)
-        if n_done >= 7 and _now.hour < 15:
-            print(f"執事の本予想 {stadium_name}{race_number}R: 15時までの枠(7R)を使い切ったので見送り(夜の本命水面のために残す)")
-            return
-        if n_done >= 14 and _now.hour < 17:
-            print(f"執事の本予想 {stadium_name}{race_number}R: 17時までの枠(14R)を使い切ったので見送り(ナイターの6Rのために残す)")
+        if (n_done >= 7 and _now.hour < 15) or (n_done >= 14 and _now.hour < 17):
+            print(f"執事の本予想 {stadium_name}{race_number}R: " + ("15時までの枠(7R)" if _now.hour < 15 else "17時までの枠(14R)")
+                  + "を使い切ったので見送り")
+            # 2026-12-10 ご主人様「プラス思考で考えてシステム組まないと良くはならないよ！」→「良いよ」:
+            # 本予想は朝(〜12時)121%・夕方(15〜18時)118%と勝っている(11/21〜12/10、前半・後半とも100%以上。結果を見てから選んだ条件)。
+            # 枠を広げて朝・夕方にもっと買った場合を、枠で見送ったレースの「本予想と同じ決め方の2点」(各100円)として紙上で記録(v_slot)
+            try:
+                _c = _main_two(rows, stadium_code, race_number, weather, top6)
+                if _c:
+                    save_bet_tickets(state, [BetTicket(race_date=str(target_date), session=session_name,
+                                                       stadium_code=stadium_code, race_number=race_number, combination=c,
+                                                       amount=100, bet_type="v_slot",
+                                                       odds=(odds_map or {}).get(tuple(map(int, c.split("-")))))
+                                             for c in _c])
+                    print(f"枠の外の本予想(紙上) {stadium_name}{race_number}R: {' / '.join(_c)}")
+            except Exception as e:
+                print(f"枠の外の本予想(紙上)の失敗: {e}")
             return
         if n_done >= MAIN_MAX_PER_DAY:
             print(f"執事の本予想: 今日はすでに{n_done}R出したので見送り(1日20Rまで・自信S/A/B)")
@@ -1056,6 +1082,20 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
                                      race_number=race_number, combination=combo, amount=a, bet_type="gen", odds=o))
             lines.append(f"{combo} {a}円" + (f"({o}倍)" if o else ""))
         save_bet_tickets(state, tickets)
+        # 2026-12-10 ご主人様「新しい発想して的中率回収率上げないと！」→「良いよ」: 4号艇攻め枠(紙上・各100円・v_yon)。
+        # 3着を外した108R(11/21〜12/10)で実際の3着は4号艇が最多の38R。1号艇頭で本予想の2艇に4号艇がいない時、
+        # 「1-(本予想の2艇)-4」の2点を並べて記録する。同じ期間の試算(結果を見てから作った形): その223Rで 的中17%・
+        # 回収 前半107% / 後半78%、本予想と合わせた4点なら 的中46〜51%・回収92〜93%
+        try:
+            _h4, _x4, _y4 = picks[0][0].split("-")
+            if _h4 == "1" and "4" not in (_x4, _y4):
+                save_bet_tickets(state, [BetTicket(race_date=str(target_date), session=session_name,
+                                                   stadium_code=stadium_code, race_number=race_number, combination=c,
+                                                   amount=100, bet_type="v_yon",
+                                                   odds=(odds_map or {}).get(tuple(map(int, c.split("-")))))
+                                         for c in (f"1-{_x4}-4", f"1-{_y4}-4")])
+        except Exception as e:
+            print(f"4号艇攻め枠の記録失敗: {e}")
         try:  # 旧・上位2点(2着固定)の記録(紙上・各100円)
             save_bet_tickets(state, [BetTicket(race_date=str(target_date), session=session_name,
                                                stadium_code=stadium_code, race_number=race_number, combination=c,
@@ -1266,6 +1306,8 @@ KORO_RULES = [("v_koro", "コロガシ(10,000円から・本予想の全レー�
 # 2026-12-09夜 ご主人様「80%は始めたばかりだろ！回収率悪いのは、お前の買い目が、悪いだけだろ！」→ 比較表を見て「良いよ！」:
 # 12/10から買い目を「3連単 上位4点だけ(払戻そろえ)」に変更(src/tools/hit80.py の alloc_tan4。候補241Rで回収 前半79.5%/後半95.5%、
 # 今までの配分は 80.9%/87.0%(推定))。12/8〜9の実績(今までの配分)は12R 的中10・当たって増えた6・回収88.3%。
+NEW_IDEA_RULES = [("v_yon", "4号艇攻め枠(1号艇頭・1-本予想の2艇-4・各100円・紙上)"),
+                  ("v_slot", "枠の外の本予想(朝・夕方の時間枠で見送ったレース・本予想と同じ2点・紙上)")]
 HIT80_RULES = [("v_hit80", "🎯80%候補(新・自信S) 3連単4点(払戻そろえ)・10,000円(紙上)")]
 HIT80_AMT = 10000
 
