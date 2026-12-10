@@ -1,24 +1,7 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": {
-  "stadium_code": "19",
-  "race_number": 6,
-  "name": "下関",
-  "alloc": [
-   [
-    "1-4-2",
-    7100
-   ],
-   [
-    "1-2-4",
-    2900
-   ]
-  ],
-  "stake": 10000,
-  "chain_races": [],
-  "date": "2026-12-10"
- },
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -32,6 +15,13 @@
    "races": [
     "宮島4R",
     "宮島5R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "下関6R"
    ],
    "final": 0
   }
