@@ -1,2 +1,25 @@
-ナイター 下関12R: 締切まで12分 → 待機
-ナイター 蒲郡12R: 締切まで19分 → 待機
+直前情報ページ status_code=200 本文長=46687文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 0, 'wave': 1, 'weather': '雨'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.73, 2: 6.77, 3: 6.78, 4: 6.75, 5: 6.72, 6: 6.75}
+チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.0}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 下関12R: 集中度36.3% (本予想15/0R・残り2R・下限47%)
+単複記録 19 12R 1号艇 単1.0 複1.2 進入1  売上 賭け
+執事の本予想 下関12R: 本命水面(1号艇11R中8勝)
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 下関12R: 一番の買い目1-2-3 確率11.6% 級None 本予想レースFalse
+似たレース 下関12R: 本命率17%
+さん吉型 下関12R: 見送り(1着確率72% 期待値0.83)
+ナイター 蒲郡12R: 締切まで16分 → 待機
