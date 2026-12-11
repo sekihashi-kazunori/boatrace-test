@@ -1331,8 +1331,12 @@ NEW_IDEA_RULES = [("v_yon", "4号艇攻め枠(1号艇頭・1-本予想の2艇-4�
                   ("v_gen4", "4点版の本予想(混ぜた確率の3連単上位4点・各100円・紙上)"),
                   ("v_koro4", "4点版のコロガシ(10,000円から・本予想の全レース・上位4点均等・2連チャン・紙上)"),
                   ("v_slot", "枠の外の本予想(朝・夕方の時間枠で見送ったレース・本予想と同じ2点・紙上)")]
-HIT80_RULES = [("v_hit80", "🎯80%候補(新・自信S) 3連単4点(払戻そろえ)・10,000円(紙上)")]
-HIT80_AMT = 10000
+# 2026-12-11夜 ご主人様「今後は80%は1000円で買い目出す様にして下さい！」「安定したら掛金増やして行きます！」:
+# 1レースの賭け金を 10,000円 → 1,000円 にする(買い目の決め方・配分の手順は同じ。100円単位なので配分は粗くなる)。
+# 比較(12/8〜12/11 の候補36R・記録の odds で3連単上位4点を配分し直し・実際の配当):
+#   10,000円 回収100.5%・的中22/36・当たって増えた22/36 / 1,000円 回収97.5%・的中22/36・当たって増えた20/36
+HIT80_RULES = [("v_hit80", "🎯80%候補(新・自信S) 3連単4点(払戻そろえ)・1,000円(紙上)")]
+HIT80_AMT = 1000
 
 
 def _run_hit80(state, target_date, session_name, stadium_code, race_number, odds_map, indexed, stadium_name="",
@@ -1357,7 +1361,7 @@ def _run_hit80(state, target_date, session_name, stadium_code, race_number, odds
         tan = next(((tk, v) for k, tk, v in cand if k == "単勝"), None)
         msg = (f"🎯 **80%候補(新・自信S)** {stadium_name}{race_number}R" + (f"(締切{deadline})" if deadline else "")
                + f"\n拡連複 {kak[0]} 確率{kak[1] * 100:.0f}%" + (f" / 単勝 {tan[0]} 確率{tan[1] * 100:.0f}%" if tan else "")
-               + "\n【10,000円の配分】\n" + "\n".join(("・3連複 " if "=" in c else "・3連単 ") + f"{c} {a:,}円" for c, a in alloc)
+               + f"\n【{HIT80_AMT:,}円の配分】\n" + "\n".join(("・3連複 " if "=" in c else "・3連単 ") + f"{c} {a:,}円" for c, a in alloc)
                + "\n※紙上")
         print(msg)
         notify_discord(msg)
