@@ -1,24 +1,22 @@
 {
- "bank": 27560,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": {
-  "stadium_code": "05",
+  "stadium_code": "09",
   "race_number": 12,
-  "name": "多摩川",
+  "name": "津",
   "alloc": [
    [
     "1-2-3",
-    18300
+    5800
    ],
    [
     "1-3-2",
-    9200
+    4200
    ]
   ],
-  "stake": 27500,
-  "chain_races": [
-   "尼崎10R"
-  ],
+  "stake": 10000,
+  "chain_races": [],
   "date": "2026-12-11"
  },
  "log": [
@@ -50,9 +48,15 @@
     "多摩川9R"
    ],
    "final": 54800
+  },
+  {
+   "result": "成功",
+   "races": [
+    "尼崎10R",
+    "多摩川12R"
+   ],
+   "final": 60720
   }
  ],
- "chain_races": [
-  "尼崎10R"
- ]
+ "chain_races": []
 }
