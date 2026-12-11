@@ -199,15 +199,17 @@ def alloc_tan4(odds: dict, probs: dict, total: int, n: int = 4) -> list[tuple[st
     t3 = [t for t in sorted(p, key=lambda t: -p[t])[:n] if odds.get(t)]
     if len(t3) < n:
         return []
-    w = {t: 1 / float(odds[t]) for t in t3}
-    s = sum(w.values())
+    # 2026-12-11夜 ご主人様「10000から1000にしてガミるのは君の配分のミスです！金額のせいにしないで欲しい！」:
+    # 100円単位の割り振りを「各目1枚(100円)から始め、その時点で払戻が一番少ない目に100円ずつ足す」に直す
+    # (どれが当たっても一番少ない払戻が最大になる = 払戻そろえを100円単位で正しくやる)。今までは比率を切り捨ててから
+    # 余りを足していたので、1,000円だと低いオッズの目が足りずトリガミが出た。
+    # 比較(12/8〜12/11 の候補36R・記録の odds・実際の配当。的中はどれも22/36で同じ):
+    #   1,000円  今まで 回収97.5%・当たって増えた20/36・トリガミ2 / 直した後 回収108.6%・増えた22/36・トリガミ0
+    #   10,000円 今まで 回収100.5%・増えた22/36・トリガミ0       / 直した後 回収101.3%・増えた22/36・トリガミ0
+    o = {t: float(odds[t]) for t in t3}
     units = total // 100
-    alloc = {t: max(1, int(units * w[t] / s)) for t in t3}
-    while sum(alloc.values()) > units:
-        k = max(alloc, key=lambda t: alloc[t])
-        alloc[k] -= 1
-    for t in sorted(t3, key=lambda t: -w[t]):  # 余りはオッズの低い(払戻が少ない)目から100円ずつ
-        if sum(alloc.values()) >= units:
-            break
-        alloc[t] += 1
+    alloc = {t: 1 for t in t3}
+    while sum(alloc.values()) < units:
+        k = min(t3, key=lambda t: (alloc[t] * o[t], o[t]))
+        alloc[k] += 1
     return [(t, a * 100) for t, a in alloc.items() if a > 0]
