@@ -1,0 +1,30 @@
+{
+ "bank": 18000,
+ "chain": 1,
+ "pending": {
+  "stadium_code": "23",
+  "race_number": 1,
+  "name": "唐津",
+  "alloc": [
+   [
+    "1-3-5",
+    10700
+   ],
+   [
+    "1-5-3",
+    7300
+   ]
+  ],
+  "stake": 18000,
+  "chain_races": [
+   "若松12R"
+  ],
+  "date": "2026-12-12"
+ },
+ "log": [],
+ "chain_races": [
+  "若松12R"
+ ],
+ "carried_from": "2026-12-11",
+ "carried_chain": 1
+}
