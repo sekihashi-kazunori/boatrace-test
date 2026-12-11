@@ -1,30 +1,32 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 8250,
+ "chain": 1,
  "pending": {
-  "stadium_code": "11",
-  "race_number": 7,
-  "name": "びわこ",
+  "stadium_code": "05",
+  "race_number": 9,
+  "name": "多摩川",
   "alloc": [
    [
-    "1-2-3",
-    2500
+    "1-3-4",
+    2100
    ],
    [
     "1-3-2",
-    2500
+    2100
    ],
    [
-    "2-3-1",
-    2500
+    "1-3-5",
+    2000
    ],
    [
-    "2-1-3",
-    2500
+    "1-4-3",
+    2000
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 8200,
+  "chain_races": [
+   "びわこ7R"
+  ],
   "date": "2026-12-11"
  },
  "log": [
@@ -44,5 +46,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "びわこ7R"
+ ]
 }
