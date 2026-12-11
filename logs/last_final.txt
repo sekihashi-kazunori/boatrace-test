@@ -1,8 +1,37 @@
-直前情報ページ status_code=200 本文長=46337文字
+直前情報ページ status_code=200 本文長=46335文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
 展示タイム取得件数: 5件（本来6件） 中身={1: 6.74, 2: 6.77, 4: 6.76, 5: 6.77, 6: 6.75}
 チルト取得件数: 5件（本来6件） 中身={1: -0.5, 2: -0.5, 4: 0.0, 5: -0.5, 6: 0.0}
-ナイター 下関12R: 展示タイム5/6艇・締切まで8分 → 展示待ち
-ナイター 蒲郡12R: 締切まで15分 → 待機
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 60件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 下関12R: 集中度0.0% (本予想14/0R・残り2R・下限47%)
+単複記録 19 12R 1号艇 単1.8 複1.0 進入1  売上 賭け
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 下関12R: 一番の買い目1-2-5 確率22.6% 級S 本予想レースFalse
+似たレース 下関12R: 本命率57%
+🎯的中率重視 下関12R: 本命率57% 3連複 1=2=5(45%) / 1=2=4(30%)
+さん吉型 下関12R: 1着確率72% 期待値1.10 1-2-5 300円 1-5-2 300円 1-2-4 100円 1-5-4 100円 1-4-2 100円 1-4-5 100円
+3着の押さえ v_3rd: 下関12R 1-2-4 / 1-5-4
+🎩 **執事の本予想** 下関12R(締切20:38)  自信S・🎯的中率重視(似たレースの本命率57%)
+【3連単】
+・鉄板 1-2-5 100円(3.6倍)
+・鉄板 1-5-2 100円(10.7倍)
+投資：200円(3連単200円) ※紙上
+【根拠】1号艇(A2・頭): 勝率2位・展示1位・展示ST1位(.00) / 2号艇(A2・相手): 勝率1位・モーター2位・展示ST2位(.02) / 4号艇(B1・相手): モーター1位・進入3コース / 5号艇(A2・相手): 当地2位・進入4コース / 風1m
+Discord response: 204 
+コロガシ: 前のレースの結果待ちなので 下関12R は見送り(次の本予想レースで)
+コロガシ(自信Sだけ・比較): 前のレースの結果待ちなので 下関12R は見送り(次の本予想レースで)
+夢コロガシ: 前のレースの結果待ちなので 下関12R は見送り(次の本予想レースで)
+夢コロガシ(自信Sだけ・比較): 前のレースの結果待ちなので 下関12R は見送り(次の本予想レースで)
+ナイター 蒲郡12R: 締切まで12分 → 待機
