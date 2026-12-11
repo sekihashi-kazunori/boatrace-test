@@ -1,9 +1,32 @@
-ナイター 若松10R: 締切まで11分 → 待機
-ナイター 下関10R: 締切まで22分 → 待機
-ナイター 蒲郡10R: 締切まで31分 → 待機
-ナイター 若松11R: 締切まで44分 → 待機
-ナイター 下関11R: 締切まで53分 → 待機
-ナイター 蒲郡11R: 締切まで60分 → 待機
-ナイター 若松12R: 締切まで76分 → 待機
-ナイター 下関12R: 締切まで84分 → 待機
-ナイター 蒲郡12R: 締切まで91分 → 待機
+直前情報ページ status_code=200 本文長=46588文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.76, 2: 6.76, 3: 6.81, 4: 6.87, 5: 6.75, 6: 6.81}
+チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.0}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 若松10R: 集中度29.6% (本予想12/0R・残り9R・下限47%)
+実験枠② 10R 5点: 5-1-3(67.3倍) 1-5-3(18.5倍) 1-5-4(31.1倍) 1-5-2(37.3倍) 1-5-6(41.5倍)
+単複記録 20 10R 1号艇 単1.0 複1.0 進入1  売上 賭け
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 若松10R: 一番の買い目1-3-2 確率10.3% 級None 本予想レースFalse
+似たレース 若松10R: 本命率3%
+さん吉型 若松10R: 1着確率76% 期待値1.38 1-2-3 300円 1-3-2 300円 1-2-5 100円 1-3-5 100円 1-5-2 100円 1-5-3 100円
+ナイター 下関10R: 締切まで18分 → 待機
+ナイター 蒲郡10R: 締切まで27分 → 待機
+ナイター 若松11R: 締切まで40分 → 待機
+ナイター 下関11R: 締切まで49分 → 待機
+ナイター 蒲郡11R: 締切まで56分 → 待機
+ナイター 若松12R: 締切まで72分 → 待機
+ナイター 下関12R: 締切まで80分 → 待機
+ナイター 蒲郡12R: 締切まで87分 → 待機
