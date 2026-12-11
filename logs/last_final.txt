@@ -1,64 +1,28 @@
-直前情報ページ status_code=200 本文長=46807文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 0, 'weather': '曇り'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.72, 2: 6.69, 3: 6.75, 4: 6.77, 5: 6.81, 6: 6.82}
-チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: -0.5, 3: -0.5, 4: -0.5, 5: -0.5, 6: -0.5}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-v2モデル(1着・2着・3着)を使用
-デイ 尼崎12R: 集中度47.5% (本予想10/0R・残り5R・下限47%)
-デイ 尼崎12R: 割高な本命を外す 1-4-2(0.78) 1-4-6(0.74)
-単複記録 13 12R 1号艇 単1.2 複1.0 進入1  売上 賭け
-執事の本予想 尼崎12R: 本命水面(1号艇11R中7勝)
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-執事の本予想 尼崎12R: 一番の買い目1-2-4 確率12.9% 級A 本予想レースFalse
-似たレース 尼崎12R: 本命率33%
-さん吉型 尼崎12R: 1着確率73% 期待値1.16 1-2-4 300円 1-4-2 300円 1-2-3 100円 1-4-3 100円 1-3-2 100円 1-3-4 100円
-コロガシ4点(紙上・比較): 前のレースの結果待ちなので 尼崎12R は見送り(次の本予想レースで)
-3着の押さえ v_3rd: 尼崎12R 1-2-3 / 1-4-3
-🎩 **執事の本予想** 尼崎12R(締切16:15)  自信A・似たレースの本命率33%
-【3連単】
-・鉄板 1-2-4 100円(4.6倍)
-・鉄板 1-4-2 100円(5.0倍)
-投資：200円(3連単200円) ※紙上
-【根拠】1号艇(A1・頭): 勝率2位・当地2位・展示2位 / 2号艇(A2・相手): モーター2位・展示1位 / 4号艇(A2・相手): 勝率1位・展示ST2位(.13) / 風2m
-Discord response: 204 
-コロガシ: 前のレースの結果待ちなので 尼崎12R は見送り(次の本予想レースで)
-夢コロガシ: 前のレースの結果待ちなので 尼崎12R は見送り(次の本予想レースで)
-デイ 蒲郡3R: 締切まで13分 → 待機
-デイ 若松4R: 締切まで28分 → 待機
-デイ 下関4R: 締切まで36分 → 待機
-デイ 蒲郡4R: 締切まで45分 → 待機
-ナイター 若松5R: 締切まで54分 → 待機
-ナイター 下関5R: 締切まで63分 → 待機
-ナイター 蒲郡5R: 締切まで72分 → 待機
-ナイター 若松6R: 締切まで81分 → 待機
-ナイター 下関6R: 締切まで90分 → 待機
-ナイター 蒲郡6R: 締切まで99分 → 待機
-ナイター 若松7R: 締切まで108分 → 待機
-ナイター 下関7R: 締切まで117分 → 待機
-ナイター 蒲郡7R: 締切まで126分 → 待機
-ナイター 若松8R: 締切まで136分 → 待機
-ナイター 下関8R: 締切まで146分 → 待機
-ナイター 蒲郡8R: 締切まで156分 → 待機
-ナイター 若松9R: 締切まで167分 → 待機
-ナイター 下関9R: 締切まで177分 → 待機
-ナイター 蒲郡9R: 締切まで187分 → 待機
-ナイター 若松10R: 締切まで198分 → 待機
-ナイター 下関10R: 締切まで209分 → 待機
-ナイター 蒲郡10R: 締切まで218分 → 待機
-ナイター 若松11R: 締切まで231分 → 待機
-ナイター 下関11R: 締切まで240分 → 待機
-ナイター 蒲郡11R: 締切まで247分 → 待機
-ナイター 若松12R: 締切まで263分 → 待機
-ナイター 下関12R: 締切まで271分 → 待機
-ナイター 蒲郡12R: 締切まで278分 → 待機
+デイ 蒲郡3R: 締切まで10分 → 待機
+デイ 若松4R: 締切まで25分 → 待機
+デイ 下関4R: 締切まで33分 → 待機
+デイ 蒲郡4R: 締切まで42分 → 待機
+ナイター 若松5R: 締切まで51分 → 待機
+ナイター 下関5R: 締切まで60分 → 待機
+ナイター 蒲郡5R: 締切まで69分 → 待機
+ナイター 若松6R: 締切まで78分 → 待機
+ナイター 下関6R: 締切まで87分 → 待機
+ナイター 蒲郡6R: 締切まで96分 → 待機
+ナイター 若松7R: 締切まで105分 → 待機
+ナイター 下関7R: 締切まで114分 → 待機
+ナイター 蒲郡7R: 締切まで123分 → 待機
+ナイター 若松8R: 締切まで133分 → 待機
+ナイター 下関8R: 締切まで143分 → 待機
+ナイター 蒲郡8R: 締切まで153分 → 待機
+ナイター 若松9R: 締切まで164分 → 待機
+ナイター 下関9R: 締切まで174分 → 待機
+ナイター 蒲郡9R: 締切まで184分 → 待機
+ナイター 若松10R: 締切まで195分 → 待機
+ナイター 下関10R: 締切まで206分 → 待機
+ナイター 蒲郡10R: 締切まで215分 → 待機
+ナイター 若松11R: 締切まで228分 → 待機
+ナイター 下関11R: 締切まで237分 → 待機
+ナイター 蒲郡11R: 締切まで244分 → 待機
+ナイター 若松12R: 締切まで260分 → 待機
+ナイター 下関12R: 締切まで268分 → 待機
+ナイター 蒲郡12R: 締切まで275分 → 待機
