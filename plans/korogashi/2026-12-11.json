@@ -1,24 +1,22 @@
 {
- "bank": 17820,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": {
-  "stadium_code": "05",
-  "race_number": 9,
-  "name": "多摩川",
+  "stadium_code": "13",
+  "race_number": 10,
+  "name": "尼崎",
   "alloc": [
    [
-    "1-3-4",
-    13700
+    "1-6-4",
+    4700
    ],
    [
-    "1-4-3",
-    4100
+    "1-4-6",
+    5300
    ]
   ],
-  "stake": 17800,
-  "chain_races": [
-   "びわこ7R"
-  ],
+  "stake": 10000,
+  "chain_races": [],
   "date": "2026-12-11"
  },
  "log": [
@@ -42,9 +40,15 @@
     "宮島6R"
    ],
    "final": 0
+  },
+  {
+   "result": "成功",
+   "races": [
+    "びわこ7R",
+    "多摩川9R"
+   ],
+   "final": 54800
   }
  ],
- "chain_races": [
-  "びわこ7R"
- ]
+ "chain_races": []
 }
