@@ -1,7 +1,26 @@
 {
  "bank": 35400,
  "chain": 1,
- "pending": null,
+ "pending": {
+  "stadium_code": "18",
+  "race_number": 4,
+  "name": "徳山",
+  "alloc": [
+   [
+    "1-2-4",
+    28200
+   ],
+   [
+    "1-4-2",
+    7200
+   ]
+  ],
+  "stake": 35400,
+  "chain_races": [
+   "唐津1R"
+  ],
+  "date": "2026-12-12"
+ },
  "log": [],
  "chain_races": [
   "唐津1R"
