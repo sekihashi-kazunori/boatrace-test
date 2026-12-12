@@ -14,10 +14,12 @@ for r in csv.DictReader(open('keiba_paper/2026-12-13_hanshinjf_yume.csv')):
     k=tuple(int(x) for x in r['combination'].replace('=','-').split('-'))
     if r['type']=='3連複': fuku[tuple(sorted(k))]=fuku.get(tuple(sorted(k)),0)+int(r['amount'])
     else: tan[k]=tan.get(k,0)+int(r['amount'])
-add_f={(1,7,9):1000,(1,3,17):300,(1,3,12):100}
+add_f={(1,7,9):1200,(1,3,17):300,(1,3,12):200,(7,9,17):100,(1,9,15):100,(1,9,16):100}  # 12/13 ご主人様「ガミらない？」→ トリガミの組を15,000円以上に
 add_t={(1,3,9):200,(9,3,1):200}
 for k,a in add_f.items(): fuku[k]=fuku.get(k,0)+a
 for k,a in add_t.items(): tan[k]=tan.get(k,0)+a
+# 財源: 3連複で15,000円以上戻る 9→1→2・6・15・16・18 と、1→13→17 を外す
+for k in [(9,1,2),(9,1,6),(9,1,15),(9,1,16),(9,1,18),(1,13,17)]: tan.pop(k)
 if __name__=='__main__':
     for name,T in [('執事の見立て',v2.T),('32人の合議',tp.T_tip),('半々',tp.T_mix)]:
         c,h,pr,md,r=tp.ev(T,fuku,tan); print(f"{name}: 投資{c} 当たる{h*100:.1f}% 黒字{pr*100:.1f}% トリガミ{(h-pr)*100:.1f}% 中央値{int(md):,} 推定回収{r*100:.0f}%")
