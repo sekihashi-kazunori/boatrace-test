@@ -4,5 +4,20 @@
 水面気象: {'wind': 3, 'wave': 3, 'weather': '晴'}
 展示タイム取得件数: 3件（本来6件） 中身={2: 6.73, 5: 6.73, 6: 6.7}
 チルト取得件数: 3件（本来6件） 中身={2: 0.0, 5: -0.5, 6: 0.0}
-ナイター 下関12R: 展示タイム3/6艇・締切まで9分 → 展示待ち
-ナイター 住之江12R: 締切まで16分 → 待機
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 6件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 下関12R: 集中度0.0% (本予想20/0R・残り2R・下限47%)
+執事の本予想 下関12R: 本命水面(1号艇11R中8勝)
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 下関12R: 一番の買い目2-5-6 確率20.6% 級S 本予想レースFalse
+執事の本予想: 今日はすでに20R出したので見送り(1日20Rまで・自信S/A/B)
+ナイター 住之江12R: 締切まで12分 → 待機
