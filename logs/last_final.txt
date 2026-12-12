@@ -1,29 +1,6 @@
-直前情報ページ status_code=200 本文長=46404文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 3, 'wave': 1, 'weather': '晴'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.95, 2: 6.95, 3: 6.95, 4: 6.95, 5: 6.87, 6: 6.94}
-チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: -0.5, 3: -0.5, 4: -0.5, 5: -0.5, 6: -0.5}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-v2モデル(1着・2着・3着)を使用
-ナイター 住之江10R: 集中度36.8% (本予想18/0R・残り7R・下限47%)
-単複記録 12 10R 1号艇 単1.7 複1.1 進入1  売上 賭け
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-執事の本予想 住之江10R: 一番の買い目1-2-3 確率9.6% 級None 本予想レースFalse
-似たレース 住之江10R: 本命率27%
-さん吉型 住之江10R: 見送り(1着確率60% 期待値0.83)
-ナイター 若松11R: 締切まで18分 → 待機
-ナイター 下関11R: 締切まで27分 → 待機
-ナイター 住之江11R: 締切まで36分 → 待機
-ナイター 若松12R: 締切まで50分 → 待機
-ナイター 下関12R: 締切まで58分 → 待機
-ナイター 住之江12R: 締切まで65分 → 待機
+ナイター 若松11R: 締切まで15分 → 待機
+ナイター 下関11R: 締切まで24分 → 待機
+ナイター 住之江11R: 締切まで33分 → 待機
+ナイター 若松12R: 締切まで47分 → 待機
+ナイター 下関12R: 締切まで55分 → 待機
+ナイター 住之江12R: 締切まで62分 → 待機
