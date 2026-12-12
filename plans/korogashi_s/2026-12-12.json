@@ -1,22 +1,24 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 26680,
+ "chain": 1,
  "pending": {
-  "stadium_code": "20",
-  "race_number": 6,
-  "name": "若松",
+  "stadium_code": "19",
+  "race_number": 7,
+  "name": "下関",
   "alloc": [
    [
-    "1-3-2",
-    5800
+    "1-6-2",
+    19500
    ],
    [
-    "1-2-3",
-    4200
+    "1-2-6",
+    7100
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 26600,
+  "chain_races": [
+   "若松6R"
+  ],
   "date": "2026-12-12"
  },
  "log": [
@@ -43,7 +45,9 @@
    "final": 0
   }
  ],
- "chain_races": [],
+ "chain_races": [
+  "若松6R"
+ ],
  "carried_from": "2026-12-11",
  "carried_chain": 1
 }

@@ -2,17 +2,17 @@
  "bank": 10000,
  "chain": 0,
  "pending": {
-  "stadium_code": "12",
-  "race_number": 5,
-  "name": "住之江",
+  "stadium_code": "19",
+  "race_number": 7,
+  "name": "下関",
   "alloc": [
    [
-    "1-3-6",
-    6800
+    "1-6-2",
+    7300
    ],
    [
-    "1-6-3",
-    3200
+    "1-2-6",
+    2700
    ]
   ],
   "stake": 10000,
@@ -61,6 +61,13 @@
    "result": "失敗",
    "races": [
     "下関2R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "住之江5R"
    ],
    "final": 0
   }
