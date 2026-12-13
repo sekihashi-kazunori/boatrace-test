@@ -1,10 +1,80 @@
-ナイター 住之江10R: 締切まで13分 → 待機
-ナイター 丸亀10R: 締切まで21分 → 待機
-ナイター 若松11R: 締切まで30分 → 待機
-ナイター 下関11R: 締切まで37分 → 待機
-ナイター 住之江11R: 締切まで43分 → 待機
-ナイター 丸亀11R: 締切まで49分 → 待機
-ナイター 若松12R: 締切まで63分 → 待機
-ナイター 下関12R: 締切まで68分 → 待機
-ナイター 住之江12R: 締切まで73分 → 待機
-ナイター 丸亀12R: 締切まで78分 → 待機
+直前情報ページ status_code=200 本文長=46612文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 2, 'wave': 1, 'weather': '雨'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.89, 2: 6.87, 3: 6.9, 4: 6.89, 5: 6.86, 6: 6.92}
+チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: -0.5, 3: -0.5, 4: -0.5, 5: -0.5, 6: -0.5}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 住之江10R: 集中度35.8% (本予想18/0R・残り10R・下限47%)
+単複記録 12 10R 1号艇 単1.0 複1.0 進入1  売上 賭け
+🎯 **80%候補(新・自信S)** 住之江10R(締切19:40)
+拡連複 1=2 確率56%
+【1,000円の配分】
+・3連単 1-2-6 300円
+・3連単 1-2-3 200円
+・3連単 1-6-2 300円
+・3連単 1-2-4 200円
+※紙上
+Discord response: 204 
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 住之江10R: 一番の買い目1-2-6 確率15.6% 級A 本予想レースFalse
+似たレース 住之江10R: 本命率30%
+さん吉型 住之江10R: 1着確率59% 期待値1.43 1-2-6 300円 1-6-2 300円 1-2-5 100円 1-6-5 100円 1-5-2 100円 1-5-6 100円
+予想家会議 住之江10R: 執事1-2-6 / みなも1-2-6 / 公式PC1-2-6 → 3連単 1-2-6 1-6-2 + 3連複 1=2=6
+🎲 コロガシ4点(紙上・比較) 若松10R ◎的中 1-2-3(510円) → 22,700円が29,070円に！ 2連チャン
+🎉 2連チャン成功！ 10,000円 → 29,070円。次は10,000円からやり直し
+🎲 **コロガシ4点(紙上・比較)(1戦目)** 住之江10R(締切19:40)  元手10,000円
+・1-2-6 2,500円(6.4倍)
+・1-2-3 2,500円(14.8倍)
+・1-6-2 2,500円(9.5倍)
+・1-2-4 2,500円(18.1倍)
+※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
+3着の押さえ v_out3: 住之江10R 1-2-5 / 1-6-5
+3着の押さえ v_3rd: 住之江10R 1-2-5 / 1-6-5
+🎩 **執事の本予想** 住之江10R(締切19:40)  自信A・似たレースの本命率30%
+【3連単】
+・鉄板 1-2-6 100円(6.4倍)
+・鉄板 1-6-2 100円(9.5倍)
+投資：200円(3連単200円) ※紙上
+【根拠】1号艇(A2・頭): 当地1位・展示でF(.01) / 2号艇(A1・頭): 勝率2位・モーター1位・展示2位・進入3コース / 6号艇(A1・相手): 勝率1位・当地2位・進入2コース / 風2m
+Discord response: 204 
+🎲 コロガシ 若松10R ◎的中 1-2-3(510円) → 33,600円が106,590円に！ 2連チャン
+🎉 2連チャン成功！ 10,000円 → 106,590円。次は10,000円からやり直し
+Discord response: 204 
+🎲 **コロガシ(1戦目)** 住之江10R(締切19:40)  元手10,000円
+・1-2-6 6,000円(6.4倍)
+・1-6-2 4,000円(9.5倍)
+※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
+Discord response: 204 
+🎲 コロガシ(2戦目も3連単2点・比較) 若松10R ◎的中 1-2-3(510円) → 33,600円が106,590円に！ 2連チャン
+🎉 2連チャン成功！ 10,000円 → 106,590円。次は10,000円からやり直し
+🎲 **コロガシ(2戦目も3連単2点・比較)(1戦目)** 住之江10R(締切19:40)  元手10,000円
+・1-2-6 6,000円(6.4倍)
+・1-6-2 4,000円(9.5倍)
+※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
+🎲 夢コロガシ 若松10R ◎的中 1-2-3(510円) → 33,600円が106,590円に！ 2連チャン
+Discord response: 204 
+🎲 **夢コロガシ(3戦目)** 住之江10R(締切19:40)  元手106,500円
+・1-2-6 63,600円(6.4倍)
+・1-6-2 42,900円(9.5倍)
+※3戦目。当たれば3連チャン成功！
+Discord response: 204 
+ナイター 丸亀10R: 締切まで18分 → 待機
+ナイター 若松11R: 締切まで27分 → 待機
+ナイター 下関11R: 締切まで34分 → 待機
+ナイター 住之江11R: 締切まで40分 → 待機
+ナイター 丸亀11R: 締切まで46分 → 待機
+ナイター 若松12R: 締切まで60分 → 待機
+ナイター 下関12R: 締切まで65分 → 待機
+ナイター 住之江12R: 締切まで70分 → 待機
+ナイター 丸亀12R: 締切まで75分 → 待機
