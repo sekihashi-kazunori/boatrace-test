@@ -1,25 +1,36 @@
 [_get] curlも失敗 status=403
 ナイター 下関7R: 直前情報取得失敗 403 Client Error: Forbidden for url: https://www.boatrace.jp/owpc/pc/race/beforeinfo?rno=7&jcd=19&hd=20261213
-ナイター 下関7R: 展示タイム0/6艇・締切まで6分 → 展示待ち
-ナイター 住之江7R: 締切まで13分 → 待機
-ナイター 丸亀7R: 締切まで20分 → 待機
-ナイター 若松8R: 締切まで27分 → 待機
-ナイター 下関8R: 締切まで34分 → 待機
-ナイター 住之江8R: 締切まで41分 → 待機
-ナイター 丸亀8R: 締切まで48分 → 待機
-ナイター 若松9R: 締切まで56分 → 待機
-ナイター 下関9R: 締切まで64分 → 待機
-ナイター 住之江9R: 締切まで71分 → 待機
-ナイター 丸亀9R: 締切まで78分 → 待機
-ナイター 若松10R: 締切まで86分 → 待機
-ナイター 下関10R: 締切まで94分 → 待機
-ナイター 住之江10R: 締切まで102分 → 待機
-ナイター 丸亀10R: 締切まで110分 → 待機
-ナイター 若松11R: 締切まで119分 → 待機
-ナイター 下関11R: 締切まで126分 → 待機
-ナイター 住之江11R: 締切まで132分 → 待機
-ナイター 丸亀11R: 締切まで138分 → 待機
-ナイター 若松12R: 締切まで152分 → 待機
-ナイター 下関12R: 締切まで157分 → 待機
-ナイター 住之江12R: 締切まで162分 → 待機
-ナイター 丸亀12R: 締切まで167分 → 待機
+[_get] curlも失敗 status=403
+ナイター 下関7R: 最終予想失敗 HTTPError: HTTPError('403 Client Error: Forbidden for url: https://www.boatrace.jp/owpc/pc/race/racelist?rno=7&jcd=19&hd=20261213')
+Traceback (most recent call last):
+  File "/home/runner/work/boatrace-test/boatrace-test/src/pipeline/final_pipeline.py", line 1969, in run_final
+    card = fetch_race_card(stadium_code, race_number, target_date)
+  File "/home/runner/work/boatrace-test/boatrace-test/src/collectors/official_site.py", line 208, in fetch_race_card
+    res.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/runner/venv/lib/python3.14/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.boatrace.jp/owpc/pc/race/racelist?rno=7&jcd=19&hd=20261213
+
+ナイター 住之江7R: 締切まで10分 → 待機
+ナイター 丸亀7R: 締切まで17分 → 待機
+ナイター 若松8R: 締切まで24分 → 待機
+ナイター 下関8R: 締切まで31分 → 待機
+ナイター 住之江8R: 締切まで38分 → 待機
+ナイター 丸亀8R: 締切まで45分 → 待機
+ナイター 若松9R: 締切まで53分 → 待機
+ナイター 下関9R: 締切まで61分 → 待機
+ナイター 住之江9R: 締切まで68分 → 待機
+ナイター 丸亀9R: 締切まで75分 → 待機
+ナイター 若松10R: 締切まで83分 → 待機
+ナイター 下関10R: 締切まで91分 → 待機
+ナイター 住之江10R: 締切まで99分 → 待機
+ナイター 丸亀10R: 締切まで107分 → 待機
+ナイター 若松11R: 締切まで116分 → 待機
+ナイター 下関11R: 締切まで123分 → 待機
+ナイター 住之江11R: 締切まで129分 → 待機
+ナイター 丸亀11R: 締切まで135分 → 待機
+ナイター 若松12R: 締切まで149分 → 待機
+ナイター 下関12R: 締切まで154分 → 待機
+ナイター 住之江12R: 締切まで159分 → 待機
+ナイター 丸亀12R: 締切まで164分 → 待機
