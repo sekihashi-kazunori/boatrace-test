@@ -243,7 +243,10 @@ def run_settle(session_name: str, target_date: date | None = None, is_last_sessi
                              race_rows(engine, target_date, session_name, "main"))
     notify_console(report)
     notify_discord(report)
-    for _kargs in ({}, {"bt": "v_koro3", "goal": 3, "title": "夢コロガシ(10,000円・3連チャン目標・紙上)"}):
+    # 2026-12-13 ご主人様「夢は辞めるか!」: 12/14から夢コロガシ(v_koro3)は紙上の記録だけなので、夜の報告に出さない
+    _koro_kinds = [{}] + ([{"bt": "v_koro3", "goal": 3, "title": "夢コロガシ(10,000円・3連チャン目標・紙上)"}]
+                          if str(target_date) < "2026-12-14" else [])
+    for _kargs in _koro_kinds:
         try:
             km = koro_message(engine, target_date, **_kargs)
             if km:

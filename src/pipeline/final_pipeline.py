@@ -1406,6 +1406,8 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
         from src.tools import korogashi as K
         cfg = cfg or K.KORO
         lab, goal = cfg["label"], cfg["goal"]
+        # 2026-12-13 ご主人様「夢は辞めるか!」: 夢コロガシは12/14から本番をやめ、紙上の記録だけ続ける(通知しない。korogashi.py の YUME の quiet_from)
+        cfg = dict(cfg, quiet=bool(cfg.get("quiet") or (cfg.get("quiet_from") and str(target_date) >= cfg["quiet_from"])))
         st = K.load(target_date, cfg)
         if not is_s and not st.get("pending") and int(st.get("chain", 0)) == 0:
             return  # 1戦目は自信Sだけ
