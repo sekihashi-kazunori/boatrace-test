@@ -1215,9 +1215,12 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         # (src/tools/korogashi.py の KORO。比較: 本予想の全レース 239回 回収110% / 自信Sだけ 26回 139%)。自信Sだけは KORO_S で並べて記録
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=True)
-        from src.tools.korogashi import KORO_S
+        from src.tools.korogashi import KORO_S, KORO_T2
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=KORO_S)
+        # 2026-12-13: 12/14から本番のコロガシの2戦目は3連複1点。今までのやり方(2戦目も3連単2点)は紙上で並べて記録(通知なし)
+        _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
+                  ana[0] if ana else None, deadline, is_s=True, cfg=KORO_T2)
         # 2026-12-09夜 ご主人様「良いけど的中率下がらないか？」: 夢コロガシも本予想の全レース・3戦目も3連単2点
         # (korogashi.py の YUME。比較: 221回 回収132% / 今までの3戦目3連複 107%)。今までの夢は YUME_S で並べて記録
         from src.tools.korogashi import YUME, YUME_S
@@ -1312,7 +1315,8 @@ def _save_tier(target_date, stadium_code, race_number, tier, top, prob, main=Fal
 
 
 # 2026-11-10 ご主人様「Sレースで2連チャンの練習してみるか」: コロガシ練習(紙上・集計外)。中身は src/tools/korogashi.py
-KORO_RULES = [("v_koro", "コロガシ(10,000円から・本予想の全レース・3連単2点・集計外)"),
+KORO_RULES = [("v_koro", "コロガシ(10,000円から・本予想の全レース・1戦目3連単2点・2戦目3連複1点(12/14から)・集計外)"),
+              ("v_koro_t2", "コロガシ比較(10,000円から・本予想の全レース・2戦目も3連単2点・12/14から・集計外)"),
               ("v_koro_s", "コロガシ比較(10,000円から・自信Sだけ・3連単2点・集計外)"),
               ("v_koro3", "夢コロガシ(10,000円から・3連チャン目標・本予想の全レース・3戦目も3連単2点・集計外)"),
               ("v_koro3_s", "夢コロガシ比較(10,000円から・自信Sだけ・3戦目3連複1点・集計外)")]
@@ -1443,7 +1447,9 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
         alloc = ai3.allocate_even(picks, odds_s, total=bank // 100 * 100) if alloc_fn is None else []
         # 2026-11-29 ご主人様「3連目のレースはオッズ低くても良いから的中しなさい🎯」:
         # 夢コロガシの最後のレースは、同じ3艇の3連複1点に全額(3連単2点より当たりやすい。src/tools/korogashi.py の YUME)
-        if alloc_fn is None and cfg.get("trio_last") and int(st.get("chain", 0)) == goal - 1:
+        # 2026-12-13 ご主人様「3連複にしてみるか！」: 通常のコロガシも12/14から2戦目は3連複1点(korogashi.py の KORO の trio_from)
+        if (alloc_fn is None and cfg.get("trio_last") and int(st.get("chain", 0)) == goal - 1
+                and str(target_date) >= cfg.get("trio_from", "")):
             alloc = [("=".join(sorted(picks[0][0].split("-"))), bank // 100 * 100)]
         # 2026-12-07夜: 🎯80%候補のレースでは、どの戦目も 3連複4点7割+3連単4点3割(src/tools/hit80.py の alloc80)
         if alloc_fn is not None:
