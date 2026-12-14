@@ -1,34 +1,7 @@
 {
- "bank": 13750,
- "chain": 1,
- "pending": {
-  "stadium_code": "15",
-  "race_number": 12,
-  "name": "丸亀",
-  "alloc": [
-   [
-    "1-2-3",
-    3500
-   ],
-   [
-    "1-2-5",
-    3400
-   ],
-   [
-    "1-5-2",
-    3400
-   ],
-   [
-    "1-3-5",
-    3400
-   ]
-  ],
-  "stake": 13700,
-  "chain_races": [
-   "丸亀11R"
-  ],
-  "date": "2026-12-14"
- },
+ "bank": 10000,
+ "chain": 0,
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -81,9 +54,15 @@
     "住之江8R"
    ],
    "final": 0
+  },
+  {
+   "result": "成功",
+   "races": [
+    "丸亀11R",
+    "丸亀12R"
+   ],
+   "final": 15050
   }
  ],
- "chain_races": [
-  "丸亀11R"
- ]
+ "chain_races": []
 }
