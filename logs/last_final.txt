@@ -1,49 +1,25 @@
-直前情報ページ status_code=200 本文長=46566文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 5, 'wave': 2, 'weather': '曇り'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.95, 2: 6.99, 3: 6.99, 4: 7.04, 5: 7.0, 6: 7.04}
-チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: -0.5, 3: -0.5, 4: -0.5, 5: -0.5, 6: -0.5}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-v2モデル(1着・2着・3着)を使用
-【実験枠】デイ 住之江4R 1-3-4 30.0倍(モデル/世間=1.7倍)
-デイ 住之江4R: 集中度22.0% (本予想12/0R・残り2R・下限47%)
-単複記録 12 4R 1号艇 単1.6 複1.1 進入1  売上 賭け
-みなも◎1号艇以外 v_mi_not1: 12 4R ◎4○1▲3 4-1-3 4-3-1
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-執事の本予想 住之江4R: 一番の買い目1-3-4 確率4.9% 級None 本予想レースFalse
-似たレース 住之江4R: 本命率7%
-デイ 丸亀4R: 締切まで18分 → 待機
-ナイター 若松5R: 締切まで27分 → 待機
-ナイター 住之江5R: 締切まで36分 → 待機
-ナイター 丸亀5R: 締切まで45分 → 待機
-ナイター 若松6R: 締切まで54分 → 待機
-ナイター 住之江6R: 締切まで63分 → 待機
-ナイター 丸亀6R: 締切まで72分 → 待機
-ナイター 若松7R: 締切まで81分 → 待機
-ナイター 住之江7R: 締切まで90分 → 待機
-ナイター 丸亀7R: 締切まで99分 → 待機
-ナイター 若松8R: 締切まで109分 → 待機
-ナイター 住之江8R: 締切まで119分 → 待機
-ナイター 丸亀8R: 締切まで129分 → 待機
-ナイター 若松9R: 締切まで140分 → 待機
-ナイター 住之江9R: 締切まで150分 → 待機
-ナイター 丸亀9R: 締切まで160分 → 待機
-ナイター 若松10R: 締切まで171分 → 待機
-ナイター 住之江10R: 締切まで182分 → 待機
-ナイター 丸亀10R: 締切まで193分 → 待機
-ナイター 若松11R: 締切まで204分 → 待機
-ナイター 住之江11R: 締切まで213分 → 待機
-ナイター 丸亀11R: 締切まで222分 → 待機
-ナイター 若松12R: 締切まで236分 → 待機
-ナイター 住之江12R: 締切まで244分 → 待機
-ナイター 丸亀12R: 締切まで251分 → 待機
+デイ 丸亀4R: 締切まで14分 → 待機
+ナイター 若松5R: 締切まで23分 → 待機
+ナイター 住之江5R: 締切まで32分 → 待機
+ナイター 丸亀5R: 締切まで41分 → 待機
+ナイター 若松6R: 締切まで50分 → 待機
+ナイター 住之江6R: 締切まで59分 → 待機
+ナイター 丸亀6R: 締切まで68分 → 待機
+ナイター 若松7R: 締切まで77分 → 待機
+ナイター 住之江7R: 締切まで86分 → 待機
+ナイター 丸亀7R: 締切まで95分 → 待機
+ナイター 若松8R: 締切まで105分 → 待機
+ナイター 住之江8R: 締切まで115分 → 待機
+ナイター 丸亀8R: 締切まで125分 → 待機
+ナイター 若松9R: 締切まで136分 → 待機
+ナイター 住之江9R: 締切まで146分 → 待機
+ナイター 丸亀9R: 締切まで156分 → 待機
+ナイター 若松10R: 締切まで167分 → 待機
+ナイター 住之江10R: 締切まで178分 → 待機
+ナイター 丸亀10R: 締切まで189分 → 待機
+ナイター 若松11R: 締切まで200分 → 待機
+ナイター 住之江11R: 締切まで209分 → 待機
+ナイター 丸亀11R: 締切まで218分 → 待機
+ナイター 若松12R: 締切まで232分 → 待機
+ナイター 住之江12R: 締切まで240分 → 待機
+ナイター 丸亀12R: 締切まで247分 → 待機
