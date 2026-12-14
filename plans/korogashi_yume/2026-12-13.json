@@ -1,27 +1,7 @@
 {
- "bank": 106590,
- "chain": 2,
- "pending": {
-  "stadium_code": "12",
-  "race_number": 10,
-  "name": "住之江",
-  "alloc": [
-   [
-    "1-2-6",
-    63600
-   ],
-   [
-    "1-6-2",
-    42900
-   ]
-  ],
-  "stake": 106500,
-  "chain_races": [
-   "丸亀8R",
-   "若松10R"
-  ],
-  "date": "2026-12-13"
- },
+ "bank": 10000,
+ "chain": 0,
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -67,10 +47,16 @@
     "下関6R"
    ],
    "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "丸亀8R",
+    "若松10R",
+    "住之江10R"
+   ],
+   "final": 0
   }
  ],
- "chain_races": [
-  "丸亀8R",
-  "若松10R"
- ]
+ "chain_races": []
 }
