@@ -1,6 +1,31 @@
-ナイター 若松11R: 締切まで12分 → 待機
-ナイター 住之江11R: 締切まで21分 → 待機
-ナイター 丸亀11R: 締切まで30分 → 待機
-ナイター 若松12R: 締切まで44分 → 待機
-ナイター 住之江12R: 締切まで52分 → 待機
-ナイター 丸亀12R: 締切まで59分 → 待機
+直前情報ページ status_code=200 本文長=46812文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 7, 'wave': 7, 'weather': '曇り'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 7.04, 2: 6.97, 3: 7.04, 4: 6.98, 5: 7.03, 6: 7.03}
+チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.0}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 若松11R: 集中度37.5% (本予想14/0R・残り6R・下限47%)
+実験枠② 11R 3点: 4-1-2(40.5倍) 4-1-5(76.4倍) 4-2-1(71.6倍)
+単複記録 20 11R 1号艇 単1.0 複1.0 進入1  売上 賭け
+執事の本予想 若松11R: 本命水面(1号艇10R中7勝)
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 若松11R: 一番の買い目1-2-4 確率12.1% 級None 本予想レースFalse
+似たレース 若松11R: 本命率33%
+さん吉型 若松11R: 見送り(1着確率54% 期待値0.61)
+予想家会議 若松11R: 執事1-2-4 / みなも1-2-4 / 公式PC1-4-2 → 3連単 1-2-4 1-4-2 + 3連複 1=2=4
+ナイター 住之江11R: 締切まで18分 → 待機
+ナイター 丸亀11R: 締切まで27分 → 待機
+ナイター 若松12R: 締切まで41分 → 待機
+ナイター 住之江12R: 締切まで49分 → 待機
+ナイター 丸亀12R: 締切まで56分 → 待機
