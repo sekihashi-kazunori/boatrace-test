@@ -1,51 +1,14 @@
-直前情報ページ status_code=200 本文長=46717文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 5, 'wave': 5, 'weather': '雨'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.9, 2: 6.97, 3: 6.95, 4: 6.92, 5: 7.0, 6: 6.94}
-チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: -0.5, 6: 0.0}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-v2モデル(1着・2着・3着)を使用
-【実験枠】ナイター 若松8R 1-4-3 27.5倍(モデル/世間=1.9倍)
-ナイター 若松8R: 集中度50.1% (本予想13/0R・残り15R・下限47%)
-ナイター 若松8R: 割高な本命を外す 1-2-4(0.76)
-単複記録 20 8R 1号艇 単1.2 複1.0 進入1  売上 賭け
-🎯 **80%候補(新・自信S)** 若松8R(締切18:23)
-拡連複 1=2 確率55% / 単勝 1 確率68%
-【1,000円の配分】
-・3連単 1-2-3 400円
-・3連単 1-2-4 200円
-・3連単 1-3-2 200円
-・3連単 1-3-4 200円
-※紙上
-Discord response: 204 
-執事の本予想 若松8R: 本命水面(1号艇7R中6勝)
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-執事の本予想 若松8R: 一番の買い目1-2-3 確率12.7% 級A 本予想レースFalse
-似たレース 若松8R: 本命率33%
-さん吉型 若松8R: 見送り(1着確率65% 期待値0.82)
-予想家会議 若松8R: 執事1-2-3 / みなも1-2-3 / 公式PC1-2-3 → 3連単 1-2-3 1-2-4 + 3連複 1=2=3
-執事の本予想 若松8R: 風5mで見送り(風5m以上は1号艇が崩れやすい)
-ナイター 住之江8R: 締切まで18分 → 待機
-ナイター 丸亀8R: 締切まで28分 → 待機
-ナイター 若松9R: 締切まで39分 → 待機
-ナイター 住之江9R: 締切まで49分 → 待機
-ナイター 丸亀9R: 締切まで59分 → 待機
-ナイター 若松10R: 締切まで70分 → 待機
-ナイター 住之江10R: 締切まで81分 → 待機
-ナイター 丸亀10R: 締切まで92分 → 待機
-ナイター 若松11R: 締切まで103分 → 待機
-ナイター 住之江11R: 締切まで112分 → 待機
-ナイター 丸亀11R: 締切まで121分 → 待機
-ナイター 若松12R: 締切まで135分 → 待機
-ナイター 住之江12R: 締切まで143分 → 待機
-ナイター 丸亀12R: 締切まで150分 → 待機
+ナイター 住之江8R: 締切まで15分 → 待機
+ナイター 丸亀8R: 締切まで25分 → 待機
+ナイター 若松9R: 締切まで36分 → 待機
+ナイター 住之江9R: 締切まで46分 → 待機
+ナイター 丸亀9R: 締切まで56分 → 待機
+ナイター 若松10R: 締切まで67分 → 待機
+ナイター 住之江10R: 締切まで78分 → 待機
+ナイター 丸亀10R: 締切まで89分 → 待機
+ナイター 若松11R: 締切まで100分 → 待機
+ナイター 住之江11R: 締切まで109分 → 待機
+ナイター 丸亀11R: 締切まで118分 → 待機
+ナイター 若松12R: 締切まで132分 → 待機
+ナイター 住之江12R: 締切まで140分 → 待機
+ナイター 丸亀12R: 締切まで147分 → 待機
