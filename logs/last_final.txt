@@ -1,1 +1,55 @@
-ナイター 丸亀12R: 締切まで12分 → 待機
+直前情報ページ status_code=200 本文長=46650文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 3, 'wave': 3, 'weather': '雨'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.71, 2: 6.66, 3: 6.71, 4: 6.83, 5: 6.72, 6: 6.78}
+チルト取得件数: 6件（本来6件） 中身={1: 0.5, 2: -0.5, 3: -0.5, 4: -0.5, 5: -0.5, 6: 0.0}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 丸亀12R: 集中度46.5% (本予想15/0R・残り1R・下限47%)
+単複記録 15 12R 1号艇 単1.0 複1.0 進入1  売上 賭け
+執事の本予想 丸亀12R: 本命水面(1号艇11R中8勝)
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 丸亀12R: 一番の買い目1-2-5 確率13.6% 級A 本予想レースFalse
+似たレース 丸亀12R: 本命率20%
+さん吉型 丸亀12R: 見送り(1着確率74% 期待値0.79)
+🎲 コロガシ4点(紙上・比較) 丸亀11R ◎的中 1-2-3(550円) → 10,000円が13,750円に！ 1連チャン
+🎲 **コロガシ4点(紙上・比較)(2戦目)** 丸亀12R(締切20:45)  元手13,700円
+・1-2-3 3,500円(4.8倍)
+・1-2-5 3,400円(6.0倍)
+・1-5-2 3,400円(11.0倍)
+・1-3-5 3,400円(13.1倍)
+※2戦目。当たれば2連チャン成功！
+3着の押さえ v_3rd: 丸亀12R 1-2-3 / 1-5-3
+🎩 **執事の本予想** 丸亀12R(締切20:45)  自信A・似たレースの本命率20%
+【3連単】
+・鉄板 1-2-5 100円(6.0倍)
+・鉄板 1-5-2 100円(11.0倍)
+投資：200円(3連単200円) ※紙上
+【根拠】1号艇(A1・頭): 勝率1位・当地1位・展示2位 / 2号艇(A2・相手): 当地2位・展示1位・展示ST1位(.00) / 3号艇(A2・相手): 展示2位 / 風3m
+Discord response: 204 
+🎲 コロガシ 丸亀11R ◎的中 1-2-3(550円) → 10,000円が35,750円に！ 1連チャン
+Discord response: 204 
+🎲 **コロガシ(2戦目)** 丸亀12R(締切20:45)  元手35,700円
+・3連複 1=2=5 35,700円
+※2戦目。当たれば2連チャン成功！
+Discord response: 204 
+🎲 コロガシ(2戦目も3連単2点・比較) 丸亀11R ◎的中 1-2-3(550円) → 10,000円が35,750円に！ 1連チャン
+🎲 **コロガシ(2戦目も3連単2点・比較)(2戦目)** 丸亀12R(締切20:45)  元手35,700円
+・1-2-5 23,100円(6.0倍)
+・1-5-2 12,600円(11.0倍)
+※2戦目。当たれば2連チャン成功！
+🎲 夢コロガシ 丸亀11R ◎的中 1-2-3(550円) → 10,000円が35,750円に！ 1連チャン
+🎲 **夢コロガシ(2戦目)** 丸亀12R(締切20:45)  元手35,700円
+・1-2-5 23,100円(6.0倍)
+・1-5-2 12,600円(11.0倍)
+※2戦目。当たったら払戻を全部、次の本予想レースへ(3連チャンが目標)
