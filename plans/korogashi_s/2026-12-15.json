@@ -1,29 +1,19 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": {
-  "stadium_code": "18",
-  "race_number": 8,
-  "name": "徳山",
-  "alloc": [
-   [
-    "1-4-5",
-    7900
-   ],
-   [
-    "1-5-4",
-    2100
-   ]
-  ],
-  "stake": 10000,
-  "chain_races": [],
-  "date": "2026-12-15"
- },
+ "pending": null,
  "log": [
   {
    "result": "失敗",
    "races": [
     "徳山1R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "徳山8R"
    ],
    "final": 0
   }
