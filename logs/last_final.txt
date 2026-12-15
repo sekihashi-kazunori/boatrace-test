@@ -1,57 +1,18 @@
-直前情報ページ status_code=200 本文長=46758文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 4, 'wave': 3, 'weather': '晴'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.81, 2: 6.78, 3: 6.74, 4: 6.8, 5: 6.75, 6: 6.77}
-チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: -0.5, 6: 0.0}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-v2モデル(1着・2着・3着)を使用
-ナイター 大村6R: 集中度27.4% (本予想9/0R・残り20R・下限47%)
-実験枠② 6R 2点: 3-1-4(35.3倍) 3-1-2(38.2倍)
-単複記録 24 6R 1号艇 単1.4 複1.0 進入1  売上 賭け
-執事の本予想 大村6R: 本命水面(1号艇5R中3勝)
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-執事の本予想 大村6R: 一番の買い目1-2-3 確率6.0% 級None 本予想レースFalse
-似たレース 大村6R: 本命率0%
-さん吉型 大村6R: 見送り(1着確率51% 期待値0.67)
-直前情報ページ status_code=200 本文長=46547文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 2, 'weather': '晴'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.7, 2: 6.7, 3: 6.67, 4: 6.77, 5: 6.69, 6: 6.78}
-チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0, 6: -0.5}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-ナイター 丸亀6R: 集中度21.8% (本予想9/0R・残り19R・下限47%)
-実験枠② 6R 3点: 2-5-1(63.7倍) 5-2-1(43.4倍) 5-2-6(66.3倍)
-単複記録 15 6R 1号艇 単1.1 複1.0 進入1  売上 賭け
-執事の本予想 丸亀6R: 一番の買い目1-5-2 確率10.4% 級None 本予想レースFalse
-似たレース 丸亀6R: 本命率0%
-さん吉型 丸亀6R: 1着確率51% 期待値1.37 1-2-5 300円 1-5-2 300円 1-2-6 100円 1-5-6 100円 1-6-2 100円 1-6-5 100円
-ナイター 住之江7R: 締切まで24分 → 待機
-ナイター 丸亀7R: 締切まで35分 → 待機
-ナイター 大村7R: 締切まで38分 → 待機
-ナイター 住之江8R: 締切まで50分 → 待機
-ナイター 丸亀8R: 締切まで61分 → 待機
-ナイター 大村8R: 締切まで69分 → 待機
-ナイター 住之江9R: 締切まで83分 → 待機
-ナイター 丸亀9R: 締切まで91分 → 待機
-ナイター 大村9R: 締切まで100分 → 待機
-ナイター 住之江10R: 締切まで115分 → 待機
-ナイター 丸亀10R: 締切まで123分 → 待機
-ナイター 大村10R: 締切まで132分 → 待機
-ナイター 住之江11R: 締切まで151分 → 待機
-ナイター 丸亀11R: 締切まで159分 → 待機
-ナイター 大村11R: 締切まで168分 → 待機
-ナイター 住之江12R: 締切まで194分 → 待機
-ナイター 丸亀12R: 締切まで199分 → 待機
-ナイター 大村12R: 締切まで204分 → 待機
+ナイター 住之江7R: 締切まで21分 → 待機
+ナイター 丸亀7R: 締切まで32分 → 待機
+ナイター 大村7R: 締切まで35分 → 待機
+ナイター 住之江8R: 締切まで47分 → 待機
+ナイター 丸亀8R: 締切まで58分 → 待機
+ナイター 大村8R: 締切まで66分 → 待機
+ナイター 住之江9R: 締切まで80分 → 待機
+ナイター 丸亀9R: 締切まで88分 → 待機
+ナイター 大村9R: 締切まで97分 → 待機
+ナイター 住之江10R: 締切まで112分 → 待機
+ナイター 丸亀10R: 締切まで120分 → 待機
+ナイター 大村10R: 締切まで129分 → 待機
+ナイター 住之江11R: 締切まで148分 → 待機
+ナイター 丸亀11R: 締切まで156分 → 待機
+ナイター 大村11R: 締切まで165分 → 待機
+ナイター 住之江12R: 締切まで191分 → 待機
+ナイター 丸亀12R: 締切まで196分 → 待機
+ナイター 大村12R: 締切まで201分 → 待機
