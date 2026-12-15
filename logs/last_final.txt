@@ -1,29 +1,52 @@
-デイ 児島12R: 締切まで12分 → 待機
-デイ 福岡12R: 締切まで17分 → 待機
-デイ 大村4R: 締切まで20分 → 待機
-デイ 住之江4R: 締切まで23分 → 待機
-デイ 丸亀4R: 締切まで29分 → 待機
-デイ 住之江5R: 締切まで45分 → 待機
-デイ 大村5R: 締切まで49分 → 待機
-ナイター 丸亀5R: 締切まで55分 → 待機
-ナイター 住之江6R: 締切まで70分 → 待機
-ナイター 大村6R: 締切まで79分 → 待機
-ナイター 丸亀6R: 締切まで81分 → 待機
-ナイター 住之江7R: 締切まで95分 → 待機
-ナイター 丸亀7R: 締切まで106分 → 待機
-ナイター 大村7R: 締切まで109分 → 待機
-ナイター 住之江8R: 締切まで121分 → 待機
-ナイター 丸亀8R: 締切まで132分 → 待機
-ナイター 大村8R: 締切まで140分 → 待機
-ナイター 住之江9R: 締切まで154分 → 待機
-ナイター 丸亀9R: 締切まで162分 → 待機
-ナイター 大村9R: 締切まで171分 → 待機
-ナイター 住之江10R: 締切まで186分 → 待機
-ナイター 丸亀10R: 締切まで194分 → 待機
-ナイター 大村10R: 締切まで203分 → 待機
-ナイター 住之江11R: 締切まで222分 → 待機
-ナイター 丸亀11R: 締切まで230分 → 待機
-ナイター 大村11R: 締切まで239分 → 待機
-ナイター 住之江12R: 締切まで265分 → 待機
-ナイター 丸亀12R: 締切まで270分 → 待機
-ナイター 大村12R: 締切まで275分 → 待機
+直前情報ページ status_code=200 本文長=46652文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 4, 'wave': 3, 'weather': '晴'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.78, 2: 6.84, 3: 6.86, 4: 6.8, 5: 6.83, 6: 6.89}
+チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: -0.5, 3: -0.5, 4: 0.0, 5: -0.5, 6: 0.0}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+デイ 児島12R: 集中度40.8% (本予想8/0R・残り7R・下限47%)
+検証枠 児島 全R 5-1-6: 12R 記録
+単複記録 16 12R 1号艇 単1.8 複1.0 進入1  売上 賭け
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 児島12R: 一番の買い目1-2-3 確率9.0% 級None 本予想レースFalse
+似たレース 児島12R: 本命率30%
+さん吉型 児島12R: 見送り(1着確率61% 期待値0.73)
+デイ 福岡12R: 締切まで14分 → 待機
+デイ 大村4R: 締切まで17分 → 待機
+デイ 住之江4R: 締切まで20分 → 待機
+デイ 丸亀4R: 締切まで26分 → 待機
+デイ 住之江5R: 締切まで42分 → 待機
+デイ 大村5R: 締切まで46分 → 待機
+ナイター 丸亀5R: 締切まで52分 → 待機
+ナイター 住之江6R: 締切まで67分 → 待機
+ナイター 大村6R: 締切まで76分 → 待機
+ナイター 丸亀6R: 締切まで78分 → 待機
+ナイター 住之江7R: 締切まで92分 → 待機
+ナイター 丸亀7R: 締切まで103分 → 待機
+ナイター 大村7R: 締切まで106分 → 待機
+ナイター 住之江8R: 締切まで118分 → 待機
+ナイター 丸亀8R: 締切まで129分 → 待機
+ナイター 大村8R: 締切まで137分 → 待機
+ナイター 住之江9R: 締切まで151分 → 待機
+ナイター 丸亀9R: 締切まで159分 → 待機
+ナイター 大村9R: 締切まで168分 → 待機
+ナイター 住之江10R: 締切まで183分 → 待機
+ナイター 丸亀10R: 締切まで191分 → 待機
+ナイター 大村10R: 締切まで200分 → 待機
+ナイター 住之江11R: 締切まで219分 → 待機
+ナイター 丸亀11R: 締切まで227分 → 待機
+ナイター 大村11R: 締切まで236分 → 待機
+ナイター 住之江12R: 締切まで262分 → 待機
+ナイター 丸亀12R: 締切まで267分 → 待機
+ナイター 大村12R: 締切まで272分 → 待機
