@@ -1,26 +1,7 @@
 {
- "bank": 26250,
- "chain": 1,
- "pending": {
-  "stadium_code": "13",
-  "race_number": 10,
-  "name": "尼崎",
-  "alloc": [
-   [
-    "1-2-4",
-    16800
-   ],
-   [
-    "1-4-2",
-    9400
-   ]
-  ],
-  "stake": 26200,
-  "chain_races": [
-   "びわこ5R"
-  ],
-  "date": "2026-12-16"
- },
+ "bank": 10000,
+ "chain": 0,
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -28,9 +9,15 @@
     "徳山2R"
    ],
    "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "びわこ5R",
+    "尼崎10R"
+   ],
+   "final": 0
   }
  ],
- "chain_races": [
-  "びわこ5R"
- ]
+ "chain_races": []
 }
