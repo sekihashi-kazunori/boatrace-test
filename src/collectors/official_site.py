@@ -356,6 +356,56 @@ def _parse_before_info_table(html: str) -> tuple[dict[int, float], dict[int, flo
     return exhibition, tilt
 
 
+def _parse_parts(html: str) -> dict[int, dict]:
+    """2026-12-17 ご主人様「勉強しろよ!」: 直前情報の表から、艇ごとの プロペラ(新)・部品交換・調整重量 を読む(記録用)。
+    13万Rの検証で、勝率・モーター・展示だけでは どの買い方も回収75%前後で頭打ちだった(みんなが見ている数字だから)。
+    今まで読み捨てていた現場の情報(部品交換・新プロペラ・調整重量)を毎日 plans/parts/日付.csv に残し、
+    着順との関係を測る。予想の中身はまだ変えない(測ってから比較表をご主人様に見せる)。
+    表は艇ごとに <tbody>。1行目 = 枠/写真/名前/体重/展示/チルト/プロペラ/部品交換…、3行目の先頭 = 調整重量。"""
+    out: dict[int, dict] = {}
+    soup = BeautifulSoup(html, "html.parser")
+    for table in soup.find_all("table"):
+        if "部品交換" not in table.get_text(" ", strip=True):
+            continue
+        for tbody in table.find_all("tbody"):
+            trs = tbody.find_all("tr")
+            if not trs:
+                continue
+            cells = [td.get_text(strip=True) for td in trs[0].find_all("td")]
+            if len(cells) < 8 or not cells[0].isdigit() or not 1 <= int(cells[0]) <= 6:
+                continue
+            adj = None
+            if len(trs) >= 3:
+                c2 = [td.get_text(strip=True) for td in trs[2].find_all("td")]
+                try:
+                    adj = float(c2[0]) if c2 else None
+                except ValueError:
+                    adj = None
+            out[int(cells[0])] = {"propeller": cells[6], "parts": cells[7], "adjust_weight": adj}
+        if out:
+            break
+    return out
+
+
+def _save_parts(stadium_code: str, race_number: int, target_date, parts: dict[int, dict]) -> None:
+    import csv as _csv
+    import os as _os
+    from datetime import datetime as _dt
+    if not parts:
+        return
+    path = f"plans/parts/{target_date}.csv"
+    _os.makedirs("plans/parts", exist_ok=True)
+    new = not _os.path.exists(path)
+    with open(path, "a", newline="", encoding="utf-8") as f:
+        w = _csv.writer(f)
+        if new:
+            w.writerow(["stadium_code", "race_number", "lane", "propeller", "parts", "adjust_weight", "captured_at"])
+        now = _dt.now().strftime("%H:%M:%S")
+        for lane in sorted(parts):
+            p = parts[lane]
+            w.writerow([stadium_code, race_number, lane, p["propeller"], p["parts"], p["adjust_weight"], now])
+
+
 LAST_WEATHER: dict = {}
 CANCELLED: dict = {}
 
@@ -426,6 +476,11 @@ def fetch_before_info(stadium_code: str, race_number: int, target_date: Optional
         except Exception:
             pass
 
+    try:  # 2026-12-17: 部品交換・新プロペラ・調整重量を記録(展示タイムが出てからの分だけ。失敗しても予想は止めない)
+        if exhibition_by_lane:
+            _save_parts(stadium_code, race_number, target_date, _parse_parts(res.text))
+    except Exception as e:
+        print(f"部品交換の記録失敗: {e}")
     st_by_lane, course_by_lane = _parse_start_exhibition(res.text)
     entries = []
     for lane in range(1, 7):
