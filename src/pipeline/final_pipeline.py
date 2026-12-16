@@ -1072,6 +1072,24 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         if man:
             picks.append((man, 0.0))
             alloc.append((man, 100))
+        # 2026-12-16夜 ご主人様「とにかく的中率あげろよ！」→ 比較表を見て「良いよ！」: 12/17から本予想に4号艇攻めの2点を足す。
+        # 1号艇が頭で本予想の2艇に4号艇がいない時、「1-(本予想の2艇)-4」の2点(各100円)を足して最大4点・400円にする
+        # (紙上の v_yon と同じ形)。コロガシ・夢コロガシは今までどおり元の2点(picks_koro)で買う。
+        # 比較(本予想の435R・各目100円・実際の配当。4号艇という形は前半の外れ方を見て選んだので、答えを見ていないのは後半だけ):
+        #   今の2点 : 的中 31.9%/32.0% 倍率中央 2.75/2.58倍 回収 98.7%/87.5%(前半11/21〜12/10 / 後半12/11〜12/16)
+        #   +4号艇  : 的中 43.6%/43.0% 倍率中央 1.85/1.68倍 回収 97.5%/94.1%
+        #   (6点・8点に広げると回収 77〜87%に落ちるので入れない)
+        yon4 = []
+        try:
+            _h4g, _x4g, _y4g = alloc[0][0].split("-")
+            if _h4g == "1" and "4" not in (_x4g, _y4g) and len(alloc) == 2:
+                yon4 = [f"1-{_x4g}-4", f"1-{_y4g}-4"]
+        except Exception as e:
+            print(f"4号艇攻めの目の失敗(2点で出す): {e}")
+        picks_koro = [(c, dict(picks)[c]) for c, _a in alloc]
+        for _c4 in yon4:
+            picks.append((_c4, (pp or {}).get(_c4, 0.0) if isinstance(pp, dict) else 0.0))
+            alloc.append((_c4, 100))
         pmap = dict(picks)
         picks = [(c, pmap[c]) for c, _a in alloc]
         amt = [a for _c, a in alloc]
@@ -1190,7 +1208,7 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
             lab += (f"・🎯的中率重視(似たレースの本命率{hon * 100:.0f}%)" if hon >= HIT_HON
                     else f"・⚠️荒れ注意(似たレースの本命率{hon * 100:.0f}%)" if hon < 0.2
                     else f"・似たレースの本命率{hon * 100:.0f}%")
-        lines = [("・逆転の穴 " if c == ana2 else "・4号艇2着の押さえ " if c == yon else "・万舟の押さえ " if c == man else "・穴 " if ana and c == ana[0] else "・鉄板 ") + x
+        lines = [("・逆転の穴 " if c == ana2 else "・4号艇3着の攻め " if c in yon4 else "・4号艇2着の押さえ " if c == yon else "・万舟の押さえ " if c == man else "・穴 " if ana and c == ana[0] else "・鉄板 ") + x
                  for (c, _p), x in zip(picks, lines)]
         _save_tier(target_date, stadium_code, race_number, tier, top6[0][0], top6[0][1], main=True)
         msg = (f"🎩 **執事の本予想** {stadium_name}{race_number}R" + (f"(締切{deadline})" if deadline else "")
@@ -1213,20 +1231,20 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         # (2戦目も自信Sだけ = 2026-12-07夜「コロガシの時はSのレースで！」は続ける。80%候補 v_hit80 は紙上の記録だけ続ける)
         # 2026-12-09夜 ご主人様「コロガシで確実な利益を出そう！」→「良いよ!」: 通常のコロガシは本予想の全レースで買う
         # (src/tools/korogashi.py の KORO。比較: 本予想の全レース 239回 回収110% / 自信Sだけ 26回 139%)。自信Sだけは KORO_S で並べて記録
-        _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
+        _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=True)
         from src.tools.korogashi import KORO_S, KORO_T2
-        _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
+        _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=KORO_S)
         # 2026-12-13: 12/14から本番のコロガシの2戦目は3連複1点。今までのやり方(2戦目も3連単2点)は紙上で並べて記録(通知なし)
-        _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
+        _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=True, cfg=KORO_T2)
         # 2026-12-09夜 ご主人様「良いけど的中率下がらないか？」: 夢コロガシも本予想の全レース・3戦目も3連単2点
         # (korogashi.py の YUME。比較: 221回 回収132% / 今までの3戦目3連複 107%)。今までの夢は YUME_S で並べて記録
         from src.tools.korogashi import YUME, YUME_S
-        _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
+        _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=True, cfg=YUME, hon=hon)
-        _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name,
+        _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=YUME_S, hon=hon)
     except Exception as e:
         print(f"執事の本予想の失敗 {race_number}R: {e}")
