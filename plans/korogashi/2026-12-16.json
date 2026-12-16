@@ -1,22 +1,20 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 23240,
+ "chain": 1,
  "pending": {
-  "stadium_code": "12",
-  "race_number": 7,
-  "name": "住之江",
+  "stadium_code": "15",
+  "race_number": 8,
+  "name": "丸亀",
   "alloc": [
    [
-    "1-2-3",
-    7200
-   ],
-   [
-    "1-3-2",
-    2800
+    "1=2=4",
+    23200
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 23200,
+  "chain_races": [
+   "住之江7R"
+  ],
   "date": "2026-12-16"
  },
  "log": [
@@ -64,5 +62,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "住之江7R"
+ ]
 }
