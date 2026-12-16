@@ -1,16 +1,16 @@
-直前情報ページ status_code=200 本文長=46869文字
+直前情報ページ status_code=200 本文長=46634文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 1, 'wave': 1, 'weather': '雨'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.89, 2: 6.86, 3: 6.89, 4: 6.88, 5: 6.96, 6: 6.83}
-チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.0, 3: -0.5, 4: 0.0, 5: 0.0, 6: 0.0}
+水面気象: {'wind': 2, 'wave': 2, 'weather': '曇り'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.71, 2: 6.81, 3: 6.67, 4: 6.78, 5: 6.67, 6: 6.84}
+チルト取得件数: 6件（本来6件） 中身={1: 0.5, 2: -0.5, 3: -0.5, 4: -0.5, 5: 0.0, 6: -0.5}
 [save_entries] 6 entries saved
 3連単オッズ取得件数: 120件（本来120件）
 v2モデル(1着・2着・3着)を使用
-【実験枠】ナイター 大村6R 1-2-5 22.3倍(モデル/世間=1.9倍)
-ナイター 大村6R: 集中度34.9% (本予想14/0R・残り20R・下限47%)
-単複記録 24 6R 1号艇 単1.0 複1.0 進入1  売上 賭け
-執事の本予想 大村6R: 本命水面(1号艇5R中5勝)
+ナイター 丸亀6R: 集中度19.9% (本予想14/0R・残り19R・下限47%)
+実験枠② 6R 1点: 1-5-4(24.5倍)
+単複記録 15 6R 1号艇 単4.0 複1.0 進入1 S 売上1600 賭け0
+執事の本予想 丸亀6R: 本命水面(1号艇5R中3勝)
 /home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
 https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
   warnings.warn(
@@ -20,25 +20,25 @@ https://scikit-learn.org/stable/model_persistence.html#security-maintainability-
 /home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
 https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
   warnings.warn(
-執事の本予想 大村6R: 一番の買い目1-2-3 確率10.2% 級None 本予想レースFalse
-似たレース 大村6R: 本命率20%
-さん吉型 大村6R: 見送り(1着確率71% 期待値0.93)
-ナイター 丸亀6R: 締切まで11分 → 待機
-ナイター 住之江7R: 締切まで25分 → 待機
-ナイター 丸亀7R: 締切まで36分 → 待機
-ナイター 大村7R: 締切まで39分 → 待機
-ナイター 住之江8R: 締切まで51分 → 待機
-ナイター 丸亀8R: 締切まで62分 → 待機
-ナイター 大村8R: 締切まで70分 → 待機
-ナイター 住之江9R: 締切まで84分 → 待機
-ナイター 丸亀9R: 締切まで92分 → 待機
-ナイター 大村9R: 締切まで101分 → 待機
-ナイター 住之江10R: 締切まで116分 → 待機
-ナイター 丸亀10R: 締切まで124分 → 待機
-ナイター 大村10R: 締切まで133分 → 待機
-ナイター 住之江11R: 締切まで152分 → 待機
-ナイター 丸亀11R: 締切まで160分 → 待機
-ナイター 大村11R: 締切まで169分 → 待機
-ナイター 住之江12R: 締切まで195分 → 待機
-ナイター 丸亀12R: 締切まで200分 → 待機
-ナイター 大村12R: 締切まで205分 → 待機
+執事の本予想 丸亀6R: 一番の買い目1-5-4 確率6.8% 級None 本予想レースFalse
+似たレース 丸亀6R: 本命率0%
+さん吉型 丸亀6R: 1着確率61% 期待値1.78 1-4-5 300円 1-5-4 300円 1-4-2 100円 1-5-2 100円 1-2-4 100円 1-2-5 100円
+予想家会議 丸亀6R: 執事1-5-4 / みなも1-4-5 / 公式PC4-1-5 → 3連単 1-5-4 1-4-5 + 3連複 1=4=5
+ナイター 住之江7R: 締切まで22分 → 待機
+ナイター 丸亀7R: 締切まで33分 → 待機
+ナイター 大村7R: 締切まで36分 → 待機
+ナイター 住之江8R: 締切まで48分 → 待機
+ナイター 丸亀8R: 締切まで59分 → 待機
+ナイター 大村8R: 締切まで67分 → 待機
+ナイター 住之江9R: 締切まで81分 → 待機
+ナイター 丸亀9R: 締切まで89分 → 待機
+ナイター 大村9R: 締切まで98分 → 待機
+ナイター 住之江10R: 締切まで113分 → 待機
+ナイター 丸亀10R: 締切まで121分 → 待機
+ナイター 大村10R: 締切まで130分 → 待機
+ナイター 住之江11R: 締切まで149分 → 待機
+ナイター 丸亀11R: 締切まで157分 → 待機
+ナイター 大村11R: 締切まで166分 → 待機
+ナイター 住之江12R: 締切まで192分 → 待機
+ナイター 丸亀12R: 締切まで197分 → 待機
+ナイター 大村12R: 締切まで202分 → 待機
