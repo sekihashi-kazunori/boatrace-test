@@ -128,6 +128,8 @@ const planOf = (r, key = T) => (r.plans || []).find((p) => p.key === key);
 const raceStatus = (r) => (r.status === "canceled" || (r.result && r.result.canceled) ? "canceled"
   : r.status === "no_prediction" ? "no_prediction" : r.status === "pending" ? "pending" : null);
 // 【2026-11-01】3連単の不成立(ゴールできたのが2艇以下など)。全額返還なので、中止と同じく成績には数えない
+// 【2026-12-16】PC停止日の「後から計算した参考の予想」(day.reference に説明文、各レースに reference: true)。成績には数えない
+const refNote = (day) => (day && day.reference ? `<div class="card skip-note">${esc(day.reference)}</div>` : "");
 const isVoid = (r) => !!(r.result && r.result.not_established);
 const statusText = (r) => (raceStatus(r) === "canceled" ? (isVoid(r) ? "3連単が不成立になり、全額返還になりました。成績には数えません。"
     : (r.reason || "このレースは中止になりました。"))
