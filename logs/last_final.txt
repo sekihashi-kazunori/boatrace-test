@@ -1,12 +1,81 @@
-ナイター 蒲郡9R: 締切まで11分 → 待機
-ナイター 丸亀9R: 締切まで18分 → 待機
-ナイター 大村9R: 締切まで24分 → 待機
-ナイター 蒲郡10R: 締切まで39分 → 待機
-ナイター 丸亀10R: 締切まで47分 → 待機
-ナイター 大村10R: 締切まで56分 → 待機
-ナイター 蒲郡11R: 締切まで76分 → 待機
-ナイター 丸亀11R: 締切まで83分 → 待機
-ナイター 大村11R: 締切まで92分 → 待機
-ナイター 蒲郡12R: 締切まで118分 → 待機
-ナイター 丸亀12R: 締切まで123分 → 待機
-ナイター 大村12R: 締切まで128分 → 待機
+直前情報ページ status_code=200 本文長=46539文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 2, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.71, 2: 6.84, 3: 6.86, 4: 6.81, 5: 6.87, 6: 6.82}
+チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: -0.5, 3: 0.0, 4: -0.5, 5: -0.5, 6: 0.0}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+【実験枠】ナイター 蒲郡9R 1-2-4 28.6倍(モデル/世間=1.8倍)
+ナイター 蒲郡9R: 集中度46.6% (本予想11/0R・残り12R・下限47%)
+単複記録 07 9R 1号艇 単1.0 複1.0 進入1  売上 賭け
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 蒲郡9R: 一番の買い目1-3-2 確率13.2% 級S 本予想レースFalse
+似たレース 蒲郡9R: 本命率33%
+さん吉型 蒲郡9R: 1着確率78% 期待値1.02 1-2-3 300円 1-3-2 300円 1-2-4 100円 1-3-4 100円 1-4-2 100円 1-4-3 100円
+🎲 コロガシ4点(紙上・比較) 蒲郡7R ◎的中 3-1-4(580円) → 22,500円が32,480円に！ 2連チャン
+🎉 2連チャン成功！ 10,000円 → 32,480円。次は10,000円からやり直し
+🎲 **コロガシ4点(紙上・比較)(1戦目)** 蒲郡9R(締切18:43)  元手10,000円
+・1-3-6 2,500円(5.6倍)
+・1-3-2 2,500円(6.3倍)
+・1-3-4 2,500円(9.8倍)
+・1-2-3 2,500円(11.6倍)
+※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
+3着の押さえ v_3rd: 蒲郡9R 1-3-6 / 1-2-6
+🎩 **執事の本予想** 蒲郡9R(締切18:43)  自信S・似たレースの本命率33%
+【3連単】
+・鉄板 1-3-2 100円(6.3倍)
+・鉄板 1-2-3 100円(11.6倍)
+・4号艇3着の攻め 1-3-4 100円(9.8倍)
+・4号艇3着の攻め 1-2-4 100円(28.6倍)
+投資：400円(3連単400円) ※紙上
+【根拠】1号艇(A2・頭): 勝率1位・当地1位・展示1位 / 3号艇(A2・相手): 勝率2位・モーター1位 / 2号艇(B1・相手): 目立つ数字なし / 風2m
+Discord response: 204 
+🎲 コロガシ 蒲郡7R ◎的中 3-1-4(170円) → 33,500円が56,950円に！ 2連チャン
+🎉 2連チャン成功！ 10,000円 → 56,950円。次は10,000円からやり直し
+Discord response: 204 
+🎲 **コロガシ(1戦目)** 蒲郡9R(締切18:43)  元手10,000円
+・1-3-2 6,500円(6.3倍)
+・1-2-3 3,500円(11.6倍)
+※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
+Discord response: 204 
+🎲 **コロガシ(自信Sだけ・比較)(1戦目)** 蒲郡9R(締切18:43)  元手10,000円
+・1-3-2 6,500円(6.3倍)
+・1-2-3 3,500円(11.6倍)
+※1戦目。当たったら払戻を全部、次の自信Sのレースへ(2連チャンが目標)
+Discord response: 204 
+🎲 コロガシ(2戦目も3連単2点・比較) 蒲郡7R ×外れ(結果3-1-4)。1連チャンで終了、次は10,000円から
+🎲 **コロガシ(2戦目も3連単2点・比較)(1戦目)** 蒲郡9R(締切18:43)  元手10,000円
+・1-3-2 6,500円(6.3倍)
+・1-2-3 3,500円(11.6倍)
+※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
+🎲 夢コロガシ 蒲郡7R ×外れ(結果3-1-4)。1連チャンで終了、次は10,000円から
+🎲 **夢コロガシ(1戦目)** 蒲郡9R(締切18:43)  元手10,000円
+・1-3-2 6,500円(6.3倍)
+・1-2-3 3,500円(11.6倍)
+※1戦目。当たったら払戻を全部、次の本予想レースへ(3連チャンが目標)
+🎲 **夢コロガシ(自信Sだけ・比較)(1戦目)** 蒲郡9R(締切18:43)  元手10,000円
+・1-3-2 6,500円(6.3倍)
+・1-2-3 3,500円(11.6倍)
+※1戦目。当たったら払戻を全部、次の自信Sのレースへ(3連チャンが目標)
+Discord response: 204 
+ナイター 丸亀9R: 締切まで14分 → 待機
+ナイター 大村9R: 締切まで20分 → 待機
+ナイター 蒲郡10R: 締切まで35分 → 待機
+ナイター 丸亀10R: 締切まで43分 → 待機
+ナイター 大村10R: 締切まで52分 → 待機
+ナイター 蒲郡11R: 締切まで72分 → 待機
+ナイター 丸亀11R: 締切まで79分 → 待機
+ナイター 大村11R: 締切まで88分 → 待機
+ナイター 蒲郡12R: 締切まで114分 → 待機
+ナイター 丸亀12R: 締切まで119分 → 待機
+ナイター 大村12R: 締切まで124分 → 待機
