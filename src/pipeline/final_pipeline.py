@@ -1239,6 +1239,11 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         # 2026-12-13: 12/14から本番のコロガシの2戦目は3連複1点。今までのやり方(2戦目も3連単2点)は紙上で並べて記録(通知なし)
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=True, cfg=KORO_T2)
+        # 2026-12-17夜 ご主人様「回収率上がるならやってみなよ」: コロガシの改良案2つを紙上で並べて記録(通知なし)
+        from src.tools.korogashi import KORO_FLOW, KORO_TRIO2
+        for _kc in (KORO_FLOW, KORO_TRIO2):
+            _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
+                      ana[0] if ana else None, deadline, is_s=True, cfg=_kc)
         # 2026-12-09夜 ご主人様「良いけど的中率下がらないか？」: 夢コロガシも本予想の全レース・3戦目も3連単2点
         # (korogashi.py の YUME。比較: 221回 回収132% / 今までの3戦目3連複 107%)。今までの夢は YUME_S で並べて記録
         from src.tools.korogashi import YUME, YUME_S
@@ -1453,6 +1458,23 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
         if not is_s and int(st.get("chain", 0)) == 0:
             K.save(target_date, st, cfg)  # 1戦目が外れた後は、次の自信Sまで待つ
             return
+        # 2026-12-17夜(紙上の比較 KORO_FLOW): 2戦目は、その場で1号艇が負けていないか、全場で1号艇が6割以上勝っている
+        # レースだけに転がす。条件に合わなければ買わずに次の本予想レースを待つ(払戻はそのまま)
+        if cfg.get("roll_cond") == "flow" and int(st.get("chain", 0)) >= 1:
+            _flow_ok = False
+            try:
+                from src.tools.day_trend import boat1_lose_rate, _load as _dt_load
+                _np, _lo = boat1_lose_rate(stadium_code, int(race_number), target_date)
+                _have = _dt_load(target_date)
+                _dn = len(_have)
+                _dw = sum(1 for _t in _have.values() if str(_t).startswith("1"))
+                _flow_ok = (_np >= 1 and _lo == 0) or (_dn >= 5 and _dw / _dn >= 0.6)
+            except Exception as e:
+                print(f"{lab}: 流れの判定失敗: {e}")
+            if not _flow_ok:
+                K.save(target_date, st, cfg)
+                print(f"{lab}: {stadium_name}{race_number}R は流れの条件に合わないので2戦目は見送り")
+                return
         # 2026-12-02夜 ご主人様「的中率が高いアプリを作りたかった！」「良いよ！」: 夢コロガシの3戦目(最後)は、
         # 自信Sでも「似たレースの本命率」(src/tools/similar_races.py)が YUME_LAST_HON 未満なら買わず、次の自信Sへ持ち越す。
         # 11/28〜12/2の自信Sの本予想: 本命率40%以上 9Rで3連複6本(67%) / 40%未満 5Rで1本(数は少ない)
@@ -1470,6 +1492,8 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
         # 2026-12-13 ご主人様「3連複にしてみるか！」: 通常のコロガシも12/14から2戦目は3連複1点(korogashi.py の KORO の trio_from)
         if (alloc_fn is None and cfg.get("trio_last") and int(st.get("chain", 0)) == goal - 1
                 and str(target_date) >= cfg.get("trio_from", "")):
+            alloc = [("=".join(sorted(picks[0][0].split("-"))), bank // 100 * 100)]
+        if alloc_fn is None and cfg.get("trio_all"):  # 2026-12-17夜(紙上の比較 KORO_TRIO2): どの戦目も3連複1点
             alloc = [("=".join(sorted(picks[0][0].split("-"))), bank // 100 * 100)]
         # 2026-12-07夜: 🎯80%候補のレースでは、どの戦目も 3連複4点7割+3連単4点3割(src/tools/hit80.py の alloc80)
         if alloc_fn is not None:

@@ -69,6 +69,19 @@ YUME_S = {"dir": os.path.join("plans", "korogashi_yume_s"), "start": 10000, "goa
 #   今の2点 成功10〜14%・成功時 約8.7万円・回収 前半86%/後半125% / 4点 成功28〜36%・成功時 約2.3〜3.2万円・回収76%/112%
 KORO4 = {"dir": os.path.join("plans", "korogashi4"), "start": START, "goal": GOAL, "label": "コロガシ4点(紙上・比較)",
          "bt": "v_koro4", "s_only": False, "all_main": True, "quiet": True, "no_carry": True}
+# 2026-12-17夜 ご主人様「コロガシが確実に上手く行く様にシステム作って下さい」→ 比較表を見て「回収率上がるならやってみなよ」:
+# 本番のコロガシ(KORO)はそのまま。次の2つを12/18から紙上(通知なし)で並べて記録し、実際の配当で確かめる。
+# 比較(本予想448R 11/21〜12/17・元手1万・2連チャン・払戻は各目に同じ額ずつの試算。前半11/21〜12/10 / 後半12/11〜12/17):
+#   今(1戦目3連単2点→2戦目3連複1点): 2戦目の的中51%/40% 成功14.3%/12.2% 成功時 約6.4万/6.2万円 回収104%/95%
+#   KORO_FLOW 2戦目は流れの良い場だけ: 「その場で1号艇が負けていない」116%/114%、「全場で1号艇6割以上」105%/124%(数は少ない)
+#   KORO_TRIO2 1戦目も3連複1点       : 成功17.2%/14.5% 成功時 約5.3万/4.7万円 回収99%/93%
+# どちらも前半・後半とも今を上回るとは言えないので、紙上で測ってから比較表をご主人様に見せる。
+KORO_FLOW = {"dir": os.path.join("plans", "korogashi_flow"), "start": START, "goal": GOAL,
+             "label": "コロガシ(2戦目は流れの良い場だけ・比較)", "bt": "v_koro_flow", "s_only": False, "all_main": True,
+             "no_carry": True, "quiet": True, "trio_last": True, "trio_from": "2026-12-14", "roll_cond": "flow"}
+KORO_TRIO2 = {"dir": os.path.join("plans", "korogashi_trio2"), "start": START, "goal": GOAL,
+              "label": "コロガシ(1戦目も3連複・比較)", "bt": "v_koro_trio2", "s_only": False, "all_main": True,
+              "no_carry": True, "quiet": True, "trio_all": True}
 # 2026-12-04夜 ご主人様「あと夢は日にち持ち越ししたらダメだよ！」: 夢コロガシは日をまたいで持ち越さない(no_carry)。
 # その日のうちに3連チャンにならなかった連チャンは、翌朝 前日の log に「日またぎ終了」(final=その時の払戻)として閉じ、
 # 今日は10,000円の1戦目からやり直す(手元に戻った額として数える)。
