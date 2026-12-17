@@ -2,17 +2,17 @@
  "bank": 10000,
  "chain": 0,
  "pending": {
-  "stadium_code": "13",
-  "race_number": 10,
-  "name": "尼崎",
+  "stadium_code": "24",
+  "race_number": 2,
+  "name": "大村",
   "alloc": [
    [
-    "1-3-4",
-    5100
+    "1-2-3",
+    5000
    ],
    [
-    "1-4-3",
-    4900
+    "1-3-2",
+    5000
    ]
   ],
   "stake": 10000,
@@ -56,6 +56,13 @@
     "浜名湖7R"
    ],
    "final": 241080
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "尼崎10R"
+   ],
+   "final": 0
   }
  ],
  "chain_races": []
