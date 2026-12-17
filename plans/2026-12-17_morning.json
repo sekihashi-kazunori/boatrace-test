@@ -1,19 +1,46 @@
 [
  {
   "stadium_code": "18",
-  "race_number": 4,
+  "race_number": 1,
   "stadium_name": "徳山",
-  "deadline": "10:01",
-  "score": 0.342,
+  "deadline": "08:43",
+  "score": 0.3558,
   "main": false,
   "gen": true
  },
  {
   "stadium_code": "18",
-  "race_number": 1,
+  "race_number": 7,
   "stadium_name": "徳山",
-  "deadline": "08:43",
-  "score": 0.3099,
+  "deadline": "11:31",
+  "score": 0.3089,
+  "main": false,
+  "gen": true
+ },
+ {
+  "stadium_code": "18",
+  "race_number": 4,
+  "stadium_name": "徳山",
+  "deadline": "10:01",
+  "score": 0.3055,
+  "main": false,
+  "gen": true
+ },
+ {
+  "stadium_code": "10",
+  "race_number": 2,
+  "stadium_name": "三国",
+  "deadline": "09:17",
+  "score": 0.2956,
+  "main": false,
+  "gen": true
+ },
+ {
+  "stadium_code": "18",
+  "race_number": 10,
+  "stadium_name": "徳山",
+  "deadline": "13:08",
+  "score": 0.2874,
   "main": false,
   "gen": true
  },
@@ -22,35 +49,224 @@
   "race_number": 6,
   "stadium_name": "徳山",
   "deadline": "10:58",
-  "score": 0.2956,
+  "score": 0.2745,
   "main": false,
   "gen": true
  },
  {
-  "stadium_code": "18",
+  "stadium_code": "14",
   "race_number": 5,
-  "stadium_name": "徳山",
-  "deadline": "10:28",
-  "score": 0.2066,
+  "stadium_name": "鳴門",
+  "deadline": "10:22",
+  "score": 0.2607,
   "main": false,
   "gen": true
+ },
+ {
+  "stadium_code": "14",
+  "race_number": 8,
+  "stadium_name": "鳴門",
+  "deadline": "11:55",
+  "score": 0.2518,
+  "main": false,
+  "gen": false
  },
  {
   "stadium_code": "18",
   "race_number": 3,
   "stadium_name": "徳山",
   "deadline": "09:35",
-  "score": 0.1729,
+  "score": 0.2514,
   "main": false,
-  "gen": true
+  "gen": false
+ },
+ {
+  "stadium_code": "18",
+  "race_number": 9,
+  "stadium_name": "徳山",
+  "deadline": "12:37",
+  "score": 0.2491,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "10",
+  "race_number": 4,
+  "stadium_name": "三国",
+  "deadline": "10:09",
+  "score": 0.2437,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "10",
+  "race_number": 3,
+  "stadium_name": "三国",
+  "deadline": "09:43",
+  "score": 0.2391,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "18",
+  "race_number": 5,
+  "stadium_name": "徳山",
+  "deadline": "10:28",
+  "score": 0.2278,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "14",
+  "race_number": 10,
+  "stadium_name": "鳴門",
+  "deadline": "12:58",
+  "score": 0.2253,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "14",
+  "race_number": 3,
+  "stadium_name": "鳴門",
+  "deadline": "09:30",
+  "score": 0.2145,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "10",
+  "race_number": 1,
+  "stadium_name": "三国",
+  "deadline": "08:51",
+  "score": 0.2115,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "14",
+  "race_number": 1,
+  "stadium_name": "鳴門",
+  "deadline": "08:35",
+  "score": 0.2046,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "14",
+  "race_number": 9,
+  "stadium_name": "鳴門",
+  "deadline": "12:27",
+  "score": 0.193,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "10",
+  "race_number": 6,
+  "stadium_name": "三国",
+  "deadline": "11:09",
+  "score": 0.1914,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "14",
+  "race_number": 4,
+  "stadium_name": "鳴門",
+  "deadline": "09:56",
+  "score": 0.1857,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "10",
+  "race_number": 8,
+  "stadium_name": "三国",
+  "deadline": "12:10",
+  "score": 0.1723,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "10",
+  "race_number": 7,
+  "stadium_name": "三国",
+  "deadline": "11:40",
+  "score": 0.1656,
+  "main": false,
+  "gen": false
  },
  {
   "stadium_code": "18",
   "race_number": 2,
   "stadium_name": "徳山",
   "deadline": "09:09",
-  "score": 0.0556,
+  "score": 0.1644,
   "main": false,
-  "gen": true
+  "gen": false
+ },
+ {
+  "stadium_code": "14",
+  "race_number": 7,
+  "stadium_name": "鳴門",
+  "deadline": "11:21",
+  "score": 0.1627,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "18",
+  "race_number": 8,
+  "stadium_name": "徳山",
+  "deadline": "12:05",
+  "score": 0.1552,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "10",
+  "race_number": 9,
+  "stadium_name": "三国",
+  "deadline": "12:46",
+  "score": 0.1443,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "14",
+  "race_number": 6,
+  "stadium_name": "鳴門",
+  "deadline": "10:50",
+  "score": 0.1375,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "10",
+  "race_number": 5,
+  "stadium_name": "三国",
+  "deadline": "10:37",
+  "score": 0.1203,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "14",
+  "race_number": 2,
+  "stadium_name": "鳴門",
+  "deadline": "09:04",
+  "score": 0.1194,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "10",
+  "race_number": 10,
+  "stadium_name": "三国",
+  "deadline": "13:17",
+  "score": 0.0089,
+  "main": false,
+  "gen": false
  }
 ]
