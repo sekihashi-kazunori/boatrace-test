@@ -57,7 +57,10 @@ KORO_S = {"dir": os.path.join("plans", "korogashi_s"), "start": START, "goal": G
 #   3戦目1Rの的中率は 3連単2点 32.6% / 3連複1点 39.2%(的中率は下がるが、回収率と成功額は3連単2点が上)
 # 今までの夢(自信Sだけ・3戦目3連複1点)は比較のため YUME_S(v_koro3_s・plans/korogashi_yume_s)として紙上で並べて続ける。
 YUME = {"dir": os.path.join("plans", "korogashi_yume"), "start": 10000, "goal": 3, "label": "夢コロガシ", "bt": "v_koro3",
-        "s_only": False, "all_main": True, "trio_last": False, "no_carry": True, "quiet_from": "2026-12-14"}
+        "s_only": False, "all_main": True, "trio_last": False, "no_carry": True, "quiet_from": "2026-12-14",
+        "quiet_until": "2026-12-17"}
+# 2026-12-17夜 ご主人様「今日くらいの払い戻しが、あるとありがたい！」(12/17 夢 浜名湖5R→尼崎6R→浜名湖7R 1万円→241,080円)
+# 「戻す！」「当てて！」: 12/18から夢コロガシの通知を戻す(quiet_until)。買い方は今までどおり(本予想の全レース・3戦とも3連単2点)。
 # 2026-12-13 ご主人様「夢は辞めるか!」(11/25〜12/12の55回で3連チャン成功3回・元手550,000円→手元557,770円、
 # 今週12/7〜12/12は元手300,000円→手元261,970円・回収87.3%): 12/14から夢コロガシは本番(報告・合計・口座の帳簿・通知)をやめる。
 # 記録は bet_type v_koro3 のまま紙上で続ける(quiet_from の日から通知しない)。
