@@ -1,38 +1,15 @@
-直前情報ページ status_code=200 本文長=46873文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 6, 'wave': 6, 'weather': '晴'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.77, 2: 6.74, 3: 6.9, 4: 6.85, 5: 6.87, 6: 6.8}
-チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.0}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-v2モデル(1着・2着・3着)を使用
-ナイター 丸亀7R: 集中度28.9% (本予想11/0R・残り16R・下限47%)
-単複記録 15 7R 1号艇 単1.0 複1.0 進入1  売上 賭け
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-執事の本予想 丸亀7R: 一番の買い目1-6-4 確率8.1% 級None 本予想レースFalse
-似たレース 丸亀7R: 本命率3%
-予想家会議 丸亀7R: 執事1-6-4 / みなも1-6-4 / 公式PC6-1-4 → 3連単 1-6-4 6-1-4 + 3連複 1=4=6
-ナイター 蒲郡8R: 締切まで26分 → 待機
-ナイター 丸亀8R: 締切まで33分 → 待機
-ナイター 大村8R: 締切まで36分 → 待機
-ナイター 蒲郡9R: 締切まで54分 → 待機
-ナイター 丸亀9R: 締切まで61分 → 待機
-ナイター 大村9R: 締切まで67分 → 待機
-ナイター 蒲郡10R: 締切まで82分 → 待機
-ナイター 丸亀10R: 締切まで90分 → 待機
-ナイター 大村10R: 締切まで99分 → 待機
-ナイター 蒲郡11R: 締切まで119分 → 待機
-ナイター 丸亀11R: 締切まで126分 → 待機
-ナイター 大村11R: 締切まで135分 → 待機
-ナイター 蒲郡12R: 締切まで161分 → 待機
-ナイター 丸亀12R: 締切まで166分 → 待機
-ナイター 大村12R: 締切まで171分 → 待機
+ナイター 蒲郡8R: 締切まで23分 → 待機
+ナイター 丸亀8R: 締切まで30分 → 待機
+ナイター 大村8R: 締切まで33分 → 待機
+ナイター 蒲郡9R: 締切まで51分 → 待機
+ナイター 丸亀9R: 締切まで58分 → 待機
+ナイター 大村9R: 締切まで64分 → 待機
+ナイター 蒲郡10R: 締切まで79分 → 待機
+ナイター 丸亀10R: 締切まで87分 → 待機
+ナイター 大村10R: 締切まで96分 → 待機
+ナイター 蒲郡11R: 締切まで116分 → 待機
+ナイター 丸亀11R: 締切まで123分 → 待機
+ナイター 大村11R: 締切まで132分 → 待機
+ナイター 蒲郡12R: 締切まで158分 → 待機
+ナイター 丸亀12R: 締切まで163分 → 待機
+ナイター 大村12R: 締切まで168分 → 待機
