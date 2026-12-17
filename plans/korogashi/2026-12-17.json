@@ -1,22 +1,20 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 40590,
+ "chain": 1,
  "pending": {
-  "stadium_code": "06",
-  "race_number": 7,
-  "name": "浜名湖",
+  "stadium_code": "13",
+  "race_number": 10,
+  "name": "尼崎",
   "alloc": [
    [
-    "1-3-4",
-    6700
-   ],
-   [
-    "1-4-3",
-    3300
+    "1=3=4",
+    40500
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 40500,
+  "chain_races": [
+   "浜名湖7R"
+  ],
   "date": "2026-12-17"
  },
  "log": [
@@ -57,5 +55,7 @@
    "final": 45540
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "浜名湖7R"
+ ]
 }
