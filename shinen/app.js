@@ -26,6 +26,23 @@ document.addEventListener("click", (e) => {
   location.href = `/senshu/${t.dataset.senshu}.html`;
 }, true);
 
+// 【2026-12-17】「あわせて読みたい」: 会場の特徴ページと読みもの(data/yomimono.json は site_seo.py が作る)。AdSense対策(ユーザー「全部進めて」)
+let YOMIMONO = null;
+async function loadYomimono() {
+  try { YOMIMONO = await getJSON("yomimono.json"); } catch { YOMIMONO = null; }
+}
+function readMore(code, venue, seed = 0) {
+  if (!YOMIMONO || !(YOMIMONO.articles || []).length) return "";
+  const a = YOMIMONO.articles, rest = a.slice(2), k = rest.length ? seed % rest.length : 0;
+  const pick = a.slice(0, 2).concat(rest.slice(k).concat(rest.slice(0, k)).slice(0, 2));
+  const items = [];
+  const roma = code && (YOMIMONO.venues || {})[code];
+  if (roma) items.push(`<li><a href="/kyotei/${roma}.html">${esc(venue)}競艇の特徴とAI予想の成績</a><small class="muted">　コース別の1着率・決まり手・荒れやすさ</small></li>`);
+  pick.forEach((x) => items.push(`<li><a href="/yomimono/${esc(x.slug)}.html">${esc(x.title)}</a></li>`));
+  items.push(`<li><a href="/performance.html">AI予想の成績(的中率・回収率を外れも含めて公開)</a></li>`);
+  return `<div class="card read-more"><h2 style="margin-top:0">あわせて読みたい</h2><ul>${items.join("")}</ul><p class="small" style="margin-bottom:0"><a href="/yomimono/index.html">読みものの一覧</a></p></div>`;
+}
+
 async function getJSON(name) {
   // 数分ごとに更新されるので、ブラウザに古い版を使わせない
   const r = await fetch(`data/${name}?t=${Math.floor(Date.now() / 60000)}`);
