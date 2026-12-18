@@ -1251,6 +1251,13 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
                   ana[0] if ana else None, deadline, is_s=True, cfg=YUME, hon=hon)
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=YUME_S, hon=hon)
+        # 2026-12-18 ご主人様「悪い要因は消して！」→「良い🙆」: 頭にした艇の展示タイムが3位以下なら買わない
+        # コロガシ・夢を紙上で並べて記録(通知なし。korogashi.py の KORO_EX・YUME_EX)
+        from src.tools.korogashi import KORO_EX, YUME_EX
+        _exr = _head_ex_rank(picks_koro, bi)
+        for _kc in (KORO_EX, YUME_EX):
+            _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
+                      ana[0] if ana else None, deadline, is_s=True, cfg=_kc, ex_rank=_exr)
     except Exception as e:
         print(f"執事の本予想の失敗 {race_number}R: {e}")
 
@@ -1422,8 +1429,22 @@ def _even_alloc(combos: list[str], total: int) -> list[tuple[str, int]]:
     return [(c, (base + (1 if i < extra else 0)) * 100) for i, c in enumerate(combos)]
 
 
+def _head_ex_rank(picks, bi) -> int | None:
+    """本予想で頭にした艇の展示タイムの順位(1が一番速い・同タイムは同順位)。6艇そろわなければ None。
+    2026-12-18 紙上の比較 KORO_EX・YUME_EX 用。"""
+    try:
+        h = int(str(picks[0][0]).split("-")[0])
+        ex = [(bi.get(l) or {}).get("exhibition_time") for l in range(1, 7)]
+        if any(x is None for x in ex):
+            return None
+        ex = [float(x) for x in ex]
+        return sorted(ex).index(ex[h - 1]) + 1
+    except Exception:
+        return None
+
+
 def _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name, ana,
-              deadline=None, is_s=True, cfg=None, hon=None, alloc_fn=None) -> None:
+              deadline=None, is_s=True, cfg=None, hon=None, alloc_fn=None, ex_rank=None) -> None:
     try:
         from src.models import ai3
         from src.tools import korogashi as K
@@ -1458,6 +1479,12 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
             return
         if not is_s and int(st.get("chain", 0)) == 0:
             K.save(target_date, st, cfg)  # 1戦目が外れた後は、次の自信Sまで待つ
+            return
+        # 2026-12-18(紙上の比較 KORO_EX・YUME_EX): 頭にした艇の展示タイムが3位以下(または展示がそろわない)なら、
+        # どの戦目も買わずに次の本予想レースを待つ(払戻はそのまま)
+        if cfg.get("ex_cond") and (ex_rank is None or ex_rank > 2):
+            K.save(target_date, st, cfg)
+            print(f"{lab}: {stadium_name}{race_number}R は頭の艇の展示が{ex_rank or '不明'}位なので見送り")
             return
         # 2026-12-17夜(紙上の比較 KORO_FLOW): 2戦目は、その場で1号艇が負けていないか、全場で1号艇が6割以上勝っている
         # レースだけに転がす。条件に合わなければ買わずに次の本予想レースを待つ(払戻はそのまま)

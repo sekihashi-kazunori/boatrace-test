@@ -85,6 +85,22 @@ KORO_FLOW = {"dir": os.path.join("plans", "korogashi_flow"), "start": START, "go
 KORO_TRIO2 = {"dir": os.path.join("plans", "korogashi_trio2"), "start": START, "goal": GOAL,
               "label": "コロガシ(1戦目も3連複・比較)", "bt": "v_koro_trio2", "s_only": False, "all_main": True,
               "no_carry": True, "quiet": True, "trio_all": True}
+# 2026-12-18 ご主人様「コロガシはゼロじゃん！悪い要因は消して！」→ 比較表を見て「良い🙆」(まず紙上で測る):
+# 本予想で頭にした艇の展示タイムが6艇中3位以下のレース(展示が6艇そろわないレースも)は、コロガシ・夢とも買わない(ex_cond)。
+# 1戦目・2戦目・3戦目すべてに当てはめ、合わなければ前のレースの精算だけして、払戻はそのまま次の本予想レースへ。
+# 本番(KORO・YUME)は変えない。紙上(通知なし)で並べて記録する。
+# 試算(本予想の記録・深淵の保存データの展示タイム・元手1万円・どの戦目も3連単2点・実際の配当。前半11/21〜12/6 / 後半12/7〜12/17):
+#   コロガシ 今      : 1戦目の的中30%/32% 成功11.4%/12.0% 成功時 約9.7万/6.5万円 回収112.7%/103.9%
+#   コロガシ 展示1〜2位: 1戦目の的中33%/36% 成功12.4%/12.8% 成功時 約9.7万/8.3万円 回収126.2%/133.1%
+#   夢 今            : 1戦目の的中31%/34% 成功3.5%/3.3% 成功時 約32万/23万円 回収122.8%/79.3%
+#   夢 展示1〜2位    : 1戦目の的中33%/36% 成功3.9%/4.2% 成功時 約33万/24万円 回収141.9%/118.1%
+# 「展示3位以下」の線は 12/17 の結果を見てから選んだ形。答えを見ていない12/18からの実際の配当で確かめる。
+KORO_EX = {"dir": os.path.join("plans", "korogashi_ex"), "start": START, "goal": GOAL,
+           "label": "コロガシ(頭の展示1〜2位だけ・比較)", "bt": "v_koro_ex", "s_only": False, "all_main": True,
+           "no_carry": True, "quiet": True, "trio_last": True, "trio_from": "2026-12-14", "ex_cond": True}
+YUME_EX = {"dir": os.path.join("plans", "korogashi_yume_ex"), "start": 10000, "goal": 3,
+           "label": "夢コロガシ(頭の展示1〜2位だけ・比較)", "bt": "v_koro3_ex", "s_only": False, "all_main": True,
+           "no_carry": True, "quiet": True, "trio_last": False, "ex_cond": True}
 # 2026-12-04夜 ご主人様「あと夢は日にち持ち越ししたらダメだよ！」: 夢コロガシは日をまたいで持ち越さない(no_carry)。
 # その日のうちに3連チャンにならなかった連チャンは、翌朝 前日の log に「日またぎ終了」(final=その時の払戻)として閉じ、
 # 今日は10,000円の1戦目からやり直す(手元に戻った額として数える)。
