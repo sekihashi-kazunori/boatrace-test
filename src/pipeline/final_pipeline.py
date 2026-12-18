@@ -1114,6 +1114,27 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
                                          for c in (f"1-{_x4}-4", f"1-{_y4}-4")])
         except Exception as e:
             print(f"4号艇攻め枠の記録失敗: {e}")
+        # 2026-12-18夜 ご主人様「本予想の的中率悪いから何か策は無いの？」「的中率悪くても回収率高ければ問題無い」→「良いよ！」:
+        # 「良い頭」(本予想で頭にした艇が 展示タイム2位以内 かつ 展示スタート3位以内)のレースに厚く張る案を紙上で測る。
+        # 良い頭のレースだけ、本予想と同じ買い目・同じ金額を v_gen_ex として記録する(通知なし・報告外)。
+        # 「良い頭は2倍」= gen + v_gen_ex×1、「3倍」= gen + v_gen_ex×2 として日曜の比較表で今の本予想と並べる。
+        # 比較(本予想 11/21〜12/17・今の4点の形・実際の配当。前半11/21〜12/10 / 後半12/11〜12/17):
+        #   良い頭のレース 156R/55R 的中47%/47% 倍率中央2.3/2.2倍 回収115.1%/123.5%、それ以外 84.6%/67.9%
+        #   本予想全体 今 98.7%/94.3% → 良い頭2倍 103.9%/103.7% → 3倍 106.6%/108.5%
+        # 線(展示2位・ST3位)は結果を見てから選んだ形。答えを見ていない12/19からの実際の配当で確かめる。
+        # 展示STは試算と同じく生の値で順位を付ける(フライングはマイナスのまま)。6艇そろわない時は記録しない。
+        try:
+            _exr_g = _head_ex_rank(picks, bi)
+            _str_g = _head_st_rank(picks, bi)
+            if _exr_g is not None and _str_g is not None and _exr_g <= 2 and _str_g <= 3:
+                save_bet_tickets(state, [BetTicket(race_date=str(target_date), session=session_name,
+                                                   stadium_code=stadium_code, race_number=race_number, combination=c,
+                                                   amount=a, bet_type="v_gen_ex",
+                                                   odds=(odds_map or {}).get(tuple(map(int, c.split("-")))))
+                                         for (c, _p), a in zip(picks, amt)])
+                print(f"良い頭(展示{_exr_g}位・ST{_str_g}位) {stadium_name}{race_number}R を紙上に記録")
+        except Exception as e:
+            print(f"良い頭の紙上記録の失敗: {e}")
         # 2026-12-11 ご主人様「本予想は今買い目2だけど、4から6にすれば？」「コロガシも今の2点掛けだと難しい」→ 比較表を見て「良いけど」:
         # 4点版の本予想(v_gen4)と4点版のコロガシ(v_koro4)を紙上で並べて測る(本番の2点はそのまま)。
         # 4点 = 執事の見立てと締切前オッズを半分ずつ混ぜた確率(🎯80%候補と同じ hit80.blend)の3連単 上位4点・均等買い。
@@ -1439,6 +1460,20 @@ def _head_ex_rank(picks, bi) -> int | None:
             return None
         ex = [float(x) for x in ex]
         return sorted(ex).index(ex[h - 1]) + 1
+    except Exception:
+        return None
+
+
+def _head_st_rank(picks, bi) -> int | None:
+    """本予想で頭にした艇の展示スタートの順位(1が一番早い・同タイムは同順位・フライングはマイナスのまま)。
+    6艇そろわなければ None。2026-12-18夜 紙上の比較 v_gen_ex 用。"""
+    try:
+        h = int(str(picks[0][0]).split("-")[0])
+        st = [(bi.get(l) or {}).get("start_timing") for l in range(1, 7)]
+        if any(x is None for x in st):
+            return None
+        st = [float(x) for x in st]
+        return sorted(st).index(st[h - 1]) + 1
     except Exception:
         return None
 
