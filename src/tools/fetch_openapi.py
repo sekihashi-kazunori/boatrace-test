@@ -114,8 +114,21 @@ def main():
     for m, rows in by_month.items():
         if not rows:
             continue
-        pd.DataFrame(rows).to_csv(os.path.join(OUT, f"{m}.csv.gz"), index=False, compression="gzip")
-        print("保存", m, len(rows))
+        # 2026-12-18 ご主人様「良い🙆」(選手のコース別成績・今節成績の取得を始める): 毎朝1日分ずつ足すため、
+        # 月のファイルが既にあれば、取り直した日の行だけ入れ替えて残りは残す(今までは月のファイルを丸ごと上書きしていた)
+        p = os.path.join(OUT, f"{m}.csv.gz")
+        new = pd.DataFrame(rows)
+        if os.path.exists(p):
+            try:
+                old = pd.read_csv(p, dtype={"stadium_code": str})
+                if "race_date" in old.columns:
+                    old = old[~old["race_date"].astype(str).isin(set(new["race_date"].astype(str)))]
+                    new = pd.concat([old, new], ignore_index=True)
+            except Exception as e:
+                print(f"既存の {p} が読めないので上書き: {e}")
+        new = new.sort_values(["race_date", "stadium_code", "race_number", "racer_boat_number"])
+        new.to_csv(p, index=False, compression="gzip")
+        print("保存", m, len(rows), "→ 月の合計", len(new))
 
 
 if __name__ == "__main__":
