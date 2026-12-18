@@ -1,24 +1,16 @@
 {
- "bank": 33500,
- "chain": 1,
- "pending": {
-  "stadium_code": "07",
-  "race_number": 5,
-  "name": "蒲郡",
-  "alloc": [
-   [
-    "1=3=6",
-    33500
-   ]
-  ],
-  "stake": 33500,
-  "chain_races": [
-   "福岡12R"
-  ],
-  "date": "2026-12-18"
- },
- "log": [],
- "chain_races": [
-  "福岡12R"
- ]
+ "bank": 10000,
+ "chain": 0,
+ "pending": null,
+ "log": [
+  {
+   "result": "失敗",
+   "races": [
+    "福岡12R",
+    "蒲郡5R"
+   ],
+   "final": 0
+  }
+ ],
+ "chain_races": []
 }
