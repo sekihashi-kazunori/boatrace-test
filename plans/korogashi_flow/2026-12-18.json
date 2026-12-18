@@ -1,6 +1,6 @@
 {
- "bank": 42250,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": null,
  "log": [
   {
@@ -37,9 +37,14 @@
     "多摩川11R"
    ],
    "final": 0
+  },
+  {
+   "result": "日またぎ終了",
+   "races": [
+    "尼崎11R"
+   ],
+   "final": 42250
   }
  ],
- "chain_races": [
-  "尼崎11R"
- ]
+ "chain_races": []
 }
