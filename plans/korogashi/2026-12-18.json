@@ -1,22 +1,20 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 42250,
+ "chain": 1,
  "pending": {
-  "stadium_code": "13",
-  "race_number": 11,
-  "name": "尼崎",
+  "stadium_code": "22",
+  "race_number": 12,
+  "name": "福岡",
   "alloc": [
    [
-    "1-2-4",
-    6500
-   ],
-   [
-    "1-4-2",
-    3500
+    "1=2=4",
+    42200
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 42200,
+  "chain_races": [
+   "尼崎11R"
+  ],
   "date": "2026-12-18"
  },
  "log": [
@@ -56,5 +54,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "尼崎11R"
+ ]
 }
