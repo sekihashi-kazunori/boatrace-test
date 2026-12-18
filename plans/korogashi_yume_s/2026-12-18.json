@@ -1,23 +1,15 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": {
-  "stadium_code": "05",
-  "race_number": 2,
-  "name": "多摩川",
-  "alloc": [
-   [
-    "2-4-1",
-    4400
+ "pending": null,
+ "log": [
+  {
+   "result": "失敗",
+   "races": [
+    "多摩川2R"
    ],
-   [
-    "2-1-4",
-    5600
-   ]
-  ],
-  "stake": 10000,
-  "chain_races": [],
-  "date": "2026-12-18"
- },
- "log": []
+   "final": 0
+  }
+ ],
+ "chain_races": []
 }
