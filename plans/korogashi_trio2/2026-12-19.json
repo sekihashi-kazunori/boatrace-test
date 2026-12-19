@@ -1,19 +1,24 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 21000,
+ "chain": 1,
  "pending": {
-  "stadium_code": "10",
+  "stadium_code": "09",
   "race_number": 1,
-  "name": "三国",
+  "name": "津",
   "alloc": [
    [
     "1=2=3",
-    10000
+    21000
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 21000,
+  "chain_races": [
+   "三国1R"
+  ],
   "date": "2026-12-19"
  },
- "log": []
+ "log": [],
+ "chain_races": [
+  "三国1R"
+ ]
 }
