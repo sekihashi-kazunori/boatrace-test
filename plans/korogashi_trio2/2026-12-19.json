@@ -2,12 +2,12 @@
  "bank": 10000,
  "chain": 0,
  "pending": {
-  "stadium_code": "13",
-  "race_number": 7,
-  "name": "尼崎",
+  "stadium_code": "09",
+  "race_number": 11,
+  "name": "津",
   "alloc": [
    [
-    "1=2=4",
+    "1=2=3",
     10000
    ]
   ],
@@ -29,6 +29,13 @@
    "races": [
     "三国7R",
     "芦屋9R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "尼崎7R"
    ],
    "final": 0
   }
