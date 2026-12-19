@@ -1,22 +1,7 @@
 {
- "bank": 27360,
- "chain": 1,
- "pending": {
-  "stadium_code": "19",
-  "race_number": 10,
-  "name": "下関",
-  "alloc": [
-   [
-    "1=2=3",
-    27300
-   ]
-  ],
-  "stake": 27300,
-  "chain_races": [
-   "蒲郡9R"
-  ],
-  "date": "2026-12-19"
- },
+ "bank": 10000,
+ "chain": 0,
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -38,9 +23,15 @@
     "下関7R"
    ],
    "final": 0
+  },
+  {
+   "result": "成功",
+   "races": [
+    "蒲郡9R",
+    "下関10R"
+   ],
+   "final": 70980
   }
  ],
- "chain_races": [
-  "蒲郡9R"
- ]
+ "chain_races": []
 }
