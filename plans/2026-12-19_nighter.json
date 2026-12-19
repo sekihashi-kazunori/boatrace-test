@@ -1,28 +1,10 @@
 [
  {
-  "stadium_code": "07",
-  "race_number": 9,
-  "stadium_name": "蒲郡",
-  "deadline": "19:05",
-  "score": 0.3644,
-  "main": false,
-  "gen": true
- },
- {
   "stadium_code": "19",
-  "race_number": 5,
+  "race_number": 7,
   "stadium_name": "下関",
-  "deadline": "17:11",
-  "score": 0.3597,
-  "main": false,
-  "gen": true
- },
- {
-  "stadium_code": "19",
-  "race_number": 12,
-  "stadium_name": "下関",
-  "deadline": "20:35",
-  "score": 0.3496,
+  "deadline": "18:11",
+  "score": 0.3367,
   "main": false,
   "gen": true
  },
@@ -31,7 +13,7 @@
   "race_number": 12,
   "stadium_name": "蒲郡",
   "deadline": "20:30",
-  "score": 0.335,
+  "score": 0.3259,
   "main": false,
   "gen": true
  },
@@ -40,16 +22,7 @@
   "race_number": 8,
   "stadium_name": "下関",
   "deadline": "18:43",
-  "score": 0.3037,
-  "main": false,
-  "gen": true
- },
- {
-  "stadium_code": "19",
-  "race_number": 9,
-  "stadium_name": "下関",
-  "deadline": "19:15",
-  "score": 0.2786,
+  "score": 0.3028,
   "main": false,
   "gen": true
  },
@@ -58,16 +31,52 @@
   "race_number": 10,
   "stadium_name": "蒲郡",
   "deadline": "19:33",
-  "score": 0.2635,
+  "score": 0.2982,
   "main": false,
   "gen": true
  },
  {
   "stadium_code": "19",
-  "race_number": 2,
+  "race_number": 5,
   "stadium_name": "下関",
-  "deadline": "15:46",
-  "score": 0.2373,
+  "deadline": "17:11",
+  "score": 0.2929,
+  "main": false,
+  "gen": true
+ },
+ {
+  "stadium_code": "19",
+  "race_number": 9,
+  "stadium_name": "下関",
+  "deadline": "19:15",
+  "score": 0.2925,
+  "main": false,
+  "gen": true
+ },
+ {
+  "stadium_code": "07",
+  "race_number": 9,
+  "stadium_name": "蒲郡",
+  "deadline": "19:05",
+  "score": 0.2844,
+  "main": false,
+  "gen": true
+ },
+ {
+  "stadium_code": "19",
+  "race_number": 12,
+  "stadium_name": "下関",
+  "deadline": "20:35",
+  "score": 0.2782,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "19",
+  "race_number": 10,
+  "stadium_name": "下関",
+  "deadline": "19:39",
+  "score": 0.2722,
   "main": false,
   "gen": false
  },
@@ -76,7 +85,34 @@
   "race_number": 11,
   "stadium_name": "下関",
   "deadline": "20:10",
-  "score": 0.2135,
+  "score": 0.2683,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "07",
+  "race_number": 4,
+  "stadium_name": "蒲郡",
+  "deadline": "16:32",
+  "score": 0.2627,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "07",
+  "race_number": 7,
+  "stadium_name": "蒲郡",
+  "deadline": "18:00",
+  "score": 0.2529,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "19",
+  "race_number": 2,
+  "stadium_name": "下関",
+  "deadline": "15:46",
+  "score": 0.2492,
   "main": false,
   "gen": false
  },
@@ -85,7 +121,52 @@
   "race_number": 11,
   "stadium_name": "蒲郡",
   "deadline": "19:59",
-  "score": 0.2019,
+  "score": 0.241,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "07",
+  "race_number": 8,
+  "stadium_name": "蒲郡",
+  "deadline": "18:32",
+  "score": 0.2292,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "07",
+  "race_number": 5,
+  "stadium_name": "蒲郡",
+  "deadline": "17:01",
+  "score": 0.2258,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "19",
+  "race_number": 6,
+  "stadium_name": "下関",
+  "deadline": "17:41",
+  "score": 0.2178,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "07",
+  "race_number": 3,
+  "stadium_name": "蒲郡",
+  "deadline": "16:06",
+  "score": 0.2135,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "07",
+  "race_number": 6,
+  "stadium_name": "蒲郡",
+  "deadline": "17:31",
+  "score": 0.2079,
   "main": false,
   "gen": false
  },
@@ -103,7 +184,7 @@
   "race_number": 3,
   "stadium_name": "下関",
   "deadline": "16:13",
-  "score": 0.1823,
+  "score": 0.1936,
   "main": false,
   "gen": false
  },
@@ -117,92 +198,11 @@
   "gen": false
  },
  {
-  "stadium_code": "19",
-  "race_number": 10,
-  "stadium_name": "下関",
-  "deadline": "19:39",
-  "score": 0.174,
-  "main": false,
-  "gen": false
- },
- {
-  "stadium_code": "07",
-  "race_number": 6,
-  "stadium_name": "蒲郡",
-  "deadline": "17:31",
-  "score": 0.1707,
-  "main": false,
-  "gen": false
- },
- {
-  "stadium_code": "07",
-  "race_number": 8,
-  "stadium_name": "蒲郡",
-  "deadline": "18:32",
-  "score": 0.162,
-  "main": false,
-  "gen": false
- },
- {
-  "stadium_code": "07",
-  "race_number": 7,
-  "stadium_name": "蒲郡",
-  "deadline": "18:00",
-  "score": 0.1547,
-  "main": false,
-  "gen": false
- },
- {
-  "stadium_code": "19",
-  "race_number": 7,
-  "stadium_name": "下関",
-  "deadline": "18:11",
-  "score": 0.1509,
-  "main": false,
-  "gen": false
- },
- {
-  "stadium_code": "07",
-  "race_number": 5,
-  "stadium_name": "蒲郡",
-  "deadline": "17:01",
-  "score": 0.1505,
-  "main": false,
-  "gen": false
- },
- {
-  "stadium_code": "19",
-  "race_number": 6,
-  "stadium_name": "下関",
-  "deadline": "17:41",
-  "score": 0.1424,
-  "main": false,
-  "gen": false
- },
- {
   "stadium_code": "07",
   "race_number": 2,
   "stadium_name": "蒲郡",
   "deadline": "15:41",
-  "score": 0.1375,
-  "main": false,
-  "gen": false
- },
- {
-  "stadium_code": "07",
-  "race_number": 4,
-  "stadium_name": "蒲郡",
-  "deadline": "16:32",
-  "score": 0.1047,
-  "main": false,
-  "gen": false
- },
- {
-  "stadium_code": "07",
-  "race_number": 3,
-  "stadium_name": "蒲郡",
-  "deadline": "16:06",
-  "score": 0.0775,
+  "score": 0.1419,
   "main": false,
   "gen": false
  },
@@ -211,7 +211,7 @@
   "race_number": 4,
   "stadium_name": "下関",
   "deadline": "16:42",
-  "score": 0.016,
+  "score": 0.1045,
   "main": false,
   "gen": false
  }
