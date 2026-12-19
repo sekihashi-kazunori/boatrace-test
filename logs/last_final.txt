@@ -1,85 +1,10 @@
-直前情報ページ status_code=200 本文長=46749文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 1, 'wave': 0, 'weather': '晴'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.64, 2: 6.77, 3: 6.82, 4: 6.76, 5: 6.83, 6: 6.83}
-チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: -0.5, 3: 0.0, 4: 0.0, 5: -0.5, 6: -0.5}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-v2モデル(1着・2着・3着)を使用
-ナイター 蒲郡9R: 集中度41.2% (本予想9/0R・残り11R・下限47%)
-実験枠② 9R 1点: 1-2-4(7.3倍)
-単複記録 07 9R 1号艇 単1.0 複1.0 進入1  売上 賭け
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-執事の本予想 蒲郡9R: 一番の買い目1-4-3 確率9.2% 級B 本予想レースFalse
-似たレース 蒲郡9R: 本命率23%
-さん吉型 蒲郡9R: 見送り(1着確率76% 期待値0.66)
-執事の本予想 蒲郡9R: 執事の目 1-4-2/1-2-4(今までの決め方なら 1-4-3/1-3-4)
-良い頭(展示1位・ST1位) 蒲郡9R を紙上に記録
-🎲 コロガシ4点(紙上・比較) 下関7R ×外れ(結果1-5-2)。0連チャンで終了、次は10,000円から
-🎲 **コロガシ4点(紙上・比較)(1戦目)** 蒲郡9R(締切19:05)  元手10,000円
-・1-4-2 2,500円(6.6倍)
-・1-2-4 2,500円(7.3倍)
-・1-4-6 2,500円(9.7倍)
-・1-4-3 2,500円(12.0倍)
-※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
-3着の押さえ v_3rd: 蒲郡9R 1-4-3 / 1-2-3
-🎩 **執事の本予想** 蒲郡9R(締切19:05)  自信B・似たレースの本命率23%
-【3連単】
-・鉄板 1-4-2 100円(6.6倍)
-・鉄板 1-2-4 100円(7.3倍)
-投資：200円(3連単200円) ※紙上
-【根拠】1号艇(A1・頭): 勝率1位・モーター1位・展示1位・展示ST1位(.00) / 4号艇(A2・相手): 勝率2位・当地1位・モーター2位・展示2位 / 2号艇(B1・相手): 目立つ数字なし / 風1m
-Discord response: 204 
-🎲 コロガシ 下関7R ×外れ(結果1-5-2)。0連チャンで終了、次は10,000円から
-Discord response: 204 
-🎲 **コロガシ(1戦目)** 蒲郡9R(締切19:05)  元手10,000円
-・1-4-2 5,200円(6.6倍)
-・1-2-4 4,800円(7.3倍)
-※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
-Discord response: 204 
-🎲 コロガシ(2戦目も3連単2点・比較) 下関7R ×外れ(結果1-5-2)。0連チャンで終了、次は10,000円から
-🎲 **コロガシ(2戦目も3連単2点・比較)(1戦目)** 蒲郡9R(締切19:05)  元手10,000円
-・1-4-2 5,200円(6.6倍)
-・1-2-4 4,800円(7.3倍)
-※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
-コロガシ(2戦目は流れの良い場だけ・比較): 蒲郡9R は流れの条件に合わないので2戦目は見送り
-🎲 コロガシ(1戦目も3連複・比較) 下関7R ×外れ(結果1-5-2)。0連チャンで終了、次は10,000円から
-🎲 **コロガシ(1戦目も3連複・比較)(1戦目)** 蒲郡9R(締切19:05)  元手10,000円
-・3連複 1=2=4 10,000円
-※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
-🎲 夢コロガシ 下関7R ×外れ(結果1-5-2)。0連チャンで終了、次は10,000円から
-Discord response: 204 
-🎲 **夢コロガシ(1戦目)** 蒲郡9R(締切19:05)  元手10,000円
-・1-4-2 5,200円(6.6倍)
-・1-2-4 4,800円(7.3倍)
-※1戦目。当たったら払戻を全部、次の本予想レースへ(3連チャンが目標)
-Discord response: 204 
-🎲 コロガシ(頭の展示1〜2位だけ・比較) 下関7R ×外れ(結果1-5-2)。0連チャンで終了、次は10,000円から
-🎲 **コロガシ(頭の展示1〜2位だけ・比較)(1戦目)** 蒲郡9R(締切19:05)  元手10,000円
-・1-4-2 5,200円(6.6倍)
-・1-2-4 4,800円(7.3倍)
-※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
-🎲 夢コロガシ(頭の展示1〜2位だけ・比較) 下関7R ×外れ(結果1-5-2)。0連チャンで終了、次は10,000円から
-🎲 **夢コロガシ(頭の展示1〜2位だけ・比較)(1戦目)** 蒲郡9R(締切19:05)  元手10,000円
-・1-4-2 5,200円(6.6倍)
-・1-2-4 4,800円(7.3倍)
-※1戦目。当たったら払戻を全部、次の本予想レースへ(3連チャンが目標)
-ナイター 下関9R: 締切まで18分 → 待機
-ナイター 大村10R: 締切まで31分 → 待機
-ナイター 蒲郡10R: 締切まで36分 → 待機
-ナイター 下関10R: 締切まで42分 → 待機
-ナイター 蒲郡11R: 締切まで62分 → 待機
-ナイター 大村11R: 締切まで67分 → 待機
-ナイター 下関11R: 締切まで73分 → 待機
-ナイター 蒲郡12R: 締切まで93分 → 待機
-ナイター 下関12R: 締切まで98分 → 待機
-ナイター 大村12R: 締切まで103分 → 待機
+ナイター 下関9R: 締切まで15分 → 待機
+ナイター 大村10R: 締切まで28分 → 待機
+ナイター 蒲郡10R: 締切まで33分 → 待機
+ナイター 下関10R: 締切まで39分 → 待機
+ナイター 蒲郡11R: 締切まで59分 → 待機
+ナイター 大村11R: 締切まで64分 → 待機
+ナイター 下関11R: 締切まで70分 → 待機
+ナイター 蒲郡12R: 締切まで90分 → 待機
+ナイター 下関12R: 締切まで95分 → 待機
+ナイター 大村12R: 締切まで100分 → 待機
