@@ -1,52 +1,9 @@
-直前情報ページ status_code=200 本文長=46652文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.74, 2: 6.68, 3: 6.75, 4: 6.71, 5: 6.77, 6: 6.67}
-チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: -0.5, 6: 0.0}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-v2モデル(1着・2着・3着)を使用
-ナイター 下関9R: 集中度36.1% (本予想10/0R・残り10R・下限47%)
-単複記録 19 9R 1号艇 単1.0 複1.3 進入1  売上 賭け
-執事の本予想 下関9R: 本命水面(1号艇8R中5勝)
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-執事の本予想 下関9R: 一番の買い目1-2-3 確率13.6% 級A 本予想レースFalse
-似たレース 下関9R: 本命率10%
-さん吉型 下関9R: 見送り(1着確率66% 期待値0.80)
-コロガシ4点(紙上・比較): 前のレースの結果待ちなので 下関9R は見送り(次の本予想レースで)
-3着の押さえ v_out3: 下関9R 1-2-6 / 1-3-6
-3着の押さえ v_3rd: 下関9R 1-2-4 / 1-3-4
-🎩 **執事の本予想** 下関9R(締切19:15)  自信A・⚠️荒れ注意(似たレースの本命率10%)
-【3連単】
-・鉄板 1-2-3 100円(6.5倍)
-・鉄板 1-3-2 100円(12.1倍)
-・4号艇3着の攻め 1-2-4 100円(9.0倍)
-・4号艇3着の攻め 1-3-4 100円(20.4倍)
-投資：400円(3連単400円) ※紙上
-【根拠】1号艇(A2・頭): 勝率2位・当地1位・展示ST1位(.11) / 2号艇(B1・相手): 勝率1位・当地2位・展示2位・展示ST2位(.14) / 3号艇(B1・相手): 目立つ数字なし / 4号艇(B1・相手): モーター2位 / 風1m
-Discord response: 204 
-コロガシ: 前のレースの結果待ちなので 下関9R は見送り(次の本予想レースで)
-コロガシ(2戦目も3連単2点・比較): 前のレースの結果待ちなので 下関9R は見送り(次の本予想レースで)
-コロガシ(2戦目は流れの良い場だけ・比較): 下関9R は流れの条件に合わないので2戦目は見送り
-コロガシ(1戦目も3連複・比較): 前のレースの結果待ちなので 下関9R は見送り(次の本予想レースで)
-夢コロガシ: 前のレースの結果待ちなので 下関9R は見送り(次の本予想レースで)
-コロガシ(頭の展示1〜2位だけ・比較): 前のレースの結果待ちなので 下関9R は見送り(次の本予想レースで)
-夢コロガシ(頭の展示1〜2位だけ・比較): 前のレースの結果待ちなので 下関9R は見送り(次の本予想レースで)
-ナイター 大村10R: 締切まで22分 → 待機
-ナイター 蒲郡10R: 締切まで27分 → 待機
-ナイター 下関10R: 締切まで33分 → 待機
-ナイター 蒲郡11R: 締切まで53分 → 待機
-ナイター 大村11R: 締切まで58分 → 待機
-ナイター 下関11R: 締切まで64分 → 待機
-ナイター 蒲郡12R: 締切まで84分 → 待機
-ナイター 下関12R: 締切まで89分 → 待機
-ナイター 大村12R: 締切まで94分 → 待機
+ナイター 大村10R: 締切まで19分 → 待機
+ナイター 蒲郡10R: 締切まで24分 → 待機
+ナイター 下関10R: 締切まで30分 → 待機
+ナイター 蒲郡11R: 締切まで50分 → 待機
+ナイター 大村11R: 締切まで55分 → 待機
+ナイター 下関11R: 締切まで61分 → 待機
+ナイター 蒲郡12R: 締切まで81分 → 待機
+ナイター 下関12R: 締切まで86分 → 待機
+ナイター 大村12R: 締切まで91分 → 待機
