@@ -1,7 +1,26 @@
 {
  "bank": 27900,
  "chain": 1,
- "pending": null,
+ "pending": {
+  "stadium_code": "17",
+  "race_number": 12,
+  "name": "宮島",
+  "alloc": [
+   [
+    "1-2-3",
+    15900
+   ],
+   [
+    "1-3-2",
+    12000
+   ]
+  ],
+  "stake": 27900,
+  "chain_races": [
+   "尼崎3R"
+  ],
+  "date": "2026-12-20"
+ },
  "log": [
   {
    "result": "失敗",
