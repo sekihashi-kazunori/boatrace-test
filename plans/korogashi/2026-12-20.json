@@ -2,17 +2,17 @@
  "bank": 10000,
  "chain": 0,
  "pending": {
-  "stadium_code": "11",
+  "stadium_code": "16",
   "race_number": 1,
-  "name": "びわこ",
+  "name": "児島",
   "alloc": [
    [
-    "1-2-3",
-    6200
+    "1-3-2",
+    3900
    ],
    [
-    "1-3-2",
-    3800
+    "1-2-3",
+    6100
    ]
   ],
   "stake": 10000,
@@ -31,6 +31,13 @@
    "result": "失敗",
    "races": [
     "芦屋4R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "びわこ1R"
    ],
    "final": 0
   }
