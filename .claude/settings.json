@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:race.netkeiba.com)",
+      "WebFetch(domain:www.jra.go.jp)"
+    ]
+  }
+}
