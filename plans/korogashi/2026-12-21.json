@@ -1,20 +1,22 @@
 {
- "bank": 20400,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": {
-  "stadium_code": "07",
-  "race_number": 11,
-  "name": "蒲郡",
+  "stadium_code": "19",
+  "race_number": 12,
+  "name": "下関",
   "alloc": [
    [
-    "1=2=5",
-    20400
+    "1-3-2",
+    5500
+   ],
+   [
+    "1-2-3",
+    4500
    ]
   ],
-  "stake": 20400,
-  "chain_races": [
-   "蒲郡7R"
-  ],
+  "stake": 10000,
+  "chain_races": [],
   "date": "2026-12-21"
  },
  "log": [
@@ -60,9 +62,15 @@
     "蒲郡5R"
    ],
    "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "蒲郡7R",
+    "蒲郡11R"
+   ],
+   "final": 0
   }
  ],
- "chain_races": [
-  "蒲郡7R"
- ]
+ "chain_races": []
 }
