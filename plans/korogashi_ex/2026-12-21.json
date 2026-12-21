@@ -2,17 +2,17 @@
  "bank": 10000,
  "chain": 0,
  "pending": {
-  "stadium_code": "21",
-  "race_number": 11,
-  "name": "芦屋",
+  "stadium_code": "13",
+  "race_number": 8,
+  "name": "尼崎",
   "alloc": [
    [
-    "1-2-6",
-    6400
+    "1-2-4",
+    6700
    ],
    [
-    "1-6-2",
-    3600
+    "1-4-2",
+    3300
    ]
   ],
   "stake": 10000,
@@ -31,6 +31,13 @@
    "result": "失敗",
    "races": [
     "芦屋10R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "芦屋11R"
    ],
    "final": 0
   }
