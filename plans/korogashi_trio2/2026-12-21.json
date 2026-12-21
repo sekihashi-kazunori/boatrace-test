@@ -1,18 +1,20 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 45000,
+ "chain": 1,
  "pending": {
-  "stadium_code": "21",
-  "race_number": 11,
-  "name": "芦屋",
+  "stadium_code": "23",
+  "race_number": 12,
+  "name": "唐津",
   "alloc": [
    [
-    "1=2=6",
-    10000
+    "1=2=3",
+    45000
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 45000,
+  "chain_races": [
+   "芦屋11R"
+  ],
   "date": "2026-12-21"
  },
  "log": [
@@ -38,5 +40,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "芦屋11R"
+ ]
 }
