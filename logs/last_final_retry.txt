@@ -16,7 +16,7 @@ The above exception was the direct cause of the following exception:
 Traceback (most recent call last):
   File "<frozen runpy>", line 198, in _run_module_as_main
   File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/boatrace-test/boatrace-test/src/pipeline/final_pipeline.py", line 2213, in <module>
+  File "/home/runner/work/boatrace-test/boatrace-test/src/pipeline/final_pipeline.py", line 2224, in <module>
     run_final()
     ~~~~~~~~~^^
   File "/home/runner/work/boatrace-test/boatrace-test/src/pipeline/final_pipeline.py", line 2037, in run_final
@@ -105,13 +105,13 @@ Traceback (most recent call last):
     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
 sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) disk I/O error
 [SQL: 
-CREATE TABLE race_decisions (
+CREATE TABLE odds_snapshots (
 	id INTEGER NOT NULL, 
 	race_date VARCHAR, 
-	session VARCHAR, 
 	stadium_code VARCHAR, 
 	race_number INTEGER, 
-	status VARCHAR, 
+	odds_json VARCHAR, 
+	probs_json VARCHAR, 
 	created_at DATETIME, 
 	PRIMARY KEY (id)
 )
