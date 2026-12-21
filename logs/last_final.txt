@@ -1,12 +1,86 @@
-ナイター 蒲郡11R: 締切まで11分 → 待機
-ナイター 桐生11R: 締切まで18分 → 待機
-ナイター 下関11R: 締切まで25分 → 待機
-ナイター 若松7R: 締切まで33分 → 待機
-ナイター 蒲郡12R: 締切まで39分 → 待機
-ナイター 桐生12R: 締切まで46分 → 待機
-ナイター 下関12R: 締切まで53分 → 待機
-ナイター 若松8R: 締切まで68分 → 待機
-ナイター 若松9R: 締切まで95分 → 待機
-ナイター 若松10R: 締切まで121分 → 待機
-ナイター 若松11R: 締切まで150分 → 待機
-ナイター 若松12R: 締切まで178分 → 待機
+直前情報ページ status_code=200 本文長=46498文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 0, 'weather': '晴'}
+展示タイム取得件数: 5件（本来6件） 中身={1: 6.63, 2: 6.7, 4: 6.78, 5: 6.71, 6: 6.74}
+チルト取得件数: 5件（本来6件） 中身={1: -0.5, 2: 0.0, 4: -0.5, 5: -0.5, 6: 0.0}
+ナイター 蒲郡11R: 展示タイム5/6艇(残りはチルトも無し=欠場とみなす) → 待たずに最終予想
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 60件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 蒲郡11R: 集中度0.0% (本予想9/0R・残り12R・下限47%)
+単複記録 07 11R 1号艇 単1.2 複1.0 進入1  売上 賭け
+執事の本予想 蒲郡11R: 本命水面(1号艇10R中7勝)
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 蒲郡11R: 一番の買い目1-2-5 確率16.1% 級S 本予想レースFalse
+似たレース 蒲郡11R: 本命率50%
+🎯的中率重視 蒲郡11R: 本命率50% 3連複 1=2=5(31%) / 1=4=5(26%)
+さん吉型 蒲郡11R: 1着確率78% 期待値1.00 1-2-5 300円 1-5-2 300円 1-2-4 100円 1-5-4 100円 1-4-2 100円 1-4-5 100円
+3着の押さえ v_3rd: 蒲郡11R 1-2-4 / 1-5-4
+🎩 **執事の本予想** 蒲郡11R(締切20:03)  自信S・🎯的中率重視(似たレースの本命率50%)
+【3連単】
+・鉄板 1-2-5 100円(6.7倍)
+・鉄板 1-5-2 100円(10.0倍)
+・4号艇3着の攻め 1-2-4 100円(9.4倍)
+・4号艇3着の攻め 1-5-4 100円(12.1倍)
+投資：400円(3連単400円) ※紙上
+【根拠】1号艇(A1・頭): モーター2位・展示1位・展示でF(.04) / 2号艇(A1・相手): モーター1位・展示2位・展示ST1位(.09)・進入3コース / 5号艇(A1・相手): 勝率1位・展示ST2位(.10)・進入4コース / 風1m
+Discord response: 204 
+🎲 コロガシ 蒲郡7R ◎的中 1-4-3(850円) → 10,000円が20,400円に！ 1連チャン
+Discord response: 204 
+🎲 **コロガシ(2戦目)** 蒲郡11R(締切20:03)  元手20,400円
+・3連複 1=2=5 20,400円
+※2戦目。当たれば2連チャン成功！
+Discord response: 204 
+🎲 **コロガシ(自信Sだけ・比較)(1戦目)** 蒲郡11R(締切20:03)  元手10,000円
+・1-2-5 6,000円(6.7倍)
+・1-5-2 4,000円(10.0倍)
+※1戦目。当たったら払戻を全部、次の自信Sのレースへ(2連チャンが目標)
+Discord response: 204 
+🎲 コロガシ(2戦目も3連単2点・比較) 蒲郡7R ◎的中 1-4-3(850円) → 10,000円が20,400円に！ 1連チャン
+🎲 **コロガシ(2戦目も3連単2点・比較)(2戦目)** 蒲郡11R(締切20:03)  元手20,400円
+・1-2-5 12,200円(6.7倍)
+・1-5-2 8,200円(10.0倍)
+※2戦目。当たれば2連チャン成功！
+🎲 コロガシ(2戦目は流れの良い場だけ・比較) 蒲郡7R ◎的中 1-4-3(850円) → 10,000円が20,400円に！ 1連チャン
+コロガシ(2戦目は流れの良い場だけ・比較): 蒲郡11R は流れの条件に合わないので2戦目は見送り
+🎲 コロガシ(1戦目も3連複・比較) 蒲郡7R ◎的中 1-4-3(180円) → 10,000円が18,000円に！ 1連チャン
+🎲 **コロガシ(1戦目も3連複・比較)(2戦目)** 蒲郡11R(締切20:03)  元手18,000円
+・3連複 1=2=5 18,000円
+※2戦目。当たれば2連チャン成功！
+🎲 夢コロガシ 蒲郡7R ◎的中 1-4-3(850円) → 10,000円が20,400円に！ 1連チャン
+Discord response: 204 
+🎲 **夢コロガシ(2戦目)** 蒲郡11R(締切20:03)  元手20,400円
+・1-2-5 12,200円(6.7倍)
+・1-5-2 8,200円(10.0倍)
+※2戦目。当たったら払戻を全部、次の本予想レースへ(3連チャンが目標)
+Discord response: 204 
+🎲 **夢コロガシ(自信Sだけ・比較)(1戦目)** 蒲郡11R(締切20:03)  元手10,000円
+・1-2-5 6,000円(6.7倍)
+・1-5-2 4,000円(10.0倍)
+※1戦目。当たったら払戻を全部、次の自信Sのレースへ(3連チャンが目標)
+Discord response: 204 
+🎲 コロガシ(頭の展示1〜2位だけ・比較) 蒲郡7R ◎的中 1-4-3(850円) → 10,000円が20,400円に！ 1連チャン
+コロガシ(頭の展示1〜2位だけ・比較): 蒲郡11R は頭の艇の展示が不明位なので見送り
+🎲 夢コロガシ(頭の展示1〜2位だけ・比較) 蒲郡7R ◎的中 1-4-3(850円) → 154,500円が311,100円に！ 3連チャン
+🎉 3連チャン成功！ 10,000円 → 311,100円。次は10,000円からやり直し
+夢コロガシ(頭の展示1〜2位だけ・比較): 蒲郡11R は頭の艇の展示が不明位なので見送り
+ナイター 桐生11R: 締切まで14分 → 待機
+ナイター 下関11R: 締切まで21分 → 待機
+ナイター 若松7R: 締切まで29分 → 待機
+ナイター 蒲郡12R: 締切まで35分 → 待機
+ナイター 桐生12R: 締切まで42分 → 待機
+ナイター 下関12R: 締切まで49分 → 待機
+ナイター 若松8R: 締切まで64分 → 待機
+ナイター 若松9R: 締切まで91分 → 待機
+ナイター 若松10R: 締切まで117分 → 待機
+ナイター 若松11R: 締切まで146分 → 待機
+ナイター 若松12R: 締切まで174分 → 待機
