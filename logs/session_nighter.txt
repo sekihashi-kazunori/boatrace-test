@@ -1,248 +1,244 @@
 締切予定時刻取得件数: 12件（本来12件）
+場コード=01 場名=桐生 1R締切=15:20 判定=nighter
+締切予定時刻取得件数: 12件（本来12件）
 場コード=02 場名=戸田 1R締切=10:45 判定=day
 締切予定時刻取得件数: 12件（本来12件）
-場コード=05 場名=多摩川 1R締切=10:20 判定=day
-締切予定時刻取得件数: 12件（本来12件）
-場コード=06 場名=浜名湖 1R締切=10:33 判定=day
+場コード=06 場名=浜名湖 1R締切=10:32 判定=day
 締切予定時刻取得件数: 12件（本来12件）
 場コード=07 場名=蒲郡 1R締切=15:17 判定=nighter
 締切予定時刻取得件数: 12件（本来12件）
 場コード=09 場名=津 1R締切=10:28 判定=day
 締切予定時刻取得件数: 12件（本来12件）
-場コード=11 場名=びわこ 1R締切=10:26 判定=day
+場コード=11 場名=びわこ 1R締切=10:24 判定=day
 締切予定時刻取得件数: 12件（本来12件）
-場コード=13 場名=尼崎 1R締切=10:36 判定=day
+場コード=13 場名=尼崎 1R締切=10:41 判定=day
 締切予定時刻取得件数: 12件（本来12件）
-場コード=14 場名=鳴門 1R締切=08:35 判定=morning
+場コード=16 場名=児島 1R締切=10:44 判定=day
 締切予定時刻取得件数: 12件（本来12件）
-場コード=16 場名=児島 1R締切=10:43 判定=day
+場コード=19 場名=下関 1R締切=15:27 判定=nighter
 締切予定時刻取得件数: 12件（本来12件）
-場コード=17 場名=宮島 1R締切=10:16 判定=day
+場コード=20 場名=若松 1R締切=17:41 判定=nighter
 締切予定時刻取得件数: 12件（本来12件）
-場コード=19 場名=下関 1R締切=15:22 判定=nighter
+場コード=21 場名=芦屋 1R締切=08:47 判定=morning
 締切予定時刻取得件数: 12件（本来12件）
-場コード=21 場名=芦屋 1R締切=08:51 判定=morning
-締切予定時刻取得件数: 12件（本来12件）
-場コード=23 場名=唐津 1R締切=08:43 判定=morning
-締切予定時刻取得件数: 12件（本来12件）
-場コード=24 場名=大村 1R締切=14:57 判定=day
-session=nighter 絞り込み後: 2場（全14場中）
-直前情報ページ status_code=200 本文長=46519文字
+場コード=23 場名=唐津 1R締切=08:35 判定=morning
+session=nighter 絞り込み後: 4場（全12場中）
+直前情報ページ status_code=200 本文長=46203文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 3, 'wave': 1, 'weather': '雨'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.71, 2: 6.65, 3: 6.73, 4: 6.72, 5: 6.5, 6: 6.69}
-チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: -0.5, 3: -0.5, 4: -0.5, 5: 3.0, 6: -0.5}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa88daba0>]
+水面気象: {'wind': 3, 'wave': 2, 'weather': '晴'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.9, 2: 6.8, 3: 6.9, 4: 6.86, 5: 6.82, 6: 6.74}
+チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: -0.5, 3: -0.5, 4: -0.5, 5: -0.5, 6: -0.5}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e8c492a50>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=46511文字
+直前情報ページ status_code=200 本文長=43399文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 3, 'wave': 1, 'weather': '雨'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.63, 2: 6.72, 3: 6.69, 4: 6.65, 5: 6.67, 6: 6.72}
+水面気象: {'wind': 3, 'wave': 2, 'weather': '晴'}
+展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: -0.5, 3: -0.5, 4: 0.0, 5: -0.5, 6: -0.5}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa84478a0>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e8c35b790>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43704文字
+直前情報ページ status_code=200 本文長=43413文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 3, 'wave': 1, 'weather': '雨'}
+水面気象: {'wind': 3, 'wave': 2, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa5192270>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e8c4003d0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43703文字
+直前情報ページ status_code=200 本文長=43413文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 3, 'wave': 1, 'weather': '雨'}
+水面気象: {'wind': 3, 'wave': 2, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa521fe70>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e8beb7770>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43703文字
+直前情報ページ status_code=200 本文長=43413文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 3, 'wave': 1, 'weather': '雨'}
+水面気象: {'wind': 3, 'wave': 2, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa8a483d0>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e8c4003d0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43747文字
+直前情報ページ status_code=200 本文長=43413文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 3, 'wave': 1, 'weather': '雨'}
+水面気象: {'wind': 3, 'wave': 2, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa521fe70>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e8beb7a10>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43801文字
+直前情報ページ status_code=200 本文長=43413文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 3, 'wave': 1, 'weather': '雨'}
+水面気象: {'wind': 3, 'wave': 2, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa5192270>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e8c4003d0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43747文字
+直前情報ページ status_code=200 本文長=43413文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 3, 'wave': 1, 'weather': '雨'}
+水面気象: {'wind': 3, 'wave': 2, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa521fe70>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e8beb7e70>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43746文字
+直前情報ページ status_code=200 本文長=43413文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 3, 'wave': 1, 'weather': '雨'}
+水面気象: {'wind': 3, 'wave': 2, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa8a483d0>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e88a6a5f0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43754文字
+直前情報ページ status_code=200 本文長=43418文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 3, 'wave': 1, 'weather': '雨'}
+水面気象: {'wind': 3, 'wave': 2, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa521fe70>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83595c50>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43711文字
+直前情報ページ status_code=200 本文長=43418文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 3, 'wave': 1, 'weather': '雨'}
+水面気象: {'wind': 3, 'wave': 2, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa5192270>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e8c4003d0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43711文字
+直前情報ページ status_code=200 本文長=43418文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 3, 'wave': 1, 'weather': '雨'}
+水面気象: {'wind': 3, 'wave': 2, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa521fe70>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e88a6b230>]
 [save_entries] 6 entries saved
 3連単オッズ取得件数: 120件（本来120件）
 v2モデル(1着・2着・3着)を使用
 買い目件数: 5件 indexed件数=6
 3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 4件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 3件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 1件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
 買い目件数: 5件 indexed件数=6
 3連単オッズ取得件数: 120件（本来120件）
 買い目件数: 4件 indexed件数=6
 3連単オッズ取得件数: 120件（本来120件）
-買い目件数: 4件 indexed件数=6
+買い目件数: 3件 indexed件数=6
 3連単オッズ取得件数: 120件（本来120件）
 買い目件数: 5件 indexed件数=6
 3連単オッズ取得件数: 120件（本来120件）
 買い目件数: 5件 indexed件数=6
 3連単オッズ取得件数: 120件（本来120件）
 買い目件数: 5件 indexed件数=6
-3連単オッズ取得件数: 120件（本来120件）
-買い目件数: 5件 indexed件数=6
-3連単オッズ取得件数: 120件（本来120件）
-買い目件数: 5件 indexed件数=6
-3連単オッズ取得件数: 120件（本来120件）
-買い目件数: 5件 indexed件数=6
-3連単オッズ取得件数: 120件（本来120件）
-買い目件数: 5件 indexed件数=6
-3連単オッズ取得件数: 120件（本来120件）
-買い目件数: 5件 indexed件数=6
-直前情報ページ status_code=200 本文長=46533文字
+直前情報ページ status_code=200 本文長=46816文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 2, 'weather': '雨'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.72, 2: 6.73, 3: 6.66, 4: 6.74, 5: 6.7, 6: 6.75}
-チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: -0.5, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.0}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fba9ea3d2b0>]
+水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.69, 2: 6.68, 3: 6.69, 4: 6.69, 5: 6.73, 6: 6.7}
+チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: 0.0, 3: -0.5, 4: 0.0, 5: -0.5, 6: 0.0}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e82530210>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43647文字
+直前情報ページ status_code=200 本文長=46688文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 2, 'weather': '雨'}
-展示タイム取得件数: 0件（本来6件） 中身={}
-チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.0, 3: -0.5, 4: 0.0, 5: 0.0, 6: 0.0}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa521fe70>]
+水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.4, 2: 6.6, 3: 6.69, 4: 6.64, 5: 6.62, 6: 6.47}
+チルト取得件数: 6件（本来6件） 中身={1: 3.0, 2: 0.0, 3: -0.5, 4: 0.0, 5: 0.0, 6: 3.0}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83a46eb0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43746文字
+直前情報ページ status_code=200 本文長=43774文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 2, 'weather': '雨'}
+水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa52c2510>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e88cb8830>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43829文字
+直前情報ページ status_code=200 本文長=43774文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 2, 'weather': '雨'}
+水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa521fe70>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e821d92b0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43664文字
+直前情報ページ status_code=200 本文長=43824文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 2, 'weather': '雨'}
+水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa445b770>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e88cb89f0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43745文字
+直前情報ページ status_code=200 本文長=43774文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 2, 'weather': '雨'}
+水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa521fe70>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43664文字
+直前情報ページ status_code=200 本文長=43871文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 2, 'weather': '雨'}
+水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa445b930>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e88cb8830>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43663文字
+直前情報ページ status_code=200 本文長=43817文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 2, 'weather': '雨'}
+水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa521fe70>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43664文字
+直前情報ページ status_code=200 本文長=43817文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 2, 'weather': '雨'}
+水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa445b770>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e88cb89f0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43669文字
+直前情報ページ status_code=200 本文長=43822文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 2, 'weather': '雨'}
+水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa521fe70>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43669文字
+直前情報ページ status_code=200 本文長=43786文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 2, 'weather': '雨'}
+水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fba9ead7310>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e88cb8830>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43669文字
+直前情報ページ status_code=200 本文長=43779文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 2, 'weather': '雨'}
+水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fbaa521fe70>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
 [save_entries] 6 entries saved
 3連単オッズ取得件数: 120件（本来120件）
 買い目件数: 5件 indexed件数=6
@@ -251,7 +247,119 @@ v2モデル(1着・2着・3着)を使用
 3連単オッズ取得件数: 120件（本来120件）
 買い目件数: 5件 indexed件数=6
 3連単オッズ取得件数: 120件（本来120件）
-買い目件数: 2件 indexed件数=6
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 60件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 60件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+直前情報ページ status_code=200 本文長=46638文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.73, 2: 6.76, 3: 6.8, 4: 6.79, 5: 6.76, 6: 6.79}
+チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: -0.5, 3: 0.0, 4: 0.0, 5: 0.0, 6: 0.0}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e831d3e70>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43718文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.0, 3: -0.5, 4: 0.0, 5: 0.0, 6: -0.5}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43816文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e824db3f0>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43816文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43734文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e885a18d0>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43734文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43816文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e885a0e50>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43816文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43816文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e885a18d0>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43739文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43739文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e885a0e50>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43739文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
+[save_entries] 6 entries saved
 3連単オッズ取得件数: 120件（本来120件）
 買い目件数: 5件 indexed件数=6
 3連単オッズ取得件数: 120件（本来120件）
@@ -268,6 +376,134 @@ v2モデル(1着・2着・3着)を使用
 買い目件数: 5件 indexed件数=6
 3連単オッズ取得件数: 120件（本来120件）
 買い目件数: 5件 indexed件数=6
-厳選結果: 候補24レース中 0レースを採用 (24レースを見送り)
-厳選レースを保存: plans/2026-12-20_nighter.json (24R)
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+直前情報ページ status_code=200 本文長=43437文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e88cb9b70>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43437文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43437文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e88a6ac10>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43437文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43491文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e88cb9b70>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43437文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43437文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e8176cad0>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43437文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e83008050>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43437文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e8176cad0>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43442文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e8841b4d0>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43442文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e8176e5f0>]
+[save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=43442文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7f5e88b3c670>]
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
+厳選結果: 候補48レース中 0レースを採用 (48レースを見送り)
+厳選レースを保存: plans/2026-12-21_nighter.json (48R)
 【ナイター】江戸川・津の対象 0R
