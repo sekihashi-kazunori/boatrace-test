@@ -2066,7 +2066,18 @@ def run_final(target_date: date | None = None, model_path: str = "model.txt", db
             continue
         n_exh = sum(1 for b in (before_info or []) if b.get("exhibition_time") is not None)
 
-        if n_exh < 6 and mins is not None and mins > FORCE_IF_LESS_THAN_MIN:
+        # 2026-12-21 執事: 欠場艇がいるレースは展示タイムもチルトもその艇だけ出ないので、待っても6/6にならない。
+        # 見張りの間隔が3〜5分あるため「6分未満で強行・2分未満は間に合わず」の窓を飛び越え、びわこ11Rを落とした
+        # (4号艇が展示・チルトとも無し、締切9分・6分で展示待ち→次の回は2分で間に合わず)。児島9Rも同じ形(3号艇)。
+        # 展示が4艇以上出ていて、展示の無い艇がチルトも無い(=欠場)なら、待たずにそのまま最終予想へ進む。
+        # 予想の中身は今までの「強行」と同じ(同じ5艇のデータ)で、落とさなくなるだけ。
+        _absent_only = (
+            n_exh >= 4
+            and all(b.get("tilt") is None for b in (before_info or []) if b.get("exhibition_time") is None)
+        )
+        if _absent_only and n_exh < 6:
+            print(f"{label}: 展示タイム{n_exh}/6艇(残りはチルトも無し=欠場とみなす) → 待たずに最終予想")
+        if n_exh < 6 and not _absent_only and mins is not None and mins > FORCE_IF_LESS_THAN_MIN:
             print(f"{label}: 展示タイム{n_exh}/6艇・締切まで{mins:.0f}分 → 展示待ち")
             continue
 
