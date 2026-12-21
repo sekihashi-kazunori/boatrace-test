@@ -1,1 +1,75 @@
-ナイター 若松12R: 締切まで11分 → 待機
+直前情報ページ status_code=200 本文長=46463文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '雨'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.76, 2: 6.82, 3: 6.76, 4: 6.73, 5: 6.83, 6: 6.91}
+チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: -0.5, 3: 0.0, 4: 0.0, 5: 0.0, 6: -0.5}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 若松12R: 集中度43.2% (本予想14/0R・残り1R・下限47%)
+単複記録 20 12R 1号艇 単1.2 複1.0 進入1  売上 賭け
+執事の本予想 若松12R: 本命水面(1号艇11R中8勝)
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 若松12R: 一番の買い目1-3-2 確率11.5% 級A 本予想レースFalse
+似たレース 若松12R: 本命率43%
+さん吉型 若松12R: 見送り(1着確率70% 期待値0.75)
+予想家会議 若松12R: 執事1-3-2 / みなも1-3-2 / 公式PC1-3-2 → 3連単 1-3-2 1-2-3 + 3連複 1=2=3
+良い頭(展示2位・ST2位) 若松12R を紙上に記録
+🎲 コロガシ4点(紙上・比較) 若松11R ×外れ(結果1-3-2)。0連チャンで終了、次は10,000円から
+🎲 **コロガシ4点(紙上・比較)(1戦目)** 若松12R(締切22:50)  元手10,000円
+・1-2-3 2,500円(6.5倍)
+・1-3-2 2,500円(6.9倍)
+・1-3-4 2,500円(8.1倍)
+・1-2-4 2,500円(12.5倍)
+※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
+3着の押さえ v_3rd: 若松12R 1-3-4 / 1-2-4
+🎩 **執事の本予想** 若松12R(締切22:50)  自信A・似たレースの本命率43%
+【3連単】
+・鉄板 1-3-2 100円(6.9倍)
+・鉄板 1-2-3 100円(6.5倍)
+・4号艇3着の攻め 1-3-4 100円(8.1倍)
+・4号艇3着の攻め 1-2-4 100円(12.5倍)
+投資：400円(3連単400円) ※紙上
+【根拠】1号艇(A1・頭): 勝率2位・当地2位・展示2位・展示ST2位(.04) / 3号艇(A1・相手): 勝率1位・当地1位・モーター1位・展示2位 / 2号艇(A1・相手): 目立つ数字なし / 風1m
+Discord response: 204 
+🎲 コロガシ 若松11R ×外れ(結果1-3-2)。0連チャンで終了、次は10,000円から
+Discord response: 204 
+🎲 **コロガシ(1戦目)** 若松12R(締切22:50)  元手10,000円
+・1-3-2 4,900円(6.9倍)
+・1-2-3 5,100円(6.5倍)
+※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
+Discord response: 204 
+🎲 コロガシ(2戦目も3連単2点・比較) 若松11R ×外れ(結果1-3-2)。0連チャンで終了、次は10,000円から
+🎲 **コロガシ(2戦目も3連単2点・比較)(1戦目)** 若松12R(締切22:50)  元手10,000円
+・1-3-2 4,900円(6.9倍)
+・1-2-3 5,100円(6.5倍)
+※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
+コロガシ(2戦目は流れの良い場だけ・比較): 若松12R は流れの条件に合わないので2戦目は見送り
+🎲 コロガシ(1戦目も3連複・比較) 若松11R ×外れ(結果1-3-2)。0連チャンで終了、次は10,000円から
+🎲 **コロガシ(1戦目も3連複・比較)(1戦目)** 若松12R(締切22:50)  元手10,000円
+・3連複 1=2=3 10,000円
+※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
+🎲 夢コロガシ 若松11R ×外れ(結果1-3-2)。0連チャンで終了、次は10,000円から
+Discord response: 204 
+🎲 **夢コロガシ(1戦目)** 若松12R(締切22:50)  元手10,000円
+・1-3-2 4,900円(6.9倍)
+・1-2-3 5,100円(6.5倍)
+※1戦目。当たったら払戻を全部、次の本予想レースへ(3連チャンが目標)
+Discord response: 204 
+🎲 **コロガシ(頭の展示1〜2位だけ・比較)(1戦目)** 若松12R(締切22:50)  元手10,000円
+・1-3-2 4,900円(6.9倍)
+・1-2-3 5,100円(6.5倍)
+※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
+🎲 **夢コロガシ(頭の展示1〜2位だけ・比較)(1戦目)** 若松12R(締切22:50)  元手10,000円
+・1-3-2 4,900円(6.9倍)
+・1-2-3 5,100円(6.5倍)
+※1戦目。当たったら払戻を全部、次の本予想レースへ(3連チャンが目標)
