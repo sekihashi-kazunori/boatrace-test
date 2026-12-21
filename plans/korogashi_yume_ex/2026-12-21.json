@@ -1,26 +1,7 @@
 {
- "bank": 28810,
- "chain": 1,
- "pending": {
-  "stadium_code": "09",
-  "race_number": 12,
-  "name": "津",
-  "alloc": [
-   [
-    "1-4-2",
-    16100
-   ],
-   [
-    "1-2-4",
-    12700
-   ]
-  ],
-  "stake": 28800,
-  "chain_races": [
-   "尼崎8R"
-  ],
-  "date": "2026-12-21"
- },
+ "bank": 154560,
+ "chain": 2,
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -45,6 +26,7 @@
   }
  ],
  "chain_races": [
-  "尼崎8R"
+  "尼崎8R",
+  "津12R"
  ]
 }
