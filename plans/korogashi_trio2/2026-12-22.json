@@ -3,7 +3,7 @@
  "chain": 0,
  "pending": {
   "stadium_code": "19",
-  "race_number": 9,
+  "race_number": 10,
   "name": "下関",
   "alloc": [
    [
@@ -56,6 +56,13 @@
    "result": "失敗",
    "races": [
     "下関8R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "下関9R"
    ],
    "final": 0
   }
