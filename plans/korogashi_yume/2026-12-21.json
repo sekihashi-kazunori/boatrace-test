@@ -1,24 +1,7 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": {
-  "stadium_code": "20",
-  "race_number": 12,
-  "name": "若松",
-  "alloc": [
-   [
-    "1-3-2",
-    4900
-   ],
-   [
-    "1-2-3",
-    5100
-   ]
-  ],
-  "stake": 10000,
-  "chain_races": [],
-  "date": "2026-12-21"
- },
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -78,6 +61,13 @@
     "若松11R"
    ],
    "final": 0
+  },
+  {
+   "result": "日またぎ終了",
+   "races": [
+    "若松12R"
+   ],
+   "final": 36720
   }
  ],
  "chain_races": []

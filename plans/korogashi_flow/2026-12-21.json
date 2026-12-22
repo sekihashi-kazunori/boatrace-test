@@ -1,6 +1,6 @@
 {
- "bank": 20400,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": null,
  "log": [
   {
@@ -38,9 +38,14 @@
     "蒲郡5R"
    ],
    "final": 40320
+  },
+  {
+   "result": "日またぎ終了",
+   "races": [
+    "蒲郡7R"
+   ],
+   "final": 20400
   }
  ],
- "chain_races": [
-  "蒲郡7R"
- ]
+ "chain_races": []
 }
