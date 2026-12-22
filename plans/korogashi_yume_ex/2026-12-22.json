@@ -1,6 +1,6 @@
 {
- "bank": 22560,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": null,
  "log": [
   {
@@ -52,9 +52,14 @@
     "若松8R"
    ],
    "final": 0
+  },
+  {
+   "result": "日またぎ終了",
+   "races": [
+    "若松11R"
+   ],
+   "final": 22560
   }
  ],
- "chain_races": [
-  "若松11R"
- ]
+ "chain_races": []
 }
