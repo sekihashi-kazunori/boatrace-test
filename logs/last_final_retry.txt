@@ -105,13 +105,13 @@ Traceback (most recent call last):
     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
 sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) disk I/O error
 [SQL: 
-CREATE TABLE odds_snapshots (
+CREATE TABLE race_decisions (
 	id INTEGER NOT NULL, 
 	race_date VARCHAR, 
+	session VARCHAR, 
 	stadium_code VARCHAR, 
 	race_number INTEGER, 
-	odds_json VARCHAR, 
-	probs_json VARCHAR, 
+	status VARCHAR, 
 	created_at DATETIME, 
 	PRIMARY KEY (id)
 )
