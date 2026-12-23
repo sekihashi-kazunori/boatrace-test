@@ -1,22 +1,24 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 22320,
+ "chain": 1,
  "pending": {
-  "stadium_code": "08",
+  "stadium_code": "13",
   "race_number": 4,
-  "name": "常滑",
+  "name": "尼崎",
   "alloc": [
    [
-    "1-4-3",
-    7200
+    "1-2-3",
+    15500
    ],
    [
-    "1-3-4",
-    2800
+    "1-3-2",
+    6800
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 22300,
+  "chain_races": [
+   "常滑4R"
+  ],
   "date": "2026-12-23"
  },
  "log": [
@@ -29,5 +31,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "常滑4R"
+ ]
 }
