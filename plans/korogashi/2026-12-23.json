@@ -1,22 +1,7 @@
 {
- "bank": 24320,
- "chain": 1,
- "pending": {
-  "stadium_code": "19",
-  "race_number": 11,
-  "name": "下関",
-  "alloc": [
-   [
-    "1=2=3",
-    24300
-   ]
-  ],
-  "stake": 24300,
-  "chain_races": [
-   "若松5R"
-  ],
-  "date": "2026-12-23"
- },
+ "bank": 10000,
+ "chain": 0,
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -82,9 +67,15 @@
     "若松4R"
    ],
    "final": 0
+  },
+  {
+   "result": "成功",
+   "races": [
+    "若松5R",
+    "下関11R"
+   ],
+   "final": 46170
   }
  ],
- "chain_races": [
-  "若松5R"
- ]
+ "chain_races": []
 }
