@@ -1,7 +1,27 @@
 {
  "bank": 39200,
  "chain": 2,
- "pending": null,
+ "pending": {
+  "stadium_code": "20",
+  "race_number": 8,
+  "name": "若松",
+  "alloc": [
+   [
+    "1-3-2",
+    22000
+   ],
+   [
+    "1-2-3",
+    17200
+   ]
+  ],
+  "stake": 39200,
+  "chain_races": [
+   "若松5R",
+   "下関11R"
+  ],
+  "date": "2026-12-23"
+ },
  "log": [
   {
    "result": "失敗",
