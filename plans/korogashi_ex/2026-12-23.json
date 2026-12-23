@@ -1,6 +1,23 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": null,
+ "pending": {
+  "stadium_code": "21",
+  "race_number": 2,
+  "name": "芦屋",
+  "alloc": [
+   [
+    "1-4-3",
+    5500
+   ],
+   [
+    "1-3-4",
+    4500
+   ]
+  ],
+  "stake": 10000,
+  "chain_races": [],
+  "date": "2026-12-23"
+ },
  "log": []
 }
