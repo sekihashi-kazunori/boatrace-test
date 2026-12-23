@@ -109,6 +109,7 @@ jobs:
             # 2026-11-02: 朝の答え合わせ(rule_check.yml)がGitHubの起動遅れで毎日3時間遅れ(11時台)ていたため、見張り側で7:30〜に1回だけ実行
             YDAY=$(TZ=Asia/Tokyo date -d yesterday +%F)
             if (( 10#$NOW >= 730 )) && [ ! -f "plans/${YDAY}_kotaeawase" ]; then
+              python -u -m src.pipeline.settle_pipeline --session nighter --late --date "$YDAY" || true  # 2026-12-23 前日の遅いレースの取り残しを精算(通知なし)
               python -u -m src.tools.rule_check --date "$YDAY" || true
               python -u -m src.tools.series_form --date "$YDAY" || true
               # 2026-12-18 ご主人様「良い🙆」: 選手のコース別成績・直近の調子のため、前日分の1艇1行データを足して集計(まだ予想には使わない)
@@ -134,6 +135,12 @@ jobs:
             if (( 10#$NOW >= 2200 )) && [ ! -f "plans/${TODAY}_settled_nighter" ]; then
               python -u -m src.pipeline.settle_pipeline --session nighter --last-of-day && touch "plans/${TODAY}_settled_nighter"
               save "nighter settle"
+            fi
+            # 2026-12-23 ご主人様「何をしても良いけど回収率上げろよ！」: 22時より後に締切のレース(若松11R・12Rなど)の精算漏れを直す。
+            # 23:10〜にもう一度、通知なしで精算だけ行う(それでも残った分は翌朝7:30の --date "$YDAY" で拾う)
+            if (( 10#$NOW >= 2310 )) && [ ! -f "plans/${TODAY}_settled_late" ]; then
+              python -u -m src.pipeline.settle_pipeline --session nighter --late && touch "plans/${TODAY}_settled_late"
+              save "late settle"
             fi
             sleep 180
           done

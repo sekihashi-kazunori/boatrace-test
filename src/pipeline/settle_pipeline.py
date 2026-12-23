@@ -179,7 +179,8 @@ def koro_message(engine, target_date: date, bt: str = "v_koro", goal: int = 2, t
     return "\n".join(lines)
 
 
-def run_settle(session_name: str, target_date: date | None = None, is_last_session_of_day: bool = False) -> None:
+def run_settle(session_name: str, target_date: date | None = None, is_last_session_of_day: bool = False,
+               quiet: bool = False) -> None:
     # date.today()はサーバー(GitHub Actions)のUTC時刻を使ってしまい、
     # 日本時間とズレて前日/翌日の日付になることがあるため、
     # 明示的に日本時間(JST)の「今日」を使う。
@@ -233,6 +234,12 @@ def run_settle(session_name: str, target_date: date | None = None, is_last_sessi
                 trifecta_payout=result.trifecta_payout,
             ))
         db.commit()
+
+    # 2026-12-23 ご主人様「何をしても良いけど回収率上げろよ！」(精算漏れの直し): 22時のナイター精算より後に締切の
+    # レース(12/21 若松12R・12/22 若松11R/12R)が精算されずに残っていた。23:10頃にもう一度、通知なしで精算だけ行う(--late)
+    if quiet:
+        print(f"{target_date} 遅いレースの精算だけ(通知なし) 対象{len(races)}R")
+        return
 
     # 2026-10-14 ご主人様指示: セッションごとの報告は本予想だけ。
     # 江戸川・津と検証枠は、ナイター後の最終収支報告でまとめて出す。
@@ -317,6 +324,7 @@ if __name__ == "__main__":
     parser.add_argument("--session", choices=["morning", "day", "nighter"], required=True)
     parser.add_argument("--last-of-day", action="store_true")
     parser.add_argument("--date", default=None, help="精算する日(YYYY-MM-DD)。省略時は日本時間の今日")
+    parser.add_argument("--late", action="store_true", help="精算だけして通知しない(22時より後のレース用)")
     args = parser.parse_args()
     run_settle(args.session, target_date=date.fromisoformat(args.date) if args.date else None,
-               is_last_session_of_day=args.last_of_day)
+               is_last_session_of_day=args.last_of_day, quiet=args.late)

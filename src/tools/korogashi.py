@@ -38,8 +38,20 @@ GOAL = 2  # 2連チャン
 #   2戦目 3連複1点      : 235回 2戦目の的中53% 成功15.7% 成功時 中央約7.2万円 回収113.1%(前半 97.1% / 後半 133.3%)
 #   2戦目は自信Sだけ    : 2戦目の的中36% 成功10.3% 回収99.8%(11/28〜12/12)
 # 実際の記録の2戦目の的中は 11/28〜12/13朝で 16回中5回(約31%)。今までのやり方は KORO_T2(v_koro_t2)として紙上で並べて続ける。
+# 2026-12-23 ご主人様(12/22 コロガシ12回で成功0・−119,940円の翌朝、比較表を見て)「何をしても良いけど回収率上げろよ！」:
+# 12/23から本番のコロガシ・夢も「本予想で頭にした艇の展示タイムが6艇中1〜2位のレースだけ」で買う(ex_cond・ex_from)。
+# 展示が3位以下(6艇そろわない時も)のレースは、どの戦目も買わずに次の本予想レースを待つ(払戻はそのまま)。
+# 比較(12/18〜12/22 の実際の配当・答えを見ていない期間・元手1万):
+#   コロガシ 今(全レース)   : 挑戦55回 成功5(9.1%) 成功時 3.1万〜11.8万円 元手550,000→手元448,090 回収81%
+#   コロガシ 頭の展示1〜2位 : 挑戦32回 成功4(12.5%) 成功時 5.3万〜10.4万円 元手320,000→手元374,600 回収117%
+#   夢 今 回収7%(元手500,000→37,070) / 夢 頭の展示1〜2位 回収124%(元手300,000→370,650)
+# 本予想全体でも 頭の展示3位以下は 11/21〜12/18 回収75%・12/19〜22 18R 回収19% と負けていた。
+# 今までのやり方(全レースで買う)は KORO_ALL(v_koro_all)・YUME_ALL(v_koro3_all)として紙上で並べて続ける。
 KORO = {"dir": DIR, "start": START, "goal": GOAL, "label": "コロガシ", "bt": "v_koro", "s_only": False, "all_main": True,
-        "no_carry": True, "trio_last": True, "trio_from": "2026-12-14"}
+        "no_carry": True, "trio_last": True, "trio_from": "2026-12-14", "ex_cond": True, "ex_from": "2026-12-23"}
+KORO_ALL = {"dir": os.path.join("plans", "korogashi_all"), "start": START, "goal": GOAL,
+            "label": "コロガシ(12/22までの全レース版・比較)", "bt": "v_koro_all", "s_only": False, "all_main": True,
+            "no_carry": True, "quiet": True, "trio_last": True, "trio_from": "2026-12-14"}
 KORO_T2 = {"dir": os.path.join("plans", "korogashi_t2"), "start": START, "goal": GOAL,
            "label": "コロガシ(2戦目も3連単2点・比較)", "bt": "v_koro_t2", "s_only": False, "all_main": True,
            "no_carry": True, "quiet": True}
@@ -58,7 +70,10 @@ KORO_S = {"dir": os.path.join("plans", "korogashi_s"), "start": START, "goal": G
 # 今までの夢(自信Sだけ・3戦目3連複1点)は比較のため YUME_S(v_koro3_s・plans/korogashi_yume_s)として紙上で並べて続ける。
 YUME = {"dir": os.path.join("plans", "korogashi_yume"), "start": 10000, "goal": 3, "label": "夢コロガシ", "bt": "v_koro3",
         "s_only": False, "all_main": True, "trio_last": False, "no_carry": True, "quiet_from": "2026-12-14",
-        "quiet_until": "2026-12-17"}
+        "quiet_until": "2026-12-17", "ex_cond": True, "ex_from": "2026-12-23"}  # 12/23から頭の展示1〜2位だけ(KORO の上の注を参照)
+YUME_ALL = {"dir": os.path.join("plans", "korogashi_yume_all"), "start": 10000, "goal": 3,
+            "label": "夢コロガシ(12/22までの全レース版・比較)", "bt": "v_koro3_all", "s_only": False, "all_main": True,
+            "trio_last": False, "no_carry": True, "quiet": True}
 # 2026-12-17夜 ご主人様「今日くらいの払い戻しが、あるとありがたい！」(12/17 夢 浜名湖5R→尼崎6R→浜名湖7R 1万円→241,080円)
 # 「戻す！」「当てて！」: 12/18から夢コロガシの通知を戻す(quiet_until)。買い方は今までどおり(本予想の全レース・3戦とも3連単2点)。
 # 2026-12-13 ご主人様「夢は辞めるか!」(11/25〜12/12の55回で3連チャン成功3回・元手550,000円→手元557,770円、

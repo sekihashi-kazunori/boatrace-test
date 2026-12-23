@@ -1135,6 +1135,21 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
                 print(f"良い頭(展示{_exr_g}位・ST{_str_g}位) {stadium_name}{race_number}R を紙上に記録")
         except Exception as e:
             print(f"良い頭の紙上記録の失敗: {e}")
+        # 2026-12-23 ご主人様「何をしても良いけど回収率上げろよ！」(比較表を見て): 本予想も「頭にした艇の展示タイムが6艇中1〜2位の
+        # レースだけ」にする案を、まず紙上で測る(v_gen_top2・通知なし・報告外)。本番の本予想(gen)は変えない。
+        # 比較(本予想・実際の配当): 線を決めた期間 11/21〜12/18 今 466R 的中31.8% 倍率中央2.70 回収93.2% → 展示1〜2位だけ 335R 33.4% 2.65 98.1%
+        #                           答えを見ていない 12/19〜12/22 今 69R 33.3% 2.15 66.4% → 50R 42.0% 2.15 87.4%
+        # まだ100%に届かないので本番には入れない。1〜2週間の紙上の成績で今の本予想を上回れば比較表をご主人様に見せる。
+        try:
+            _exr_t = _head_ex_rank(picks, bi)
+            if _exr_t is not None and _exr_t <= 2:
+                save_bet_tickets(state, [BetTicket(race_date=str(target_date), session=session_name,
+                                                   stadium_code=stadium_code, race_number=race_number, combination=c,
+                                                   amount=a, bet_type="v_gen_top2",
+                                                   odds=(odds_map or {}).get(tuple(map(int, c.split("-")))))
+                                         for (c, _p), a in zip(picks, amt)])
+        except Exception as e:
+            print(f"頭の展示1〜2位の紙上記録の失敗: {e}")
         # 2026-12-11 ご主人様「本予想は今買い目2だけど、4から6にすれば？」「コロガシも今の2点掛けだと難しい」→ 比較表を見て「良いけど」:
         # 4点版の本予想(v_gen4)と4点版のコロガシ(v_koro4)を紙上で並べて測る(本番の2点はそのまま)。
         # 4点 = 執事の見立てと締切前オッズを半分ずつ混ぜた確率(🎯80%候補と同じ hit80.blend)の3連単 上位4点・均等買い。
@@ -1252,8 +1267,16 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         # (2戦目も自信Sだけ = 2026-12-07夜「コロガシの時はSのレースで！」は続ける。80%候補 v_hit80 は紙上の記録だけ続ける)
         # 2026-12-09夜 ご主人様「コロガシで確実な利益を出そう！」→「良いよ!」: 通常のコロガシは本予想の全レースで買う
         # (src/tools/korogashi.py の KORO。比較: 本予想の全レース 239回 回収110% / 自信Sだけ 26回 139%)。自信Sだけは KORO_S で並べて記録
+        # 2026-12-23 ご主人様「何をしても良いけど回収率上げろよ！」: 本番のコロガシ・夢は頭の展示1〜2位のレースだけ(ex_rank を渡す)。
+        # 今までの全レース版は KORO_ALL・YUME_ALL として紙上で並べて記録
+        _exr = _head_ex_rank(picks_koro, bi)
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
-                  ana[0] if ana else None, deadline, is_s=True)
+                  ana[0] if ana else None, deadline, is_s=True, ex_rank=_exr)
+        from src.tools.korogashi import KORO_ALL, YUME_ALL
+        _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
+                  ana[0] if ana else None, deadline, is_s=True, cfg=KORO_ALL)
+        _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
+                  ana[0] if ana else None, deadline, is_s=True, cfg=YUME_ALL, hon=hon)
         from src.tools.korogashi import KORO_S, KORO_T2
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=KORO_S)
@@ -1269,13 +1292,12 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         # (korogashi.py の YUME。比較: 221回 回収132% / 今までの3戦目3連複 107%)。今までの夢は YUME_S で並べて記録
         from src.tools.korogashi import YUME, YUME_S
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
-                  ana[0] if ana else None, deadline, is_s=True, cfg=YUME, hon=hon)
+                  ana[0] if ana else None, deadline, is_s=True, cfg=YUME, hon=hon, ex_rank=_exr)
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=(tier == "S"), cfg=YUME_S, hon=hon)
         # 2026-12-18 ご主人様「悪い要因は消して！」→「良い🙆」: 頭にした艇の展示タイムが3位以下なら買わない
         # コロガシ・夢を紙上で並べて記録(通知なし。korogashi.py の KORO_EX・YUME_EX)
         from src.tools.korogashi import KORO_EX, YUME_EX
-        _exr = _head_ex_rank(picks_koro, bi)
         for _kc in (KORO_EX, YUME_EX):
             _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
                       ana[0] if ana else None, deadline, is_s=True, cfg=_kc, ex_rank=_exr)
@@ -1517,7 +1539,8 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
             return
         # 2026-12-18(紙上の比較 KORO_EX・YUME_EX): 頭にした艇の展示タイムが3位以下(または展示がそろわない)なら、
         # どの戦目も買わずに次の本予想レースを待つ(払戻はそのまま)
-        if cfg.get("ex_cond") and (ex_rank is None or ex_rank > 2):
+        # 2026-12-23から本番の KORO・YUME も同じ(ex_from の日から。ご主人様「何をしても良いけど回収率上げろよ！」)
+        if cfg.get("ex_cond") and str(target_date) >= cfg.get("ex_from", "") and (ex_rank is None or ex_rank > 2):
             K.save(target_date, st, cfg)
             print(f"{lab}: {stadium_name}{race_number}R は頭の艇の展示が{ex_rank or '不明'}位なので見送り")
             return
