@@ -1,20 +1,22 @@
 {
- "bank": 22320,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": {
-  "stadium_code": "13",
-  "race_number": 4,
-  "name": "尼崎",
+  "stadium_code": "19",
+  "race_number": 1,
+  "name": "下関",
   "alloc": [
    [
-    "1=2=3",
-    22300
+    "1-3-2",
+    5900
+   ],
+   [
+    "1-2-3",
+    4100
    ]
   ],
-  "stake": 22300,
-  "chain_races": [
-   "常滑4R"
-  ],
+  "stake": 10000,
+  "chain_races": [],
   "date": "2026-12-23"
  },
  "log": [
@@ -25,9 +27,15 @@
     "常滑2R"
    ],
    "final": 0
+  },
+  {
+   "result": "成功",
+   "races": [
+    "常滑4R",
+    "尼崎4R"
+   ],
+   "final": 35680
   }
  ],
- "chain_races": [
-  "常滑4R"
- ]
+ "chain_races": []
 }
