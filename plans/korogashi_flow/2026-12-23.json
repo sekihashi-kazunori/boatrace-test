@@ -1,7 +1,22 @@
 {
  "bank": 22320,
  "chain": 1,
- "pending": null,
+ "pending": {
+  "stadium_code": "06",
+  "race_number": 12,
+  "name": "浜名湖",
+  "alloc": [
+   [
+    "1=2=3",
+    22300
+   ]
+  ],
+  "stake": 22300,
+  "chain_races": [
+   "常滑4R"
+  ],
+  "date": "2026-12-23"
+ },
  "log": [
   {
    "result": "失敗",

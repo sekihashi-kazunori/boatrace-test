@@ -2,9 +2,9 @@
  "bank": 10000,
  "chain": 0,
  "pending": {
-  "stadium_code": "19",
-  "race_number": 1,
-  "name": "下関",
+  "stadium_code": "06",
+  "race_number": 12,
+  "name": "浜名湖",
   "alloc": [
    [
     "1=2=3",
@@ -31,6 +31,13 @@
     "尼崎4R"
    ],
    "final": 27200
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "下関1R"
+   ],
+   "final": 0
   }
  ],
  "chain_races": []

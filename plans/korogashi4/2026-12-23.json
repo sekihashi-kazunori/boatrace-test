@@ -1,32 +1,30 @@
 {
- "bank": 9250,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": {
-  "stadium_code": "09",
-  "race_number": 11,
-  "name": "津",
+  "stadium_code": "06",
+  "race_number": 12,
+  "name": "浜名湖",
   "alloc": [
    [
-    "1-4-3",
-    2300
+    "1-2-3",
+    2500
    ],
    [
-    "1-4-5",
-    2300
+    "1-3-2",
+    2500
    ],
    [
     "1-3-4",
-    2300
+    2500
    ],
    [
-    "1-4-2",
-    2300
+    "1-2-4",
+    2500
    ]
   ],
-  "stake": 9200,
-  "chain_races": [
-   "下関1R"
-  ],
+  "stake": 10000,
+  "chain_races": [],
   "date": "2026-12-23"
  },
  "log": [
@@ -52,9 +50,15 @@
     "津5R"
    ],
    "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "下関1R",
+    "津11R"
+   ],
+   "final": 0
   }
  ],
- "chain_races": [
-  "下関1R"
- ]
+ "chain_races": []
 }
