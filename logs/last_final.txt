@@ -1,11 +1,57 @@
-ナイター 丸亀11R: 締切まで12分 → 待機
-ナイター 桐生11R: 締切まで19分 → 待機
-ナイター 若松7R: 締切まで27分 → 待機
-ナイター 下関12R: 締切まで33分 → 待機
-ナイター 丸亀12R: 締切まで40分 → 待機
-ナイター 桐生12R: 締切まで47分 → 待機
-ナイター 若松8R: 締切まで62分 → 待機
-ナイター 若松9R: 締切まで89分 → 待機
-ナイター 若松10R: 締切まで115分 → 待機
-ナイター 若松11R: 締切まで144分 → 待機
-ナイター 若松12R: 締切まで172分 → 待機
+直前情報ページ status_code=200 本文長=46613文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.69, 2: 6.67, 3: 6.67, 4: 6.75, 5: 6.77, 6: 6.78}
+チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: -0.5, 3: 0.0, 4: -0.5, 5: -0.5, 6: 0.0}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 丸亀11R: 集中度47.8% (本予想17/0R・残り11R・下限47%)
+ナイター 丸亀11R: 割高な本命を外す 1-2-6(0.74) 1-2-4(0.74)
+単複記録 15 11R 1号艇 単1.0 複1.0 進入1  売上 賭け
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 丸亀11R: 一番の買い目1-2-3 確率17.9% 級S 本予想レースFalse
+似たレース 丸亀11R: 本命率43%
+さん吉型 丸亀11R: 見送り(1着確率64% 期待値0.78)
+予想家会議 丸亀11R: 執事1-2-3 / みなも1-2-3 / 公式PC1-2-3 → 3連単 1-2-3 1-3-2 + 3連複 1=2=3
+コロガシ4点(紙上・比較): 前のレースの結果待ちなので 丸亀11R は見送り(次の本予想レースで)
+3着の押さえ v_3rd: 丸亀11R 1-2-4 / 1-3-4
+🎩 **執事の本予想** 丸亀11R(締切20:10)  自信S・似たレースの本命率43%
+【3連単】
+・鉄板 1-2-3 100円(3.2倍)
+・鉄板 1-3-2 100円(6.8倍)
+・4号艇3着の攻め 1-2-4 100円(16.1倍)
+・4号艇3着の攻め 1-3-4 100円(22.6倍)
+投資：400円(3連単400円) ※紙上
+【根拠】1号艇(A1・頭): 勝率2位・当地1位 / 2号艇(A2・相手): 勝率1位・当地2位・展示1位・展示ST2位(.11) / 3号艇(A2・相手): モーター2位・展示1位 / 風1m
+Discord response: 204 
+コロガシ: 前のレースの結果待ちなので 丸亀11R は見送り(次の本予想レースで)
+コロガシ(12/22までの全レース版・比較): 前のレースの結果待ちなので 丸亀11R は見送り(次の本予想レースで)
+夢コロガシ(12/22までの全レース版・比較): 前のレースの結果待ちなので 丸亀11R は見送り(次の本予想レースで)
+コロガシ(自信Sだけ・比較): 前のレースの結果待ちなので 丸亀11R は見送り(次の本予想レースで)
+コロガシ(2戦目も3連単2点・比較): 前のレースの結果待ちなので 丸亀11R は見送り(次の本予想レースで)
+コロガシ(2戦目は流れの良い場だけ・比較): 前のレースの結果待ちなので 丸亀11R は見送り(次の本予想レースで)
+コロガシ(1戦目も3連複・比較): 前のレースの結果待ちなので 丸亀11R は見送り(次の本予想レースで)
+夢コロガシ: 前のレースの結果待ちなので 丸亀11R は見送り(次の本予想レースで)
+夢コロガシ(自信Sだけ・比較): 前のレースの結果待ちなので 丸亀11R は見送り(次の本予想レースで)
+コロガシ(頭の展示1〜2位だけ・比較): 前のレースの結果待ちなので 丸亀11R は見送り(次の本予想レースで)
+夢コロガシ(頭の展示1〜2位だけ・比較): 前のレースの結果待ちなので 丸亀11R は見送り(次の本予想レースで)
+ナイター 桐生11R: 締切まで16分 → 待機
+ナイター 若松7R: 締切まで24分 → 待機
+ナイター 下関12R: 締切まで30分 → 待機
+ナイター 丸亀12R: 締切まで37分 → 待機
+ナイター 桐生12R: 締切まで44分 → 待機
+ナイター 若松8R: 締切まで59分 → 待機
+ナイター 若松9R: 締切まで86分 → 待機
+ナイター 若松10R: 締切まで112分 → 待機
+ナイター 若松11R: 締切まで141分 → 待機
+ナイター 若松12R: 締切まで169分 → 待機
