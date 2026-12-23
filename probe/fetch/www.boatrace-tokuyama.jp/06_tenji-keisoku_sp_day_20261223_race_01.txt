@@ -1,0 +1,87 @@
+
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+	<title>ボートレース徳山 展示情報</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes">
+	<meta name="format-detection" content="telephone=no,email=no">
+	<script type="text/javascript" src="./js/jquery-1.11.1.min.js"></script>
+	<script type="text/javascript" src="./js/common.js"></script>
+	<!-- <script type="text/javascript" src="./js/fix_table.js"></script> -->
+	<link rel="stylesheet" href="./css/reset.css">
+	<link rel="stylesheet" href="./css/base.css">
+	<link rel="stylesheet" href="../common/css/common.css">
+	<link rel="stylesheet" href="./css/oriten_sp.css">
+</head>
+<body>
+<div class="oriten">
+	<div class="header">
+		<!-- ヘッダー -->
+		<h1><img class="ws_100" src="./images/18/sp_header.jpg" /></h1>
+		<!-- <img src="./images/'.JYO.'/header.jpg"> -->
+	</div>
+	<div class="contents">
+		<!-- コンテンツ -->
+		<div class="contents-header">
+			<!-- コンテンツヘッダー(展示データ) -->
+			<h2><img class="ws_100" src="./images/sp_tenji_title.jpg" /></h2>
+		</div>
+		<div class="contents-body">
+			<div class="c_data">
+				<!-- コンテンツデータ -->
+					<!-- レースタイトル部分 -->
+						<div class="c_data_header">
+							<div class="left">
+								<h2 class="cf">
+									<span>ＢＴＳ田布施１０周年記念スポーツニッポン杯争奪戦</span>
+									<span class="date">初　日
+</span>
+								</h2>
+							</div>
+							<div class="right">
+								<p  class="child">
+									1<span>R</span>								</p>
+								<h3 class="child">朝トク予選　　</h3>							</div>
+						</div>
+
+					<!-- 1～12Rまでのボタン -->
+						<div class="btn_wrapper">
+							<div><!--
+								--><a class="rbtn r1 on" href="./?day=20261223&race=01">1R</a><!----><a class="rbtn r2" href="./?day=20261223&race=02">2R</a><!----><a class="rbtn r3" href="./?day=20261223&race=03">3R</a><!----><a class="rbtn r4" href="./?day=20261223&race=04">4R</a><!----><a class="rbtn r5" href="./?day=20261223&race=05">5R</a><!----><a class="rbtn r6" href="./?day=20261223&race=06">6R</a><!----><a class="rbtn r7" href="./?day=20261223&race=07">7R</a><!----><a class="rbtn r8" href="./?day=20261223&race=08">8R</a><!----><a class="rbtn r9" href="./?day=20261223&race=09">9R</a><!----><a class="rbtn r10" href="./?day=20261223&race=10">10R</a><!----><a class="rbtn r11" href="./?day=20261223&race=11">11R</a><!----><a class="rbtn r12" href="./?day=20261223&race=12">12R</a><!--							--></div>
+						</div>
+					<!-- オリ展情報 -->
+						<div class="oriten_contents">
+							<div class="t_wrapper">
+							<div class=''><table class='tenjiTable'><tr><th class='cel1'>枠</th><th class='cel2 thHeight'><span class='s3'>選手名</span><span class='s2 second'>級別／支部／出身地／年齢</span></th><td class='slideWrapper' rowspan='7'><div class='innerCell t_style slider'><table><thead><tr><th class='cel4'>展示</th><th class='cel4'>一周</th><th class='cel5'>まわり足</th><th class='cel3 thHeight'>体重</th><th class='cel7'>
+															<span class='cel7 first'>モーター</span>
+															<span class='cel7 second celpadding'>番号</span>
+															<span class='cel7 second border' style='padding-top:.3rem;'>２連率</span>
+														</th><th class='cel8'>チルト</th></tr></thead><tbody><tr class='dcol1'><td class='cel4 juni_3'>6.82</td><td class='cel4 juni_1'>36.68</td><td class='cel5 juni_1'>11.35</td><td class='cel3 tdHeight' >52.0</td><td class='cel7' ><span class='cel7 border celpadding'><span class='top'>43</span></span><span class='cel7 second border'><span class='bottom'>24.0%</span></span></td><td class='cel8'>0.0</td></tr><tr class='dcol2'><td class='cel4 juni_3'>6.82</td><td class='cel4 juni_4'>37.11</td><td class='cel5 juni_2'>11.39</td><td class='cel3 tdHeight' >52.2</td><td class='cel7' ><span class='cel7 border celpadding'><span class='top'>55</span></span><span class='cel7 second border'><span class='bottom'>37.5%</span></span></td><td class='cel8'>0.0</td></tr><tr class='dcol3'><td class='cel4 juni_5'>6.83</td><td class='cel4 juni_6'>37.24</td><td class='cel5 juni_5'>11.53</td><td class='cel3 tdHeight' >47.4</td><td class='cel7' ><span class='cel7 border celpadding'><span class='top'>71</span></span><span class='cel7 second border'><span class='bottom'>31.9%</span></span></td><td class='cel8'>0.0</td></tr><tr class='dcol4'><td class='cel4 juni_2'>6.81</td><td class='cel4 juni_3'>36.96</td><td class='cel5 juni_6'>11.61</td><td class='cel3 tdHeight' >54.1</td><td class='cel7' ><span class='cel7 border celpadding'><span class='top'>60</span></span><span class='cel7 second border'><span class='bottom'>33.7%</span></span></td><td class='cel8'>0.5</td></tr><tr class='dcol5'><td class='cel4 juni_6'>6.84</td><td class='cel4 juni_5'>37.17</td><td class='cel5 juni_4'>11.47</td><td class='cel3 tdHeight' >53.1</td><td class='cel7' ><span class='cel7 border celpadding'><span class='top'>14</span></span><span class='cel7 second border'><span class='bottom'>36.7%</span></span></td><td class='cel8'>0.0</td></tr><tr class='dcol6'><td class='cel4 juni_1'>6.78</td><td class='cel4 juni_2'>36.83</td><td class='cel5 juni_3'>11.41</td><td class='cel3 tdHeight' >52.0</td><td class='cel7' ><span class='cel7 border celpadding'><span class='top'>62</span></span><span class='cel7 second border'><span class='bottom'>30.8%</span></span></td><td class='cel8'>0.0</td></tr></tbody></table></td></tr><tr class='dcol1'><td class='cel1 col1'><img src='../common/images/pc_1goutei.jpg'></td><td class='cel2 tdHeight'><span class='toban'>4593</span><span class='name'>小坂　　宗司</span><br><span class='kyu'>A2／大　阪／兵　庫／45</span></td></tr><tr class='dcol2'><td class='cel1 col2'><img src='../common/images/pc_2goutei.jpg'></td><td class='cel2 tdHeight'><span class='toban'>4226</span><span class='name'>村田　　浩司</span><br><span class='kyu'>B1／山　口／山　口／44</span></td></tr><tr class='dcol3'><td class='cel1 col3'><img src='../common/images/pc_3goutei.jpg'></td><td class='cel2 tdHeight'><span class='toban'>3357</span><span class='name'>福島　　陽子</span><br><span class='kyu'>B1／岡　山／岡　山／58</span></td></tr><tr class='dcol4'><td class='cel1 col4'><img src='../common/images/pc_4goutei.jpg'></td><td class='cel2 tdHeight'><span class='toban'>4729</span><span class='name'>佐藤　謙史朗</span><br><span class='kyu'>B1／福　岡／大　分／37</span></td></tr><tr class='dcol5'><td class='cel1 col5'><img src='../common/images/pc_5goutei.jpg'></td><td class='cel2 tdHeight'><span class='toban'>4382</span><span class='name'>高山　　智至</span><br><span class='kyu'>B1／滋　賀／京　都／42</span></td></tr><tr class='dcol6'><td class='cel1 col6'><img src='../common/images/pc_6goutei.jpg'></td><td class='cel2 tdHeight'><span class='toban'>5351</span><span class='name'>齊藤　　　廉</span><br><span class='kyu'>B1／福　岡／福　岡／22</span></td></tr></table></div></div>						</div>
+						</div>
+					<!-- オリ展情報 -->
+
+				<!-- コンテンツデータ -->
+				<div class="c_data_footer"><p>一周・まわり足タイムは<br>BOATRACE徳山独自計測値です</p></div>
+			</div>
+			<!-- <div class="c_footer">
+				<img class="child1" src="./images/sp_coment.jpg" alt="悪天候時や再展示などで計測が中止されることが有ります。" />
+			</div> -->
+		</div>
+		<div class="c_footer">
+			<ul class="coution">
+				<li>※水面状況や再展示などで計測ができない場合がございます。予めご了承下さい。</li>
+				<li>※計測ができなかった場合は、「-」(ハイフン)で表示されます。</li>
+			</ul>
+			<img class="child2" src="./images/sp_keisoku.jpg?var=1" alt="計測説明イメージ" />
+		</div>
+	</div>
+	<div class="footer">
+		<!-- フッター -->
+		<img class="ws_100" src="./images/sp_footer.jpg" alt="Copyright c 2015 BOAT RACE ALL Rrights Reserved." />
+		<!-- <img src="./images/'.JYO.'/footer.jpg"> -->
+	</div>
+</div>
+</body>
+</html>
+
