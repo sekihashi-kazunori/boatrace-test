@@ -1,0 +1,171 @@
+import itertools,json,csv,collections,re
+O=dict(ダ=3.6,ロ=5.8,ク=5.9,ゴ=8.8,レ=10.5,マ=12.3,バ=12.7,ヘ=17,タ=22.8,テ=23.3,ピ=29,ス=55.7,フ=56.2,コ=57.1,エ=71.6,ヴ=105.5)
+N=dict(ダ='ダノンデサイル',ロ='ロブチェン',ク='クロワデュノール',ゴ='ゴリアット',レ='レガレイラ',マ='マスカレードボール',バ='バステール',ヘ='ヘデントール',タ='メイショウタバル',テ='アドマイヤテラ',ピ='ジュウリョクピエロ',ス='スティンガーグラス',フ='ファミリータイム',コ='コスモキュランダ',エ='エコロディノス',ヴ='ヴェルテンベルク')
+K=list(O)
+def mk(a,g,h):
+    p={k:v**-a for k,v in O.items()};z=sum(p.values());p={k:v/z for k,v in p.items()}
+    q={k:v**g for k,v in p.items()};r={k:v**h for k,v in p.items()};Q=sum(q.values());S=sum(r.values())
+    return lambda i,j,k:p[i]*q[j]/(Q-q[i])*r[k]/(S-r[i]-r[j])
+t1=mk(1.1,.9,.8);t2=mk(1,.85,.75)
+assert abs(sum(t1(*c) for c in itertools.permutations(K,3))-1)<1e-9
+key=lambda c:''.join(sorted(c,key=K.index))
+rnd=lambda x:round(x,1) if x<100 else round(x)
+def o3t(c):return rnd(.725/t1(*c))
+def o3f(c):return rnd(.75/sum(t2(*x) for x in itertools.permutations(c)))
+def F(a,b,c):return [''.join(x) for x in itertools.product(a,b,c) if len(set(x))==3]
+def U(a,b,c):return list(dict.fromkeys(key(x) for x in F(a,b,c)))
+def T(a,b,c):return('t',f'{a}/{b}/{c}',F(a,b,c))
+def Y(a,b,c):return('f',f'{a}/{b}/{c}',U(a,b,c))
+def TB(s):return('t','BOX:'+s,[''.join(x) for x in itertools.permutations(s,3)])
+def YB(s):return('f','BOX:'+s,[key(x) for x in itertools.combinations(s,3)])
+def TP(*l):return('t','点:'+' '.join(l),list(l))
+def YP(*l):return('f','点:'+' '.join(l),[key(x) for x in l])
+P=[]
+def add(src,day,bets,kind,note=''):P.append(dict(src=src,day=day,bets=bets,kind=kind,note=note))
+# A 本人が3連単・3連複を書いている
+A=lambda s,d,n,*b:add(s,d,list(b),'A',n)
+A('昭和ストロング画像','12/16','',T('タゴレ','バ','ダマ'),YB('タゴレバダマ'))
+A('minegishigiken','12/17','馬名の頭文字の語呂合わせ',TP('クダエ'))
+A('yoshiya098','12/17','予言の投稿',TP('マダゴ'))
+A('satoshi.sakanasukidesu','12/21','',TB('ダレバ'))
+A('nm.amdd','12/21','夢馬券',TP('レロダ'))
+A('manaboon2021','12/21','',TB('タコマレ'))
+m=sorted({c for x in 'バダク' for c in F('ゴ'+x,'ゴピ'+x,'ゴピ'+x) if {'ゴ','ピ',x}==set(c)},key=o3t)
+A('masahikoboy1969','12/21','ピエロは2・3着だけ',('t','ゴリアット・ピエロ・もう1頭(バステール/ダノン/クロワ)の組。ピエロは1着なし',m))
+A('アカウント名不明(4年連続的中と自称)','12/21','良馬場なら、の条件つき',T('ク','レゴ','レゴ'),YP('クレゴ'))
+A('イラスト印(ゴリアット本命)','12/21','',T('ゴ','ピロ','ダ'),YP('ゴピダ','ゴロダ'))
+A('b.lhonvte','12/22','',TP('ゴクダ'))
+A('b.lhonvteへの返信','12/22','',TP('ロゴレ'))
+A('racekaico','12/22','',TP('クレダ'))
+A('keiba_dokugaku','12/22','',T('クレ','ロマ','ダゴ'))
+A('barbara_music_camp','12/22','',T('レゴバ','レゴバダ','レゴバダ'))
+A('himemiku3939','12/22','3連単はダノン1着とだけ記載。相手は3連複と同じ5頭で計算',T('ダ','クレマタロ','クレマタロ'),YB('ダクレマタロ'))
+A('otokomeshikeiba','12/22','チャンピオンズCの本命が1着だった方',TP('クダタ'))
+A('syo18_1919','12/22','',YP('ダクレ','ダクロ','ダレロ'))
+A('saigonosikyaku','12/22','',Y('ダ','タレロピマク','タレロピマク'))
+A('bobu20250525','12/22','',TP('レダゴ','クダゴ','レゴダ','クゴダ','ゴレダ','ゴクダ'))
+A('kamoyan1129','12/22','',TP('ゴダマ'))
+A('yu_kipon2343','12/23','本人の「168点」に合う形で復元',T('レロバ','レロバダクゴピス','レロバダクゴピスヘマ'))
+A('photo__tai','12/23','',TP('マコダ','レコダ','ダコロ','ダコク','マタダ','ダタロ'),YP('ダロマ','ダクレ'))
+A('rinau_ma','12/23','',Y('レバロピ','クダゴマ','クダゴマ'))
+A('_yossy_y','12/23','',TP('クバダ','ピクダ'))
+A('goat.5404832','12/23','3連複が2通り',Y('ク','バレダマゴ','バレダマゴ'),Y('ク','ダレ','バタマテス'))
+nA=len(P)
+# B 印の順番つき: 3連単 ◎→2・3番手→印の全馬 / 3連複 ◎−2・3番手−印の全馬
+def B(s,d,o,n='',jiku=None):
+    j=o[1:3]
+    P.append(dict(src=s,day=d,bets=[T(o[0],j,o[1:]),Y(o[0],j,o[1:])],kind='B',note=n,order=o))
+B('全頭診断(12/12)','12/12','クダタバマロレ')
+B('keiba_memo_note','12/22','ダクレマロバゴ')
+B('予想オッズ画面の印','12/17','ダロゴクバ')
+B('rabbit.43333176','12/21','クゴダレバフ')
+B('blossom.art.music','12/21','ダクレマタ')
+B('tajusai_keiba','12/21','ゴダバレピクコタ')
+B('黄金の蹄鉄','12/21','レダクマロ','追い切りの評価順')
+B('mei913chichi','12/21','クダレコ')
+B('uekin_','12/21','バフクピヘ')
+B('yuna_l7l.o5','12/21','ダレクロ')
+B('korokoro.smile','12/21','タダロクレ')
+B('murakami_takasi','12/21','ダクゴロマバ')
+B('rim_bloody','12/21','ダロクゴレ','本人は馬連とワイドで購入')
+B('higemetron','12/21','ダロクレマ')
+B('yuanjijitian','12/21','ダマタクロ')
+B('pomuover.2','12/21','レダクロゴマピエス')
+B('blue_sea7500','12/21','クダレゴタロバ')
+B('t.960808','12/21','ロクバゴ')
+B('_9_kz47','12/22','クダバレロゴマ')
+B('lu_keiba','12/22','クゴダレマロ')
+B('現時点の予想画像','12/22','ロダコタバ')
+B('or_keiba','12/22','クゴダレマバロタピ')
+B('shing.takahashi','12/22','ロレダクマゴバピコ')
+B('nao525525','12/22','ゴロレダス')
+B('tatsuyoshinyourheart','12/22','ロゴダ')
+B('netkeiba画面の印','12/22','ダレロクゴ')
+B('sm_my68','12/22','ダレクマロコ')
+B('egastyle','12/22','ゴクタバ','本人は馬連とワイドで購入')
+B('nakaji_0923','12/22','クレダマロバゴピ')
+B('keiba_yosou_kiroku','12/22','ダロク')
+B('challenger_theory','12/22','レダテタ')
+B('weekend_solo_trip','12/22','ダクレマロ','AIの採点順')
+B('岡田牧雄','12/22','クタマダゴレ')
+B('白井寿昭','12/22','ダクロバレゴピ')
+B('tagaone2','12/23','クマゴレエ','ほか2頭は画面に出ておらず不明')
+B('shinta__shami','12/23','クロダマゴレバタ')
+B('marill_keiba','12/23','レクダロゴバマタテコ','40点満点の採点順')
+B('gran3f','12/23','テダロタクエ')
+B('rinao_voxy','12/23','ピレロダヘ','CGの模擬レースの着順')
+B('black_cherry_keiba','12/23','クゴダロレマバピタス','本命が2頭(クロワ・ゴリアット)')
+P[-1]['bets']=[T('クゴ','クゴダロ','クゴダロレマバピタス'),Y('クゴ','クゴダロ','クゴダロレマバピタス')]
+B('uma_data_merideme','12/23','ダクレロマタ','AI作成とみられる順位の上位6頭')
+B('松本ヒロシ','12/23','ロバレダクゴヘマ')
+B('椋木宏','12/23','マダレクゴピバフロ')
+B('superchab11','12/23','クダタレバマ')
+B('oshihorse_channel','12/23','コダバロタピ')
+B('tanjyoui0414','12/23','タダクロゴ','雨で湿った馬場の想定。上位5頭')
+B('うまログ スミレ','12/23','クダレピバロ')
+B('うまログ けんしろう','12/23','ダレロタクピバマ','追い切りの評価順')
+B('候補の分類(名前不明)','12/23','ダクレマバ')
+B('umasiru','12/23','クマタ','騎手で選んだ3頭')
+# C 軸と相手 / 順番なし
+def J(s,d,ax,ai,n=''):
+    al=ax+ai;P.append(dict(src=s,day=d,kind='C',note=n,axis=(ax,ai),bets=[T(ax,ax,al),Y(ax,ax,al)]))
+J('atbomcd2','12/23','ダクマ','バタロ')
+J('las_wota','12/23','タバピ','ゴテエ')
+J('ka.zuya967','12/22','クゴマ','ダロレ')
+J('mimi__7775','12/21','ゴマロ','コピダバレ')
+P.append(dict(src='shenerjiecheng',day='12/22',kind='C',note='軸はタバルかバステールのどちらか',axis=('タバ','クダロゴ'),bets=[T('タバ','クダロゴ','クダロゴ'),Y('タバ','クダロゴ','クダロゴ')]))
+def X(s,d,h,n=''):P.append(dict(src=s,day=d,kind='D',note=n,box=h,bets=[TB(h),YB(h)]))
+X('giraffe_marunouhi','12/21','テクロバダマタ')
+X('mchan_bbm','12/21','ダロゴタピ','本人は3連複にクロワも加えると記載');P[-1]['bets'][1]=YB('ダロゴタピク')
+X('uzura.kotsubu','12/21','クダマレ','本人は馬連BOXで購入')
+X('taa_rtaa','12/22','ロクダレ')
+X('jiantailangjinsen','12/23','ダゴロ','3年連続的中と自称')
+X('hakunamatata8136','12/23','ダロクレ','「勝ち候補」の4頭')
+X('shougai.junbi','12/23','クバマ')
+X('march0088.neko','12/23','ダクレバ','消去データで残った4頭')
+X('kusetsuyodaichimaru','12/23','ピレタエ','本人はワイドと単勝で購入')
+# 本人が片方の券種しか書いていない時は、もう片方を換算して足す
+D3={'syo18_1919':TB('ダクレ')[2]+TB('ダクロ')[2]+TB('ダレロ')[2]}
+for p in P:
+    if p['kind']!='A':continue
+    ks={b[0] for b in p['bets']}
+    if ks=={'t'}:
+        c=sorted({key(x) for b in p['bets'] for x in b[2]},key=o3f);p['bets'].append(('f','上の3連単と同じ3頭の組',c,1))
+    if ks=={'f'}:
+        p['bets'].append({'syo18_1919':('t','上の3連複3組の全部の並び',D3['syo18_1919'],1),
+          'saigonosikyaku':T('ダ','タレロピマク','タレロピマク')+(1,),
+          'rinau_ma':T('レバロピ','クダゴマ','クダゴマ')+(1,),
+          'goat.5404832':T('ク','ダレ','ダレバマゴタテス')+(1,)}[p['src']])
+    p['bets'].sort(key=lambda b:b[0]!='t')
+# 検査
+for i,p in enumerate(P,1):
+    p['no']=i
+    for b in p['bets']:
+        assert len(b[2])==len(set(b[2]))>0 and all(len(set(c))==3 and set(c)<=set(K) for c in b[2]),(p['src'],b)
+assert len({p['src'] for p in P})==len(P)
+c3=collections.Counter();c1=collections.Counter();heads=collections.Counter();inn=collections.Counter()
+for p in P:
+    f=set();t=set()
+    for b in p['bets']:(t if b[0]=='t' else f).update(b[2])
+    f|=set() 
+    for c in f|{key(x) for x in t}:c3[c]+=1
+    for c in t:c1[c]+=1
+    for h in {c[0] for c in t}:heads[h]+=1
+    for h in {x for c in f|t for x in c}:inn[h]+=1
+if __name__=='__main__':
+    print(len(P),nA,collections.Counter(p['kind'] for p in P),sum(len(b[2]) for p in P for b in p['bets']))
+    print('3複',[(c,n,o3f(c)) for c,n in c3.most_common(16)]);print('3単',[(c,n,o3t(c)) for c,n in c1.most_common(20)])
+    print('頭',heads.most_common());print('入',inn.most_common())
+    def mine(p,t):
+        return sum(len(b[2]) for b in p['bets'] if b[0]==t)
+    for p in P[:nA]:
+        print(p['no'],p['src'],[(b[0],b[1][:30],len(b[2]),min(map(o3t if b[0]=='t' else o3f,b[2])),max(map(o3t if b[0]=='t' else o3f,b[2]))) for b in p['bets']])
+    json.dump(dict(N=N,O=O,A=nA,
+      t={''.join(c):o3t(c) for c in itertools.permutations(K,3)},f={''.join(c):o3f(c) for c in itertools.combinations(K,3)},
+      top3=c3.most_common(12),top1=[x for x in c1.most_common(12)],
+      P=[dict(no=p['no'],day=p['day'],k=p['kind'],note=p['note'],o=p.get('order',''),b=[[b[0],b[1],b[2],len(b)>3] for b in p['bets']]) for p in P]),open('d.json','w'),ensure_ascii=False,separators=(',',':'))
+    with open('yosou.csv','w',newline='') as f:
+        w=csv.writer(f);w.writerow('no,予想家,日付,区分,券種,形,組み合わせ,見込みオッズ'.split(','))
+        for p in P:
+            for b in p['bets']:
+                for c in b[2]:w.writerow([p['no'],p['src'],p['day'],('執事が換算' if len(b)>3 else '')or dict(A='本人の買い目',B='印から執事が組んだ',C='軸と相手から執事が組んだ',D='頭数からBOX')[p['kind']],'3連単' if b[0]=='t' else '3連複',b[1],('→' if b[0]=='t' else '-').join(N[x] for x in c),(o3t if b[0]=='t' else o3f)(c)])
