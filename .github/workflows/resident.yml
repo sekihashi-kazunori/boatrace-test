@@ -35,7 +35,7 @@ jobs:
           START=$(date +%s)
           save() {
             git checkout -- boatrace.db 2>/dev/null || true
-            git add plans state.db logs rule_eval.csv asoka_eval.csv racer_hist.csv tanfuku_eval.csv tipster venue_daily.csv models/female_racers.json openapi_data 2>/dev/null || true
+            git add oriten plans state.db logs rule_eval.csv asoka_eval.csv racer_hist.csv tanfuku_eval.csv tipster venue_daily.csv models/female_racers.json openapi_data 2>/dev/null || true
             git commit -q -m "chore: $1 $(TZ=Asia/Tokyo date +'%Y-%m-%d %H:%M')" || return 0
             for i in 1 2 3 4 5; do
               git pull -q --rebase --autostash && git push -q && return 0
@@ -114,6 +114,7 @@ jobs:
               python -u -m src.tools.series_form --date "$YDAY" || true
               # 2026-12-18 ご主人様「良い🙆」: 選手のコース別成績・直近の調子のため、前日分の1艇1行データを足して集計(まだ予想には使わない)
               python -u -m src.tools.fetch_openapi --start "$YDAY" --end "$YDAY" || true
+              python -u -m src.tools.oriten --start "$YDAY" --end "$YDAY" || true  # 2026-12-23 ご主人様「良いよ！」: 前日のオリジナル展示データ(一周・まわり足・直線)
               python -u -m src.tools.racer_course || true
               python -u -m src.tools.tanfuku_check --date "$YDAY" || true
               python -u -m src.tools.morita score --date "$YDAY" || true

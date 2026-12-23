@@ -1,0 +1,33 @@
+name: fetch oriten (オリジナル展示データ 一周・まわり足・直線 を集める)
+
+# 2026-12-23 ご主人様「他のAIが見ていないデータを使う」→ 執事の「各場の細かい展示データを毎日集める仕組みを作ってよいか」に「良いよ！」。
+# 公式 BOATCAST(race.boatcast.jp)の bc_oriten ファイルを1レースずつ保存する(src/tools/oriten.py)。過去分の取り込み用。
+# 毎日の分は見張り(resident.yml)が朝7:30に前日分を取る。
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        required: true
+      end:
+        required: true
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - name: python (システムのPythonを使う)
+        run: python3 -m venv "$HOME/venv" && echo "$HOME/venv/bin" >> "$GITHUB_PATH"
+      - run: pip install requests pandas
+      - name: atsumeru
+        run: python -u -m src.tools.oriten --start "${{ inputs.start }}" --end "${{ inputs.end }}" --sleep 0.25
+      - name: hozon
+        if: always()
+        run: |
+          git config user.name "predictor-bot"
+          git config user.email "bot@example.com"
+          git add oriten
+          git commit -q -m "chore: oriten ${{ inputs.start }}..${{ inputs.end }}" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase --autostash -q && git push -q && exit 0; sleep $((i*7)); done
+          exit 1
