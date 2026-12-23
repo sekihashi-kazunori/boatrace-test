@@ -3,16 +3,16 @@
  "chain": 0,
  "pending": {
   "stadium_code": "08",
-  "race_number": 2,
+  "race_number": 4,
   "name": "常滑",
   "alloc": [
    [
-    "1-2-3",
-    5500
+    "1-4-3",
+    7200
    ],
    [
-    "1-3-2",
-    4500
+    "1-3-4",
+    2800
    ]
   ],
   "stake": 10000,
@@ -24,6 +24,13 @@
    "result": "失敗",
    "races": [
     "芦屋2R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "常滑2R"
    ],
    "final": 0
   }
