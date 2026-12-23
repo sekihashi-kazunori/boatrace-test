@@ -1,52 +1,16 @@
-直前情報ページ status_code=200 本文長=46816文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.66, 2: 6.67, 3: 6.71, 4: 6.66, 5: 6.77, 6: 6.69}
-チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: -0.5, 3: 0.0, 4: -0.5, 5: 0.0, 6: -0.5}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-v2モデル(1着・2着・3着)を使用
-【実験枠】ナイター 下関10R 1-2-6 20.7倍(モデル/世間=2.1倍)
-ナイター 下関10R: 集中度54.4% (本予想15/0R・残り17R・下限47%)
-ナイター 下関10R: 割高な本命を外す 1-2-5(0.73)
-単複記録 19 10R 1号艇 単1.0 複1.0 進入1  売上 賭け
-🎯 **80%候補(新・自信S)** 下関10R(締切19:23)
-拡連複 1=2 確率59% / 単勝 1 確率73%
-【1,000円の配分】
-・3連単 1-2-3 400円
-・3連単 1-2-4 300円
-・3連単 1-2-5 200円
-・3連単 1-2-6 100円
-※紙上
-Discord response: 204 
-執事の本予想 下関10R: 本命水面(1号艇9R中8勝)
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-執事の本予想 下関10R: 一番の買い目1-2-4 確率11.6% 級None 本予想レースFalse
-似たレース 下関10R: 本命率67%
-🎯的中率重視 下関10R: 本命率67% 3連複 1=2=4(22%) / 1=2=3(15%)
-さん吉型 下関10R: 見送り(1着確率72% 期待値0.75)
-ナイター 若松5R: 締切まで16分 → 待機
-ナイター 丸亀10R: 締切まで25分 → 待機
-ナイター 桐生10R: 締切まで34分 → 待機
-ナイター 若松6R: 締切まで42分 → 待機
-ナイター 下関11R: 締切まで49分 → 待機
-ナイター 丸亀11R: 締切まで56分 → 待機
-ナイター 桐生11R: 締切まで63分 → 待機
-ナイター 若松7R: 締切まで71分 → 待機
-ナイター 下関12R: 締切まで77分 → 待機
-ナイター 丸亀12R: 締切まで84分 → 待機
-ナイター 桐生12R: 締切まで91分 → 待機
-ナイター 若松8R: 締切まで106分 → 待機
-ナイター 若松9R: 締切まで133分 → 待機
-ナイター 若松10R: 締切まで159分 → 待機
-ナイター 若松11R: 締切まで188分 → 待機
-ナイター 若松12R: 締切まで216分 → 待機
+ナイター 若松5R: 締切まで13分 → 待機
+ナイター 丸亀10R: 締切まで22分 → 待機
+ナイター 桐生10R: 締切まで31分 → 待機
+ナイター 若松6R: 締切まで39分 → 待機
+ナイター 下関11R: 締切まで46分 → 待機
+ナイター 丸亀11R: 締切まで53分 → 待機
+ナイター 桐生11R: 締切まで60分 → 待機
+ナイター 若松7R: 締切まで68分 → 待機
+ナイター 下関12R: 締切まで74分 → 待機
+ナイター 丸亀12R: 締切まで81分 → 待機
+ナイター 桐生12R: 締切まで88分 → 待機
+ナイター 若松8R: 締切まで103分 → 待機
+ナイター 若松9R: 締切まで130分 → 待機
+ナイター 若松10R: 締切まで156分 → 待機
+ナイター 若松11R: 締切まで185分 → 待機
+ナイター 若松12R: 締切まで213分 → 待機
