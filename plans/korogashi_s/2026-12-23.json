@@ -1,7 +1,26 @@
 {
  "bank": 22320,
  "chain": 1,
- "pending": null,
+ "pending": {
+  "stadium_code": "09",
+  "race_number": 5,
+  "name": "津",
+  "alloc": [
+   [
+    "1-3-2",
+    12400
+   ],
+   [
+    "1-2-3",
+    9900
+   ]
+  ],
+  "stake": 22300,
+  "chain_races": [
+   "常滑4R"
+  ],
+  "date": "2026-12-23"
+ },
  "log": [],
  "chain_races": [
   "常滑4R"
