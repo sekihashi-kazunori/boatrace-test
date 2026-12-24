@@ -107,6 +107,26 @@ def fetch(d: date, jo: str, rn: int, session: requests.Session | None = None) ->
     return out
 
 
+def head_rank(d: date, jo: str, rn: int, head: int, col: str = "chokusen") -> int | None:
+    """そのレースのオリジナル展示で、頭にした艇の col(既定は直線)の順位(1が一番速い・同タイムは同順位)。
+    6艇そろわない・取れない時は None。2026-12-24 紙上の直線コロガシ(korogashi.py の KORO_CH)用。"""
+    try:
+        url = BASE.format(jo=jo, ymd=f"{d:%Y%m%d}", rr=f"{int(rn):02d}")
+        r = requests.get(url, headers=H, timeout=6)
+        if r.status_code != 200:
+            return None
+        r.encoding = "utf-8"
+        p = parse(r.text)
+        if not p:
+            return None
+        v = {x["lane"]: x.get(col) for x in p[1]}
+        if len(v) < 6 or any(v.get(l) is None or v.get(l) <= 0 for l in range(1, 7)):
+            return None
+        return 1 + sum(1 for l in range(1, 7) if v[l] < v[int(head)])
+    except Exception:
+        return None
+
+
 def races_of(d: date) -> list[tuple[str, int]]:
     """その日に開催されたレース(場, R)。openapi_data の月ファイルから。無ければ全場12R。"""
     p = os.path.join("openapi_data", f"{d:%Y-%m}.csv.gz")

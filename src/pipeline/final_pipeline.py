@@ -1278,6 +1278,17 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
         _exr = _head_ex_rank(picks_koro, bi)
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=True, ex_rank=_exr)
+        # 2026-12-24 ご主人様「通知は出しなよ！」: 直線コロガシ(紙上・通知あり)。頭の艇の直線の順位は BOATCAST から取る
+        try:
+            from src.tools.korogashi import KORO_CH
+            from src.tools.oriten import head_rank as _or_head_rank
+            _chr = _or_head_rank(target_date if not isinstance(target_date, str) else date.fromisoformat(target_date),
+                                 stadium_code, int(race_number), int(str(picks_koro[0][0]).split("-")[0]))
+            print(f"直線コロガシ: {stadium_name}{race_number}R 頭の艇の直線 {_chr or '不明'}位")
+            _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
+                      ana[0] if ana else None, deadline, is_s=True, cfg=KORO_CH, ex_rank=_exr, ch_rank=_chr)
+        except Exception as e:
+            print(f"直線コロガシの失敗: {e}")
         from src.tools.korogashi import KORO_ALL, YUME_ALL
         _run_koro(state, target_date, session_name, stadium_code, race_number, picks_koro, odds_s, stadium_name,
                   ana[0] if ana else None, deadline, is_s=True, cfg=KORO_ALL)
@@ -1507,7 +1518,8 @@ def _head_st_rank(picks, bi) -> int | None:
 
 
 def _run_koro(state, target_date, session_name, stadium_code, race_number, picks, odds_s, stadium_name, ana,
-              deadline=None, is_s=True, cfg=None, hon=None, alloc_fn=None, ex_rank=None) -> None:
+              deadline=None, is_s=True, cfg=None, hon=None, alloc_fn=None, ex_rank=None,
+              ch_rank=None) -> None:
     try:
         from src.models import ai3
         from src.tools import korogashi as K
@@ -1549,6 +1561,12 @@ def _run_koro(state, target_date, session_name, stadium_code, race_number, picks
         if cfg.get("ex_cond") and str(target_date) >= cfg.get("ex_from", "") and (ex_rank is None or ex_rank > 2):
             K.save(target_date, st, cfg)
             print(f"{lab}: {stadium_name}{race_number}R は頭の艇の展示が{ex_rank or '不明'}位なので見送り")
+            return
+        # 2026-12-24 ご主人様「コロガシが外れると辛くなるから的中できる様に工夫してよ！」「通知は出しなよ！」(紙上の KORO_CH):
+        # 頭にした艇のオリジナル展示の直線が6艇中1位でなければ(取れない時も)、どの戦目も買わずに次の本予想レースを待つ
+        if cfg.get("ch_cond") and ch_rank != 1:
+            K.save(target_date, st, cfg)
+            print(f"{lab}: {stadium_name}{race_number}R は頭の艇の直線が{ch_rank or '不明'}位なので見送り")
             return
         # 2026-12-17夜(紙上の比較 KORO_FLOW): 2戦目は、その場で1号艇が負けていないか、全場で1号艇が6割以上勝っている
         # レースだけに転がす。条件に合わなければ買わずに次の本予想レースを待つ(払戻はそのまま)
