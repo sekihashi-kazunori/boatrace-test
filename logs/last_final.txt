@@ -1,30 +1,5 @@
-直前情報ページ status_code=200 本文長=46563文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 1, 'wave': 1, 'weather': '雨'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.79, 2: 6.82, 3: 6.8, 4: 6.94, 5: 6.87, 6: 6.84}
-チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: 0.0, 3: 0.0, 4: 0.0, 5: -0.5, 6: -0.5}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-v2モデル(1着・2着・3着)を使用
-【実験枠】ナイター 大村12R 1-2-5 28.4倍(モデル/世間=2.1倍) / 1-2-6 29.7倍(モデル/世間=2.0倍)
-ナイター 大村12R: 集中度33.3% (本予想16/0R・残り6R・下限47%)
-単複記録 24 12R 1号艇 単1.1 複1.0 進入1  売上 賭け
-執事の本予想 大村12R: 本命水面(1号艇11R中9勝)
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-執事の本予想 大村12R: 一番の買い目1-2-3 確率11.0% 級None 本予想レースFalse
-似たレース 大村12R: 本命率7%
-さん吉型 大村12R: 見送り(1着確率76% 期待値0.96)
-ナイター 若松8R: 締切まで23分 → 待機
-ナイター 若松9R: 締切まで50分 → 待機
-ナイター 若松10R: 締切まで76分 → 待機
-ナイター 若松11R: 締切まで105分 → 待機
-ナイター 若松12R: 締切まで133分 → 待機
+ナイター 若松8R: 締切まで19分 → 待機
+ナイター 若松9R: 締切まで46分 → 待機
+ナイター 若松10R: 締切まで72分 → 待機
+ナイター 若松11R: 締切まで101分 → 待機
+ナイター 若松12R: 締切まで129分 → 待機
