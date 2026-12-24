@@ -1,20 +1,22 @@
 {
- "bank": 24910,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": {
-  "stadium_code": "23",
-  "race_number": 11,
-  "name": "唐津",
+  "stadium_code": "19",
+  "race_number": 1,
+  "name": "下関",
   "alloc": [
    [
-    "1=2=3",
-    24900
+    "1-3-2",
+    4200
+   ],
+   [
+    "1-2-3",
+    5800
    ]
   ],
-  "stake": 24900,
-  "chain_races": [
-   "津5R"
-  ],
+  "stake": 10000,
+  "chain_races": [],
   "date": "2026-12-24"
  },
  "log": [
@@ -31,9 +33,15 @@
     "びわこ2R"
    ],
    "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "津5R",
+    "唐津11R"
+   ],
+   "final": 0
   }
  ],
- "chain_races": [
-  "津5R"
- ]
+ "chain_races": []
 }
