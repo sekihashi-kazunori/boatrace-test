@@ -1086,6 +1086,12 @@ def _run_ai3(state, target_date, session_name, stadium_code, race_number, odds_m
                 yon4 = [f"1-{_x4g}-4", f"1-{_y4g}-4"]
         except Exception as e:
             print(f"4号艇攻めの目の失敗(2点で出す): {e}")
+        # 2026-12-24 ご主人様(執事の「明日から元の裏表2点に戻してよろしいでしょうか」に)「良いけど」:
+        # 12/25から本予想の「+4号艇の2点」をやめ、元の裏表2点に戻す(4号艇の形は紙上の v_yon で記録が続く)。
+        # 実際の配当(12/17〜12/23・本予想115R・返還除く): 4点 的中33.0%・倍率中央2.10倍・回収65.8%
+        #   → 元の2点 的中27.8%・倍率中央2.70倍・回収84.2%。足した2点は 13,200円→4,450円(6的中)。
+        if str(target_date) >= "2026-12-25":
+            yon4 = []
         picks_koro = [(c, dict(picks)[c]) for c, _a in alloc]
         for _c4 in yon4:
             picks.append((_c4, (pp or {}).get(_c4, 0.0) if isinstance(pp, dict) else 0.0))
