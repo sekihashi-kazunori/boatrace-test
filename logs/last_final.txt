@@ -1,50 +1,25 @@
-直前情報ページ status_code=200 本文長=46511文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.83, 2: 6.88, 3: 6.93, 4: 6.88, 5: 6.85, 6: 6.89}
-チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: 0.0, 3: 0.0, 4: 0.0, 5: -0.5, 6: -0.5}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-v2モデル(1着・2着・3着)を使用
-ナイター 大村8R: 集中度44.2% (本予想12/0R・残り26R・下限47%)
-実験枠② 8R 1点: 2-1-4(6.0倍)
-単複記録 24 8R 1号艇 単1.0 複1.0 進入1  売上 賭け
-執事の本予想 大村8R: 本命水面(1号艇7R中6勝)
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-執事の本予想 大村8R: 一番の買い目2-1-4 確率10.8% 級None 本予想レースFalse
-似たレース 大村8R: 本命率23%
-予想家会議 大村8R: 執事2-1-4 / みなも1-2-4 / 公式PC2-4-1 → 3連単 2-1-4 1-2-4 + 3連複 1=2=4
-ナイター 下関9R: 締切まで14分 → 待機
-ナイター 丸亀9R: 締切まで20分 → 待機
-ナイター 若松4R: 締切まで25分 → 待機
-ナイター 桐生9R: 締切まで33分 → 待機
-ナイター 大村9R: 締切まで40分 → 待機
-ナイター 下関10R: 締切まで46分 → 待機
-ナイター 若松5R: 締切まで52分 → 待機
-ナイター 丸亀10R: 締切まで58分 → 待機
-ナイター 桐生10R: 締切まで64分 → 待機
-ナイター 大村10R: 締切まで71分 → 待機
-ナイター 若松6R: 締切まで78分 → 待機
-ナイター 下関11R: 締切まで84分 → 待機
-ナイター 丸亀11R: 締切まで90分 → 待機
-ナイター 桐生11R: 締切まで95分 → 待機
-ナイター 大村11R: 締切まで100分 → 待機
-ナイター 若松7R: 締切まで107分 → 待機
-ナイター 下関12R: 締切まで113分 → 待機
-ナイター 丸亀12R: 締切まで118分 → 待機
-ナイター 桐生12R: 締切まで123分 → 待機
-ナイター 大村12R: 締切まで127分 → 待機
-ナイター 若松8R: 締切まで142分 → 待機
-ナイター 若松9R: 締切まで169分 → 待機
-ナイター 若松10R: 締切まで195分 → 待機
-ナイター 若松11R: 締切まで224分 → 待機
-ナイター 若松12R: 締切まで252分 → 待機
+ナイター 下関9R: 締切まで11分 → 待機
+ナイター 丸亀9R: 締切まで17分 → 待機
+ナイター 若松4R: 締切まで22分 → 待機
+ナイター 桐生9R: 締切まで30分 → 待機
+ナイター 大村9R: 締切まで37分 → 待機
+ナイター 下関10R: 締切まで43分 → 待機
+ナイター 若松5R: 締切まで49分 → 待機
+ナイター 丸亀10R: 締切まで55分 → 待機
+ナイター 桐生10R: 締切まで61分 → 待機
+ナイター 大村10R: 締切まで68分 → 待機
+ナイター 若松6R: 締切まで75分 → 待機
+ナイター 下関11R: 締切まで81分 → 待機
+ナイター 丸亀11R: 締切まで87分 → 待機
+ナイター 桐生11R: 締切まで92分 → 待機
+ナイター 大村11R: 締切まで97分 → 待機
+ナイター 若松7R: 締切まで104分 → 待機
+ナイター 下関12R: 締切まで110分 → 待機
+ナイター 丸亀12R: 締切まで115分 → 待機
+ナイター 桐生12R: 締切まで120分 → 待機
+ナイター 大村12R: 締切まで124分 → 待機
+ナイター 若松8R: 締切まで139分 → 待機
+ナイター 若松9R: 締切まで166分 → 待機
+ナイター 若松10R: 締切まで192分 → 待機
+ナイター 若松11R: 締切まで221分 → 待機
+ナイター 若松12R: 締切まで249分 → 待機
