@@ -2,12 +2,12 @@
  "bank": 10000,
  "chain": 0,
  "pending": {
-  "stadium_code": "10",
+  "stadium_code": "11",
   "race_number": 5,
-  "name": "三国",
+  "name": "びわこ",
   "alloc": [
    [
-    "1=2=3",
+    "1=2=5",
     10000
    ]
   ],
@@ -21,6 +21,13 @@
    "races": [
     "三国2R",
     "徳山4R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "三国5R"
    ],
    "final": 0
   }
