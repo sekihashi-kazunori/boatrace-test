@@ -1,12 +1,34 @@
-ナイター 桐生11R: 締切まで10分 → 待機
-ナイター 大村11R: 締切まで15分 → 待機
-ナイター 若松7R: 締切まで22分 → 待機
-ナイター 下関12R: 締切まで28分 → 待機
-ナイター 丸亀12R: 締切まで33分 → 待機
-ナイター 桐生12R: 締切まで38分 → 待機
-ナイター 大村12R: 締切まで42分 → 待機
-ナイター 若松8R: 締切まで57分 → 待機
-ナイター 若松9R: 締切まで84分 → 待機
-ナイター 若松10R: 締切まで110分 → 待機
-ナイター 若松11R: 締切まで139分 → 待機
-ナイター 若松12R: 締切まで167分 → 待機
+直前情報ページ status_code=200 本文長=46772文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 9, 'wave': 8, 'weather': '晴'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.98, 2: 6.94, 3: 6.89, 4: 6.87, 5: 7.04, 6: 6.96}
+チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: -0.5, 6: 0.0}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 桐生11R: 集中度31.4% (本予想16/0R・残り12R・下限47%)
+単複記録 01 11R 1号艇 単1.9 複1.0 進入1  売上 賭け
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 桐生11R: 一番の買い目1-4-2 確率7.4% 級None 本予想レースFalse
+似たレース 桐生11R: 本命率20%
+さん吉型 桐生11R: 見送り(1着確率55% 期待値0.71)
+ナイター 大村11R: 締切まで12分 → 待機
+ナイター 若松7R: 締切まで19分 → 待機
+ナイター 下関12R: 締切まで25分 → 待機
+ナイター 丸亀12R: 締切まで30分 → 待機
+ナイター 桐生12R: 締切まで35分 → 待機
+ナイター 大村12R: 締切まで39分 → 待機
+ナイター 若松8R: 締切まで54分 → 待機
+ナイター 若松9R: 締切まで81分 → 待機
+ナイター 若松10R: 締切まで107分 → 待機
+ナイター 若松11R: 締切まで136分 → 待機
+ナイター 若松12R: 締切まで164分 → 待機
