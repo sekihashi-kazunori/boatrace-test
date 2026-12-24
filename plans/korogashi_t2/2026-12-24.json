@@ -1,22 +1,24 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 30600,
+ "chain": 1,
  "pending": {
-  "stadium_code": "24",
-  "race_number": 3,
-  "name": "大村",
+  "stadium_code": "19",
+  "race_number": 5,
+  "name": "下関",
   "alloc": [
    [
-    "1-3-6",
-    6800
+    "1-2-3",
+    13800
    ],
    [
-    "1-6-3",
-    3200
+    "1-3-2",
+    16800
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 30600,
+  "chain_races": [
+   "大村3R"
+  ],
   "date": "2026-12-24"
  },
  "log": [
@@ -71,5 +73,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "大村3R"
+ ]
 }
