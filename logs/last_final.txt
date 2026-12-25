@@ -1,15 +1,38 @@
-ナイター 下関9R: 締切まで10分 → 待機
-ナイター 丸亀9R: 締切まで17分 → 待機
-ナイター 大村9R: 締切まで24分 → 待機
-ナイター 蒲郡10R: 締切まで32分 → 待機
-ナイター 下関10R: 締切まで40分 → 待機
-ナイター 丸亀10R: 締切まで48分 → 待機
-ナイター 大村10R: 締切まで56分 → 待機
-ナイター 蒲郡11R: 締切まで65分 → 待機
-ナイター 下関11R: 締切まで72分 → 待機
-ナイター 丸亀11R: 締切まで78分 → 待機
-ナイター 大村11R: 締切まで84分 → 待機
-ナイター 蒲郡12R: 締切まで98分 → 待機
-ナイター 下関12R: 締切まで103分 → 待機
-ナイター 丸亀12R: 締切まで108分 → 待機
-ナイター 大村12R: 締切まで113分 → 待機
+直前情報ページ status_code=200 本文長=46990文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 2, 'wave': 2, 'weather': '曇り'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.83, 2: 6.82, 3: 6.89, 4: 6.77, 5: 6.84, 6: 6.86}
+チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.5, 3: 0.0, 4: 0.5, 5: 0.5, 6: 0.0}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+【実験枠】ナイター 下関9R 1-2-5 21.0倍(モデル/世間=2.0倍)
+ナイター 下関9R: 集中度37.6% (本予想14/0R・残り15R・下限47%)
+単複記録 19 9R 1号艇 単1.1 複1.0 進入1  売上 賭け
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 下関9R: 一番の買い目1-2-4 確率11.7% 級None 本予想レースFalse
+似たレース 下関9R: 本命率17%
+さん吉型 下関9R: 見送り(1着確率75% 期待値0.93)
+ナイター 丸亀9R: 締切まで14分 → 待機
+ナイター 大村9R: 締切まで21分 → 待機
+ナイター 蒲郡10R: 締切まで29分 → 待機
+ナイター 下関10R: 締切まで37分 → 待機
+ナイター 丸亀10R: 締切まで45分 → 待機
+ナイター 大村10R: 締切まで53分 → 待機
+ナイター 蒲郡11R: 締切まで62分 → 待機
+ナイター 下関11R: 締切まで69分 → 待機
+ナイター 丸亀11R: 締切まで75分 → 待機
+ナイター 大村11R: 締切まで81分 → 待機
+ナイター 蒲郡12R: 締切まで95分 → 待機
+ナイター 下関12R: 締切まで100分 → 待機
+ナイター 丸亀12R: 締切まで105分 → 待機
+ナイター 大村12R: 締切まで110分 → 待機
