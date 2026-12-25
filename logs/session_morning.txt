@@ -1,113 +1,109 @@
 締切予定時刻取得件数: 12件（本来12件）
 場コード=03 場名=江戸川 1R締切=10:59 判定=day
 締切予定時刻取得件数: 12件（本来12件）
-場コード=06 場名=浜名湖 1R締切=10:29 判定=day
+場コード=04 場名=平和島 1R締切=10:52 判定=day
+締切予定時刻取得件数: 12件（本来12件）
+場コード=05 場名=多摩川 1R締切=10:30 判定=day
 締切予定時刻取得件数: 12件（本来12件）
 場コード=07 場名=蒲郡 1R締切=15:19 判定=nighter
 締切予定時刻取得件数: 12件（本来12件）
-場コード=08 場名=常滑 1R締切=10:20 判定=day
+場コード=08 場名=常滑 1R締切=10:17 判定=day
 締切予定時刻取得件数: 12件（本来12件）
-場コード=09 場名=津 1R締切=10:31 判定=day
+場コード=10 場名=三国 1R締切=08:47 判定=morning
 締切予定時刻取得件数: 12件（本来12件）
-場コード=10 場名=三国 1R締切=08:51 判定=morning
+場コード=12 場名=住之江 1R締切=12:02 判定=day
 締切予定時刻取得件数: 12件（本来12件）
-場コード=11 場名=びわこ 1R締切=10:25 判定=day
-締切予定時刻取得件数: 12件（本来12件）
-場コード=13 場名=尼崎 1R締切=10:35 判定=day
+場コード=13 場名=尼崎 1R締切=10:42 判定=day
 締切予定時刻取得件数: 12件（本来12件）
 場コード=15 場名=丸亀 1R締切=15:21 判定=nighter
 締切予定時刻取得件数: 12件（本来12件）
-場コード=17 場名=宮島 1R締切=10:18 判定=day
+場コード=17 場名=宮島 1R締切=10:14 判定=day
 締切予定時刻取得件数: 12件（本来12件）
-場コード=18 場名=徳山 1R締切=08:43 判定=morning
+場コード=18 場名=徳山 1R締切=08:35 判定=morning
 締切予定時刻取得件数: 12件（本来12件）
-場コード=19 場名=下関 1R締切=15:23 判定=nighter
-締切予定時刻取得件数: 12件（本来12件）
-場コード=22 場名=福岡 1R締切=10:46 判定=day
-締切予定時刻取得件数: 12件（本来12件）
-場コード=23 場名=唐津 1R締切=08:35 判定=morning
+場コード=22 場名=福岡 1R締切=10:47 判定=day
 締切予定時刻取得件数: 12件（本来12件）
 場コード=24 場名=大村 1R締切=15:17 判定=nighter
-session=morning 絞り込み後: 3場（全15場中）
-直前情報ページ status_code=200 本文長=43547文字
+session=morning 絞り込み後: 2場（全13場中）
+直前情報ページ status_code=200 本文長=43619文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4d226e40>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe3f06900>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43547文字
+直前情報ページ status_code=200 本文長=43619文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4cd93130>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe3fcb9b0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43547文字
+直前情報ページ status_code=200 本文長=43619文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4d26da90>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe3b7d470>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43547文字
+直前情報ページ status_code=200 本文長=43619文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4ce37690>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe3b7fbd0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43547文字
+直前情報ページ status_code=200 本文長=43619文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4d26da90>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe0923e70>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43547文字
+直前情報ページ status_code=200 本文長=43618文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4ce37310>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe3b7f5b0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43547文字
+直前情報ページ status_code=200 本文長=43619文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4d26da90>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe0923e70>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43547文字
+直前情報ページ status_code=200 本文長=43619文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4ce374d0>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe3b7e430>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43547文字
+直前情報ページ status_code=200 本文長=43619文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4ce37850>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe021c590>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43552文字
+直前情報ページ status_code=200 本文長=43624文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef48282970>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfdb057310>]
 [save_entries] 6 entries saved
 オッズ取得失敗 stadium_code='10' race_number=1: 
 v2モデル(1着・2着・3着)を使用
@@ -150,85 +146,85 @@ v2モデル(1着・2着・3着)を使用
 オッズ未取得のため見送り
 買い目件数: 0件 indexed件数=6
 【モーニング 三国 10R】見送りのため候補外
-直前情報ページ status_code=200 本文長=43695文字
+直前情報ページ status_code=200 本文長=43766文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef487834d0>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfdb307bd0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43695文字
+直前情報ページ status_code=200 本文長=43767文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4d26cf30>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe0780670>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43695文字
+直前情報ページ status_code=200 本文長=43767文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4d26f690>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe3c33e70>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43695文字
+直前情報ページ status_code=200 本文長=43766文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4d26cf30>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe0780670>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43695文字
+直前情報ページ status_code=200 本文長=43767文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4d26fbd0>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe0920750>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43695文字
+直前情報ページ status_code=200 本文長=43767文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4d26d7f0>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe0780750>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43695文字
+直前情報ページ status_code=200 本文長=43767文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef49aaa970>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe3c33850>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43695文字
+直前情報ページ status_code=200 本文長=43766文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4d26cf30>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe0922c10>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43695文字
+直前情報ページ status_code=200 本文長=43767文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef43566c10>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfda207af0>]
 [save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43700文字
+直前情報ページ status_code=200 本文長=43772文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4ce36cf0>]
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fcfe0780670>]
 [save_entries] 6 entries saved
 3連単オッズ取得件数: 120件（本来120件）
 買い目件数: 5件 indexed件数=6
@@ -238,10 +234,8 @@ v2モデル(1着・2着・3着)を使用
 買い目件数: 5件 indexed件数=6
 3連単オッズ取得件数: 120件（本来120件）
 買い目件数: 5件 indexed件数=6
-オッズ取得失敗 stadium_code='18' race_number=5: 
-オッズ未取得のため見送り
-買い目件数: 0件 indexed件数=6
-【モーニング 徳山 5R】見送りのため候補外
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
 オッズ取得失敗 stadium_code='18' race_number=6: 
 オッズ未取得のため見送り
 買い目件数: 0件 indexed件数=6
@@ -262,126 +256,6 @@ v2モデル(1着・2着・3着)を使用
 オッズ未取得のため見送り
 買い目件数: 0件 indexed件数=6
 【モーニング 徳山 10R】見送りのため候補外
-直前情報ページ status_code=200 本文長=43848文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {}
-展示タイム取得件数: 0件（本来6件） 中身={}
-チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef49a103d0>]
-[save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43848文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {}
-展示タイム取得件数: 0件（本来6件） 中身={}
-チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4d26e430>]
-[save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43848文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {}
-展示タイム取得件数: 0件（本来6件） 中身={}
-チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef49a103d0>]
-[save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43848文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {}
-展示タイム取得件数: 0件（本来6件） 中身={}
-チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4ce36cf0>]
-[save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43848文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {}
-展示タイム取得件数: 0件（本来6件） 中身={}
-チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef49a103d0>]
-[save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43848文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {}
-展示タイム取得件数: 0件（本来6件） 中身={}
-チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4d26e430>]
-[save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43848文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {}
-展示タイム取得件数: 0件（本来6件） 中身={}
-チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef49a103d0>]
-[save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43848文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {}
-展示タイム取得件数: 0件（本来6件） 中身={}
-チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4ce36cf0>]
-[save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43848文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {}
-展示タイム取得件数: 0件（本来6件） 中身={}
-チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef49a103d0>]
-[save_entries] 6 entries saved
-直前情報ページ status_code=200 本文長=43853文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {}
-展示タイム取得件数: 0件（本来6件） 中身={}
-チルト取得件数: 0件（本来6件） 中身={}
-抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fef4d26e430>]
-[save_entries] 6 entries saved
-オッズ取得失敗 stadium_code='23' race_number=1: 
-オッズ未取得のため見送り
-買い目件数: 0件 indexed件数=6
-【モーニング 唐津 1R】見送りのため候補外
-オッズ取得失敗 stadium_code='23' race_number=2: 
-オッズ未取得のため見送り
-買い目件数: 0件 indexed件数=6
-【モーニング 唐津 2R】見送りのため候補外
-オッズ取得失敗 stadium_code='23' race_number=3: 
-オッズ未取得のため見送り
-買い目件数: 0件 indexed件数=6
-【モーニング 唐津 3R】見送りのため候補外
-オッズ取得失敗 stadium_code='23' race_number=4: 
-オッズ未取得のため見送り
-買い目件数: 0件 indexed件数=6
-【モーニング 唐津 4R】見送りのため候補外
-オッズ取得失敗 stadium_code='23' race_number=5: 
-オッズ未取得のため見送り
-買い目件数: 0件 indexed件数=6
-【モーニング 唐津 5R】見送りのため候補外
-オッズ取得失敗 stadium_code='23' race_number=6: 
-オッズ未取得のため見送り
-買い目件数: 0件 indexed件数=6
-【モーニング 唐津 6R】見送りのため候補外
-オッズ取得失敗 stadium_code='23' race_number=7: 
-オッズ未取得のため見送り
-買い目件数: 0件 indexed件数=6
-【モーニング 唐津 7R】見送りのため候補外
-オッズ取得失敗 stadium_code='23' race_number=8: 
-オッズ未取得のため見送り
-買い目件数: 0件 indexed件数=6
-【モーニング 唐津 8R】見送りのため候補外
-オッズ取得失敗 stadium_code='23' race_number=9: 
-オッズ未取得のため見送り
-買い目件数: 0件 indexed件数=6
-【モーニング 唐津 9R】見送りのため候補外
-オッズ取得失敗 stadium_code='23' race_number=10: 
-オッズ未取得のため見送り
-買い目件数: 0件 indexed件数=6
-【モーニング 唐津 10R】見送りのため候補外
-厳選結果: 候補4レース中 0レースを採用 (4レースを見送り)
-厳選レースを保存: plans/2026-12-25_morning.json (4R)
+厳選結果: 候補5レース中 0レースを採用 (5レースを見送り)
+厳選レースを保存: plans/2026-12-26_morning.json (5R)
 【モーニング】江戸川・津の対象 0R
