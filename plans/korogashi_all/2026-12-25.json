@@ -1,20 +1,22 @@
 {
- "bank": 35100,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": {
-  "stadium_code": "09",
+  "stadium_code": "15",
   "race_number": 1,
-  "name": "津",
+  "name": "丸亀",
   "alloc": [
    [
-    "1=2=4",
-    35100
+    "1-2-6",
+    5600
+   ],
+   [
+    "1-6-2",
+    4400
    ]
   ],
-  "stake": 35100,
-  "chain_races": [
-   "三国3R"
-  ],
+  "stake": 10000,
+  "chain_races": [],
   "date": "2026-12-25"
  },
  "log": [
@@ -32,9 +34,15 @@
     "三国2R"
    ],
    "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "三国3R",
+    "津1R"
+   ],
+   "final": 0
   }
  ],
- "chain_races": [
-  "三国3R"
- ]
+ "chain_races": []
 }

@@ -1,30 +1,20 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": {
-  "stadium_code": "09",
-  "race_number": 1,
-  "name": "津",
-  "alloc": [
-   [
-    "1-2-4",
-    6800
-   ],
-   [
-    "1-4-2",
-    3200
-   ]
-  ],
-  "stake": 10000,
-  "chain_races": [],
-  "date": "2026-12-25"
- },
+ "pending": null,
  "log": [
   {
    "result": "失敗",
    "races": [
     "唐津1R",
     "唐津2R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "津1R"
    ],
    "final": 0
   }
