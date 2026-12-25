@@ -163,6 +163,21 @@ add('h.kazumi_74',Q,[T('レダマ','レダマバクゴロヘス','レダマバ�
 add('metameta_mon2',Q,[TB('ダレロ'),YB('ダレロ')],'D','')
 for n,o,m in [('maaasa.9603','ダマロクスレバゴコタ',''),('toooriii____1812','ゴマバクダレヘロフ',''),('go_ri_ra_','バレダマフク','土曜の馬場を見て決めると記載'),('yukitosakurach','レクダタマロバゴコス',''),('krnkrnkrnkrna','クレロテコ','本命は1と11の2頭'),('hawk.6149050','クロマダレヘゴバ','本命候補と対抗のあとは能力の点数順'),('勝率推定BEST5の画像','レダマクテバロタ','推定の勝率順'),('myimyi0708','ダロクマレバゴコ',''),('ragdolllove32','レクバゴエフ','良馬場の想定'),('aviyasubeatle','クダタマレテヘバ',''),('keibastat','ダクレマロ','予想着順'),('kimushin775','ダクレフロヴコバス',''),('ts1_2_0_6','クピダレロコ','')]:B(n,Q,o,m)
 for n,o,m in [('週刊Gallop 和田稔夫','レダマゴクコピバロ','枠順の前の印'),('shigahayato','クダバレゴ','枠順の前の印'),('うまログ you','クテゴダバマタレロ','血統の評価。枠順の前'),('安田隆行 調教評価','レロダゴク','調教の点数順'),('umaak16730','レダマクロピバ','調教の評価順')]:B(n,'12/24',o,m)
+# 12/25昼
+Q='12/25昼'
+A('meechan_free_ai',Q,'AIの予想。ほかに単勝・馬連',Y('ダ','クマレヘロゴ','クマレヘロゴ'))
+A('genba_papa.life',Q,'2頭軸が2組。ほかにワイド',YP(*'ダレク ダレゴ ダレロ ダレピ ロピク ロピゴ ロピダ ロピレ'.split()))
+A('hnppekiss',Q,'',TP('ダクロ','ダロク'),YP('ダクロ'))
+A('toru0305',Q,'ほかに馬連・ワイド',Y('ピ','ダマヴコタ','ダマヴコタ'))
+A('ryo.k_707',Q,'AIの予想',TP('ダクレ'))
+A('dai32160424',Q,'3連単はダノン軸のマルチ。ほかに単勝',('t','マルチ:ダ-クタレロ',[c for c in F('ダクタレロ','ダクタレロ','ダクタレロ') if 'ダ' in c]),Y('ダ','クタレロ','クタレロ'))
+A('asami_iijima_sashimura',Q,'手書きのメモ',TP(*'クエコ エコレ ダテレ タレダ タダク ダタク レダク マバゴ'.split()))
+A('tehno_police',Q,'3連単12点と3連複13点',TP(*'ダレク ダクレ レダク クダレ ダレロ ダクロ レダロ クダロ ダレバ レダバ ロダレ タクダ'.split()),YP(*'ダクレ ダレロ ダクロ クレロ ダタレ ダクタ ダマレ ダレバ ダコレ ダレピ クタバ ダテロ タレバ'.split()))
+A('naokihirano_hiranofarm',Q,'2点で合計10,000円と記載',TP('クダレ','クレダ'))
+A('ChatGPTの3万円の買い目',Q,'AIの予想。3連複28点',Y('ダ','クマレロスゴバピ','クマレロスゴバピ'))
+add('cyi127',Q,[TB('ダタマレロ'),YB('ダタマレロ')],'D','3連複の5頭BOX')
+add('loto_nbex',Q,[TB('ダロタ'),YB('ダロタ')],'D','枠順抽選の順番')
+for n,o,m in [('motoyan_daiki1122','レダバタフマロ',''),('__._innocent_.__','ダクマバレ',''),('meechan_free_aiの相手(ゼノ)','ダクレマバ','AIの予想'),('meechan_free_aiの相手(アウル)','ダレクマロゴタピ','AIの予想'),('kyuutarohy','クマダゴロテエヴタ',''),('aibou_news_works','ダクタレマロ','着順予想'),('aibou_news_worksのChatGPT','ダクタコレマテ','AIの予想'),('aibou_news_worksのMuse','ダマレタクロ','AIの予想'),('makahanarye','レクダタマゴバ',''),('全頭診断の点数(katukon66の投稿)','クマレゴダロタ','点数順。出演2人の本命は10と1'),('aqua_nekoichi','レマダスバヘクゴ','AIの予想'),('keepkou','ダレヘコタスバ','')]:B(n,Q,o,m)
 # 本人が片方の券種しか書いていない時は、もう片方を換算して足す
 for p in P:
     if p['kind']!='A':continue
@@ -173,7 +188,7 @@ for p in P:
         p['bets'].append({'you_official31':T('ク','ダレ','ダレバゴロ')+(1,),'yuna_ai.diary':T('ダク','ダク','マレタロ')+(1,),'osakekowai114':T('レ','クダタロゴ','クダフヴコタマロゴ')+(1,),'nm.amdd':T('レ','ダバヘゴスピ','ダバヘゴスピ')+(1,),
           'saigonosikyaku':T('ダ','タレロピマク','タレロピマク')+(1,),
           'rinau_ma':T('レバロピ','クダゴマ','クダゴマ')+(1,),
-          'ryou.04181225':T('ダコ','ダコ','ゴレクバ')+(1,),'goat.5404832':T('ク','マレダ','マレダタバエテフス')+(1,),'yuthegodman38':T('ダ','クマレロ','クマレロ')+(1,),'hakodatedragon':T('ダロ','クタスマピバ','クコタスマレゴ')+(1,)}[p['src']])
+          'ryou.04181225':T('ダコ','ダコ','ゴレクバ')+(1,),'goat.5404832':T('ク','マレダ','マレダタバエテフス')+(1,),'ChatGPTの3万円の買い目':T('ダ','クマレロスゴバピ','クマレロスゴバピ')+(1,),'meechan_free_ai':T('ダ','クマレヘロゴ','クマレヘロゴ')+(1,),'genba_papa.life':T('ピ','ダレ','ダレロクゴ')+(1,),'toru0305':T('ピ','ダマ','ダマヴコタ')+(1,),'yuthegodman38':T('ダ','クマレロ','クマレロ')+(1,),'hakodatedragon':T('ダロ','クタスマピバ','クコタスマレゴ')+(1,)}[p['src']])
     p['bets'].sort(key=lambda b:b[0]!='t')
 # 検査
 for i,p in enumerate(P,1):
@@ -191,7 +206,7 @@ for p in P:
     for h in {c[0] for c in t}:heads[h]+=1
     for h in {x for c in f|t for x in c}:inn[h]+=1
 if __name__=='__main__':
-    q=[p for p in P if p['day'] in('12/24夜','12/25朝')];h=collections.Counter();n3=collections.Counter()
+    q=[p for p in P if p['day'] in('12/24夜','12/25朝','12/25昼')];h=collections.Counter();n3=collections.Counter()
     for p in q:
         for x in {c[0] for b in p['bets'] if b[0]=='t' for c in b[2]}:h[x]+=1
         for x in {y for b in p['bets'] for c in b[2] for y in c}:n3[x]+=1
