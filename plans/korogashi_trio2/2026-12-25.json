@@ -2,12 +2,12 @@
  "bank": 10000,
  "chain": 0,
  "pending": {
-  "stadium_code": "15",
-  "race_number": 1,
-  "name": "丸亀",
+  "stadium_code": "11",
+  "race_number": 12,
+  "name": "びわこ",
   "alloc": [
    [
-    "1=2=6",
+    "1=2=3",
     10000
    ]
   ],
@@ -29,6 +29,13 @@
    "races": [
     "三国3R",
     "津1R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "丸亀1R"
    ],
    "final": 0
   }
