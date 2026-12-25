@@ -1,12 +1,37 @@
-ナイター 蒲郡10R: 締切まで10分 → 待機
-ナイター 下関10R: 締切まで18分 → 待機
-ナイター 丸亀10R: 締切まで26分 → 待機
-ナイター 大村10R: 締切まで34分 → 待機
-ナイター 蒲郡11R: 締切まで43分 → 待機
-ナイター 下関11R: 締切まで50分 → 待機
-ナイター 丸亀11R: 締切まで56分 → 待機
-ナイター 大村11R: 締切まで62分 → 待機
-ナイター 蒲郡12R: 締切まで76分 → 待機
-ナイター 下関12R: 締切まで81分 → 待機
-ナイター 丸亀12R: 締切まで86分 → 待機
-ナイター 大村12R: 締切まで91分 → 待機
+直前情報ページ status_code=200 本文長=46645文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 1, 'wave': 0, 'weather': '曇り'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.77, 2: 6.85, 3: 6.83, 4: 6.77, 5: 6.83, 6: 6.82}
+チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.0, 3: -0.5, 4: 0.0, 5: 0.0, 6: -0.5}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 蒲郡10R: 集中度34.1% (本予想14/0R・残り12R・下限47%)
+実験枠② 10R 3点: 4-5-1(44.5倍) 4-5-6(53.2倍) 4-5-3(99.0倍)
+単複記録 07 10R 1号艇 単1.6 複1.0 進入1  売上 賭け
+執事の本予想 蒲郡10R: 本命水面(1号艇9R中6勝)
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 蒲郡10R: 一番の買い目1-3-4 確率12.8% 級None 本予想レースFalse
+似たレース 蒲郡10R: 本命率10%
+さん吉型 蒲郡10R: 見送り(1着確率67% 期待値0.95)
+予想家会議 蒲郡10R: 執事1-3-4 / みなも1-4-3 / 公式PC1-3-4 → 3連単 1-3-4 1-4-3 + 3連複 1=3=4
+ナイター 下関10R: 締切まで15分 → 待機
+ナイター 丸亀10R: 締切まで23分 → 待機
+ナイター 大村10R: 締切まで31分 → 待機
+ナイター 蒲郡11R: 締切まで40分 → 待機
+ナイター 下関11R: 締切まで47分 → 待機
+ナイター 丸亀11R: 締切まで53分 → 待機
+ナイター 大村11R: 締切まで59分 → 待機
+ナイター 蒲郡12R: 締切まで73分 → 待機
+ナイター 下関12R: 締切まで78分 → 待機
+ナイター 丸亀12R: 締切まで83分 → 待機
+ナイター 大村12R: 締切まで88分 → 待機
