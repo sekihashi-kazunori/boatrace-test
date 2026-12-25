@@ -1,27 +1,7 @@
 {
- "bank": 79560,
- "chain": 2,
- "pending": {
-  "stadium_code": "07",
-  "race_number": 4,
-  "name": "蒲郡",
-  "alloc": [
-   [
-    "1-6-2",
-    45700
-   ],
-   [
-    "1-2-6",
-    33800
-   ]
-  ],
-  "stake": 79500,
-  "chain_races": [
-   "びわこ12R",
-   "尼崎12R"
-  ],
-  "date": "2026-12-25"
- },
+ "bank": 10000,
+ "chain": 0,
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -37,10 +17,16 @@
     "津1R"
    ],
    "final": 0
+  },
+  {
+   "result": "成功",
+   "races": [
+    "びわこ12R",
+    "尼崎12R",
+    "蒲郡4R"
+   ],
+   "final": 283920
   }
  ],
- "chain_races": [
-  "びわこ12R",
-  "尼崎12R"
- ]
+ "chain_races": []
 }
