@@ -4,19 +4,37 @@
 水面気象: {'wind': 7, 'wave': 6, 'weather': '雪'}
 展示タイム取得件数: 0件（本来6件） 中身={}
 チルト取得件数: 0件（本来6件） 中身={}
-ナイター 大村7R: 展示タイム0/6艇・締切まで8分 → 展示待ち
-ナイター 蒲郡8R: 締切まで18分 → 待機
-ナイター 丸亀8R: 締切まで28分 → 待機
-ナイター 大村8R: 締切まで38分 → 待機
-ナイター 蒲郡9R: 締切まで49分 → 待機
-ナイター 丸亀9R: 締切まで59分 → 待機
-ナイター 大村9R: 締切まで69分 → 待機
-ナイター 蒲郡10R: 締切まで80分 → 待機
-ナイター 丸亀10R: 締切まで91分 → 待機
-ナイター 大村10R: 締切まで102分 → 待機
-ナイター 蒲郡11R: 締切まで113分 → 待機
-ナイター 丸亀11R: 締切まで122分 → 待機
-ナイター 大村11R: 締切まで131分 → 待機
-ナイター 蒲郡12R: 締切まで145分 → 待機
-ナイター 丸亀12R: 締切まで153分 → 待機
-ナイター 大村12R: 締切まで160分 → 待機
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 大村7R: 集中度32.6% (本予想6/0R・残り16R・下限47%)
+実験枠② 7R 1点: 1-2-4(8.5倍)
+単複記録 24 7R 1号艇 単1.0 複1.0 進入None  売上 賭け
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 大村7R: 一番の買い目1-4-2 確率15.4% 級None 本予想レースFalse
+似たレース 大村7R: 本命率10%
+さん吉型 大村7R: 見送り(1着確率52% 期待値0.93)
+予想家会議 大村7R: 執事1-4-2 / みなも1-4-2 / 公式PC2-4-1 → 3連単 1-4-2 2-4-1 + 3連複 1=2=4
+ナイター 蒲郡8R: 締切まで15分 → 待機
+ナイター 丸亀8R: 締切まで25分 → 待機
+ナイター 大村8R: 締切まで35分 → 待機
+ナイター 蒲郡9R: 締切まで46分 → 待機
+ナイター 丸亀9R: 締切まで56分 → 待機
+ナイター 大村9R: 締切まで66分 → 待機
+ナイター 蒲郡10R: 締切まで77分 → 待機
+ナイター 丸亀10R: 締切まで88分 → 待機
+ナイター 大村10R: 締切まで99分 → 待機
+ナイター 蒲郡11R: 締切まで110分 → 待機
+ナイター 丸亀11R: 締切まで119分 → 待機
+ナイター 大村11R: 締切まで128分 → 待機
+ナイター 蒲郡12R: 締切まで142分 → 待機
+ナイター 丸亀12R: 締切まで150分 → 待機
+ナイター 大村12R: 締切まで157分 → 待機
