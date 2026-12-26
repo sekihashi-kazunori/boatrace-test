@@ -506,3 +506,5 @@ v2モデル(1着・2着・3着)を使用
 チルト取得件数: 0件（本来6件） 中身={}
 抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fd8e8bcc2f0>]
 [save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+買い目件数: 5件 indexed件数=6
