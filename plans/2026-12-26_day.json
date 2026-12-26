@@ -1,28 +1,10 @@
 [
  {
-  "stadium_code": "12",
-  "race_number": 10,
-  "stadium_name": "住之江",
-  "deadline": "16:31",
-  "score": 0.4049,
-  "main": false,
-  "gen": true
- },
- {
   "stadium_code": "22",
   "race_number": 1,
   "stadium_name": "福岡",
   "deadline": "10:47",
   "score": 0.3896,
-  "main": false,
-  "gen": true
- },
- {
-  "stadium_code": "12",
-  "race_number": 8,
-  "stadium_name": "住之江",
-  "deadline": "15:26",
-  "score": 0.3841,
   "main": false,
   "gen": true
  },
@@ -36,15 +18,6 @@
   "gen": true
  },
  {
-  "stadium_code": "13",
-  "race_number": 10,
-  "stadium_name": "尼崎",
-  "deadline": "15:12",
-  "score": 0.3396,
-  "main": false,
-  "gen": true
- },
- {
   "stadium_code": "17",
   "race_number": 1,
   "stadium_name": "宮島",
@@ -54,22 +27,13 @@
   "gen": true
  },
  {
-  "stadium_code": "12",
-  "race_number": 7,
-  "stadium_name": "住之江",
-  "deadline": "14:55",
-  "score": 0.2996,
+  "stadium_code": "13",
+  "race_number": 10,
+  "stadium_name": "尼崎",
+  "deadline": "15:12",
+  "score": 0.2861,
   "main": false,
   "gen": true
- },
- {
-  "stadium_code": "22",
-  "race_number": 9,
-  "stadium_name": "福岡",
-  "deadline": "14:51",
-  "score": 0.284,
-  "main": false,
-  "gen": false
  },
  {
   "stadium_code": "17",
@@ -78,7 +42,16 @@
   "deadline": "12:01",
   "score": 0.2773,
   "main": false,
-  "gen": false
+  "gen": true
+ },
+ {
+  "stadium_code": "03",
+  "race_number": 9,
+  "stadium_name": "江戸川",
+  "deadline": "14:30",
+  "score": 0.2772,
+  "main": true,
+  "gen": true
  },
  {
   "stadium_code": "12",
@@ -87,7 +60,7 @@
   "deadline": "12:58",
   "score": 0.2749,
   "main": false,
-  "gen": false
+  "gen": true
  },
  {
   "stadium_code": "22",
@@ -135,6 +108,24 @@
   "gen": false
  },
  {
+  "stadium_code": "12",
+  "race_number": 8,
+  "stadium_name": "住之江",
+  "deadline": "15:26",
+  "score": 0.2584,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "22",
+  "race_number": 9,
+  "stadium_name": "福岡",
+  "deadline": "14:51",
+  "score": 0.2584,
+  "main": false,
+  "gen": false
+ },
+ {
   "stadium_code": "13",
   "race_number": 5,
   "stadium_name": "尼崎",
@@ -144,11 +135,20 @@
   "gen": false
  },
  {
-  "stadium_code": "05",
+  "stadium_code": "12",
   "race_number": 10,
-  "stadium_name": "多摩川",
-  "deadline": "14:45",
-  "score": 0.2532,
+  "stadium_name": "住之江",
+  "deadline": "16:31",
+  "score": 0.2554,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "12",
+  "race_number": 7,
+  "stadium_name": "住之江",
+  "deadline": "14:55",
+  "score": 0.2538,
   "main": false,
   "gen": false
  },
@@ -158,15 +158,6 @@
   "stadium_name": "常滑",
   "deadline": "11:41",
   "score": 0.2523,
-  "main": false,
-  "gen": false
- },
- {
-  "stadium_code": "08",
-  "race_number": 10,
-  "stadium_name": "常滑",
-  "deadline": "14:39",
-  "score": 0.2509,
   "main": false,
   "gen": false
  },
@@ -189,20 +180,20 @@
   "gen": false
  },
  {
-  "stadium_code": "03",
-  "race_number": 9,
-  "stadium_name": "江戸川",
-  "deadline": "14:30",
-  "score": 0.2456,
-  "main": true,
-  "gen": false
- },
- {
   "stadium_code": "13",
   "race_number": 6,
   "stadium_name": "尼崎",
   "deadline": "13:02",
   "score": 0.2452,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "08",
+  "race_number": 10,
+  "stadium_name": "常滑",
+  "deadline": "14:39",
+  "score": 0.2434,
   "main": false,
   "gen": false
  },
@@ -216,11 +207,11 @@
   "gen": false
  },
  {
-  "stadium_code": "04",
+  "stadium_code": "22",
   "race_number": 10,
-  "stadium_name": "平和島",
-  "deadline": "15:03",
-  "score": 0.2388,
+  "stadium_name": "福岡",
+  "deadline": "15:23",
+  "score": 0.2422,
   "main": false,
   "gen": false
  },
@@ -261,6 +252,15 @@
   "gen": false
  },
  {
+  "stadium_code": "05",
+  "race_number": 10,
+  "stadium_name": "多摩川",
+  "deadline": "14:45",
+  "score": 0.2322,
+  "main": false,
+  "gen": false
+ },
+ {
   "stadium_code": "04",
   "race_number": 5,
   "stadium_name": "平和島",
@@ -297,20 +297,20 @@
   "gen": false
  },
  {
-  "stadium_code": "04",
-  "race_number": 9,
-  "stadium_name": "平和島",
-  "deadline": "14:33",
-  "score": 0.2259,
-  "main": false,
-  "gen": false
- },
- {
   "stadium_code": "17",
   "race_number": 6,
   "stadium_name": "宮島",
   "deadline": "12:38",
   "score": 0.2242,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "04",
+  "race_number": 10,
+  "stadium_name": "平和島",
+  "deadline": "15:03",
+  "score": 0.2209,
   "main": false,
   "gen": false
  },
@@ -387,15 +387,6 @@
   "gen": false
  },
  {
-  "stadium_code": "12",
-  "race_number": 9,
-  "stadium_name": "住之江",
-  "deadline": "15:58",
-  "score": 0.2017,
-  "main": false,
-  "gen": false
- },
- {
   "stadium_code": "22",
   "race_number": 7,
   "stadium_name": "福岡",
@@ -418,7 +409,7 @@
   "race_number": 10,
   "stadium_name": "江戸川",
   "deadline": "14:59",
-  "score": 0.1983,
+  "score": 0.1971,
   "main": true,
   "gen": false
  },
@@ -446,6 +437,15 @@
   "stadium_name": "福岡",
   "deadline": "12:20",
   "score": 0.1919,
+  "main": false,
+  "gen": false
+ },
+ {
+  "stadium_code": "12",
+  "race_number": 9,
+  "stadium_name": "住之江",
+  "deadline": "15:58",
+  "score": 0.1918,
   "main": false,
   "gen": false
  },
@@ -621,6 +621,15 @@
   "gen": false
  },
  {
+  "stadium_code": "04",
+  "race_number": 9,
+  "stadium_name": "平和島",
+  "deadline": "14:33",
+  "score": 0.1472,
+  "main": false,
+  "gen": false
+ },
+ {
   "stadium_code": "17",
   "race_number": 10,
   "stadium_name": "宮島",
@@ -698,15 +707,6 @@
   "stadium_name": "平和島",
   "deadline": "11:19",
   "score": 0.0829,
-  "main": false,
-  "gen": false
- },
- {
-  "stadium_code": "22",
-  "race_number": 10,
-  "stadium_name": "福岡",
-  "deadline": "15:23",
-  "score": 0.0818,
   "main": false,
   "gen": false
  },
