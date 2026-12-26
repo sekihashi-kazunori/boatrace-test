@@ -1,6 +1,6 @@
 {
- "bank": 36120,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": null,
  "log": [
   {
@@ -25,9 +25,14 @@
     "尼崎12R"
    ],
    "final": 84240
+  },
+  {
+   "result": "日またぎ終了",
+   "races": [
+    "蒲郡4R"
+   ],
+   "final": 36120
   }
  ],
- "chain_races": [
-  "蒲郡4R"
- ]
+ "chain_races": []
 }
