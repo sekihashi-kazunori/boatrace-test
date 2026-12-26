@@ -2,9 +2,9 @@
  "bank": 10000,
  "chain": 0,
  "pending": {
-  "stadium_code": "12",
-  "race_number": 11,
-  "name": "住之江",
+  "stadium_code": "07",
+  "race_number": 7,
+  "name": "蒲郡",
   "alloc": [
    [
     "1=2=3",
@@ -41,6 +41,13 @@
    "result": "失敗",
    "races": [
     "尼崎12R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "住之江11R"
    ],
    "final": 0
   }
