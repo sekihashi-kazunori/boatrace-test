@@ -1,6 +1,6 @@
 import csv,re
 from playwright.sync_api import sync_playwright
-D='/home/claude/boatrace-test/keiba_paper/2026-12-27_arima_yoru_%s_1227c.csv'
+D='/home/claude/boatrace-test/keiba_paper/2026-12-27_arima_yoru_%s_1227d.csv'
 S={1:'クロワデュノール',2:'ダノンデサイル',7:'コスモキュランダ',8:'メイショウタバル',9:'スティンガーグラス',10:'マスカレードボール',11:'レガレイラ',12:'ヘデントール',13:'ロブチェン',14:'ジュウリョクピエロ',15:'バステール',16:'ゴリアット'}
 W={1:1,2:1,7:4,8:4,9:5,10:5,11:6,12:6,13:7,14:7,15:8,16:8}
 C={1:('#fff','#111'),4:('#2456b8','#fff'),5:('#f4cf2e','#111'),6:('#23844a','#fff'),7:('#e8862b','#111'),8:('#ee8fb0','#111')}
