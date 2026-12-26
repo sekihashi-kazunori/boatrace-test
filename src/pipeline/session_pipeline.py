@@ -355,10 +355,13 @@ if __name__ == "__main__":
         help="1セッションあたり厳選して採用するレース数(3セッションで1日最大21R。バックテストで1日20R前後が最も回収率が良かった)(0以下を指定すると厳選せず全レース対象)",
     )
     parser.add_argument("--immediate", action="store_true", help="展示を待たずにこの場で買い目を確定する(旧方式)")
+    # 2026-12-26: 見張りの裏で走る厳選が、見張りの git checkout/pull で boatrace.db が差し替わると
+    # 「attempt to write a readonly database」で落ちていた(12/24〜12/26 デイの厳選が全滅)。見張りからは写しを渡す
+    parser.add_argument("--db", default="boatrace.db", help="使う boatrace.db のパス")
     args = parser.parse_args()
 
     if args.action == "settle":
         print("settleアクションは未実装です。結果照合・回収率集計ロジックを別途実装する必要があります。")
     else:
         max_races = args.max_races if args.max_races and args.max_races > 0 else None
-        run_session(args.session, model_path="model.txt", max_races=max_races, plan_only=not args.immediate)
+        run_session(args.session, model_path="model.txt", db_path=args.db, max_races=max_races, plan_only=not args.immediate)

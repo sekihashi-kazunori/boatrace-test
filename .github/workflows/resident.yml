@@ -103,7 +103,10 @@ jobs:
               # (11/9 唐津6Rなど8R)。裏で走らせて、見張りは止めない(結果のファイルは次の保存で一緒に上げる)
               if (( 10#$NOW >= 10#$2 )) && [ ! -f "plans/${TODAY}_$1.json" ] && [ ! -f "/tmp/sess_${TODAY}_$1" ]; then
                 touch "/tmp/sess_${TODAY}_$1"
-                ( python -u -m src.pipeline.session_pipeline --session $1 > "logs/session_$1.txt" 2>&1 || true ) &
+                # 2026-12-26: 裏で走る厳選は boatrace.db の写しを使う(見張りの git checkout/pull で本体が差し替わり
+                # 「attempt to write a readonly database」で落ちて、12/24〜12/26 デイの厳選が全滅していた)
+                cp boatrace.db "/tmp/sess_$1.db"
+                ( python -u -m src.pipeline.session_pipeline --session $1 --db "/tmp/sess_$1.db" > "logs/session_$1.txt" 2>&1 || true ) &
               fi
             done
             # 2026-11-02: 朝の答え合わせ(rule_check.yml)がGitHubの起動遅れで毎日3時間遅れ(11時台)ていたため、見張り側で7:30〜に1回だけ実行
