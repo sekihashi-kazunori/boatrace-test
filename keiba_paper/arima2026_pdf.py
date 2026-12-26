@@ -1,6 +1,6 @@
 import csv,re
 from playwright.sync_api import sync_playwright
-D='/home/claude/boatrace-test/keiba_paper/2026-12-27_arima_yoru_%s_1227a.csv'
+D='/home/claude/boatrace-test/keiba_paper/2026-12-27_arima_yoru_%s_1227b.csv'
 S={1:'クロワデュノール',2:'ダノンデサイル',7:'コスモキュランダ',8:'メイショウタバル',9:'スティンガーグラス',10:'マスカレードボール',11:'レガレイラ',12:'ヘデントール',13:'ロブチェン',14:'ジュウリョクピエロ',15:'バステール',16:'ゴリアット'}
 W={1:1,2:1,7:4,8:4,9:5,10:5,11:6,12:6,13:7,14:7,15:8,16:8}
 C={1:('#fff','#111'),4:('#2456b8','#fff'),5:('#f4cf2e','#111'),6:('#23844a','#fff'),7:('#e8862b','#111'),8:('#ee8fb0','#111')}
@@ -31,8 +31,8 @@ p{margin:0 0 2.5mm}.s{background:#f5efe6;padding:2mm 3mm}table{width:100%;border
 th{text-align:left;font-size:9pt;color:#555;border-bottom:.3mm solid #999;font-weight:400;padding:.6mm 1mm}td{border-bottom:.15mm solid #d8d8d8;padding:1mm;white-space:nowrap}tr{break-inside:avoid}.r{text-align:right}th:nth-last-child(-n+3){text-align:right}.p{font-weight:700}
 .u{display:inline-block;min-width:5.6mm;text-align:center;border:.2mm solid #555;font-weight:700;margin-right:1mm;font-size:9pt;line-height:4.8mm}.t td{font-size:9pt}'''
 m=[('◎',2),('○',1),('▲',10),('△',13),('△',11),('☆',12),('☆',9),('☆',15),('夢',8)]
-first='<h1>有馬記念 執事の予想</h1><p>12月27日(日) 中山11R 芝2500m 15:40発走<br>0:07時点の案。購入は最終版（14:45まで）を見てから。</p><h2>印</h2><table>'+''.join(f'<tr><td style="width:14mm;font-size:13pt;font-weight:700">{a}<td>{b(h)}' for a,h in m)+'''</table><h2>どちらの案で買うか</h2><table><tr><td><b>芝が「良」</b><td>レガレイラを厚くする案（次のページから）<tr><td><b>芝が「稍重」以上</b><td>メイショウタバルを厚くする案（後半）</table>
-<h2>見方</h2><p>「当たれば」は戻りの金額です。3連単の欄には、同時に当たる3連複の分も入れています。</p><p>倍率は、3連単が26日21:18、3連複が27日0:06の数字です。締切まで動きます。</p><h2>弱点</h2><p>ダノンデサイルとクロワデュノールが両方4着以下なら、ほぼ全滅です。</p>'''
+first='<h1>有馬記念 執事の予想</h1><p>12月27日(日) 中山11R 芝2500m 15:40発走<br>2:50時点の案。購入は最終版（14:45まで）を見てから。</p><h2>印</h2><table>'+''.join(f'<tr><td style="width:14mm;font-size:13pt;font-weight:700">{a}<td>{b(h)}' for a,h in m)+'''</table><h2>どちらの案で買うか</h2><table><tr><td><b>芝が「良」</b><td>レガレイラを厚くする案（次のページから）<tr><td><b>芝が「稍重」以上</b><td>メイショウタバルを厚くする案（後半）</table>
+<h2>見方</h2><p>「当たれば」は戻りの金額です。3連単の欄には、同時に当たる3連複の分も入れています。</p><p>倍率は、3連単が26日21:18、3連複が27日2:45の数字です。締切まで動きます。</p><h2>弱点</h2><p>ダノンデサイルとクロワデュノールが両方4着以下なら、ほぼ全滅です。</p>'''
 html=f'<meta charset=utf-8><style>{css}</style>'+first+plan('ryo','芝が「良」の案','的中率：計算では40%、実際は3割強の見方／ガミ 0点','この案だけで15,000円です。もう一方とは両方買いません。')+plan('yayaomo','芝が「稍重」以上の案','的中率：計算では38%、実際は3割強の見方／ガミ 0点','この案だけで15,000円です。もう一方とは両方買いません。').replace('<table><tr><th>3頭','<table class=t><tr><th>3頭')
 html=html.replace('<table><tr><th>3頭','<table class=t><tr><th>3頭')
 with sync_playwright() as p:
