@@ -1,7 +1,26 @@
 {
  "bank": 36120,
  "chain": 1,
- "pending": null,
+ "pending": {
+  "stadium_code": "13",
+  "race_number": 8,
+  "name": "尼崎",
+  "alloc": [
+   [
+    "1-4-3",
+    16700
+   ],
+   [
+    "1-3-4",
+    19400
+   ]
+  ],
+  "stake": 36100,
+  "chain_races": [
+   "蒲郡4R"
+  ],
+  "date": "2026-12-26"
+ },
  "log": [],
  "chain_races": [
   "蒲郡4R"
