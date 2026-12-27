@@ -1,0 +1,39 @@
+name: tipster scout (note.com の予想家さがし・研究用)
+
+# 2026-12-27 ご主人様「とりあえず300人くらい探して的中率回収率高い予想屋10人に絞って集計しろ！」
+# 無料で読める部分だけを保存する(有料部分は読まない・買わない)。src/tools/tipster_scout.py
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        default: "tags"
+        required: true
+      users:
+        default: ""
+        required: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: python
+        run: python3 -m venv "$HOME/venv" && echo "$HOME/venv/bin" >> "$GITHUB_PATH"
+      - run: pip install requests
+      - name: scout
+        env:
+          MODE: ${{ inputs.mode }}
+          USERS: ${{ inputs.users }}
+          BUDGET_SEC: "5400"
+        run: |
+          if [ "$MODE" = "tags" ]; then python -m src.tools.tipster_scout tags && python -m src.tools.tipster_scout sample; else python -m src.tools.tipster_scout "$MODE" "$USERS"; fi
+      - name: push
+        if: always()
+        run: |
+          git config user.name "predictor-bot"
+          git config user.email "bot@example.com"
+          git add scout
+          git commit -q -m "chore: tipster scout $(TZ=Asia/Tokyo date +%F_%H%M)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -q && git push -q && exit 0; sleep $((i*5)); done
+          exit 1
