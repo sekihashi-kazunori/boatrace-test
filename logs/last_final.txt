@@ -1,14 +1,14 @@
-直前情報ページ status_code=200 本文長=46741文字
+直前情報ページ status_code=200 本文長=46622文字
 '展示タイム'という文字列が本文に含まれるか: False
 'チルト'という文字列が本文に含まれるか: True
 水面気象: {'wind': 1, 'wave': 1, 'weather': '雪'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.76, 2: 6.82, 3: 6.76, 4: 6.77, 5: 6.74, 6: 6.86}
-チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: -0.5, 3: -0.5, 4: 0.0, 5: -0.5, 6: -0.5}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.79, 2: 6.87, 3: 6.82, 4: 6.8, 5: 6.71, 6: 6.77}
+チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.0, 3: -0.5, 4: 0.0, 5: -0.5, 6: 0.0}
 [save_entries] 6 entries saved
 3連単オッズ取得件数: 120件（本来120件）
 v2モデル(1着・2着・3着)を使用
-ナイター 大村12R: 集中度25.4% (本予想20/0R・残り2R・下限47%)
-単複記録 24 12R 1号艇 単1.7 複1.2 進入1  売上 賭け
+ナイター 若松12R: 集中度37.2% (本予想20/0R・残り1R・下限47%)
+単複記録 20 12R 1号艇 単1.1 複1.1 進入1  売上 賭け
 /home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
 https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
   warnings.warn(
@@ -18,6 +18,6 @@ https://scikit-learn.org/stable/model_persistence.html#security-maintainability-
 /home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
 https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
   warnings.warn(
-執事の本予想 大村12R: 一番の買い目1-3-5 確率7.0% 級None 本予想レースFalse
-似たレース 大村12R: 本命率0%
-ナイター 若松12R: 締切まで11分 → 待機
+執事の本予想 若松12R: 一番の買い目1-2-3 確率9.9% 級None 本予想レースFalse
+似たレース 若松12R: 本命率10%
+さん吉型 若松12R: 見送り(1着確率73% 期待値0.74)
