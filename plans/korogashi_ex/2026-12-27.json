@@ -1,22 +1,7 @@
 {
- "bank": 45600,
- "chain": 1,
- "pending": {
-  "stadium_code": "24",
-  "race_number": 7,
-  "name": "大村",
-  "alloc": [
-   [
-    "1=2=3",
-    45600
-   ]
-  ],
-  "stake": 45600,
-  "chain_races": [
-   "住之江11R"
-  ],
-  "date": "2026-12-27"
- },
+ "bank": 10000,
+ "chain": 0,
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -60,9 +45,15 @@
     "平和島12R"
    ],
    "final": 52000
+  },
+  {
+   "result": "成功",
+   "races": [
+    "住之江11R",
+    "大村7R"
+   ],
+   "final": 91200
   }
  ],
- "chain_races": [
-  "住之江11R"
- ]
+ "chain_races": []
 }
