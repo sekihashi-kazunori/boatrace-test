@@ -1,18 +1,20 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 29000,
+ "chain": 1,
  "pending": {
   "stadium_code": "12",
-  "race_number": 11,
+  "race_number": 12,
   "name": "住之江",
   "alloc": [
    [
     "1=2=3",
-    10000
+    29000
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 29000,
+  "chain_races": [
+   "住之江11R"
+  ],
   "date": "2026-12-27"
  },
  "log": [
@@ -54,5 +56,7 @@
    "final": 52000
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "住之江11R"
+ ]
 }
