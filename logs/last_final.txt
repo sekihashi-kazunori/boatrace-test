@@ -1,42 +1,64 @@
-ナイター 蒲郡5R: 締切まで12分 → 待機
-ナイター 住之江11R: 締切まで15分 → 待機
-ナイター 丸亀5R: 締切まで17分 → 待機
-ナイター 桐生5R: 締切まで22分 → 待機
-ナイター 大村5R: 締切まで27分 → 待機
-ナイター 若松5R: 締切まで33分 → 待機
-ナイター 蒲郡6R: 締切まで38分 → 待機
-ナイター 丸亀6R: 締切まで43分 → 待機
-ナイター 桐生6R: 締切まで48分 → 待機
-ナイター 住之江12R: 締切まで51分 → 待機
-ナイター 大村6R: 締切まで53分 → 待機
-ナイター 若松6R: 締切まで58分 → 待機
-ナイター 蒲郡7R: 締切まで63分 → 待機
-ナイター 丸亀7R: 締切まで69分 → 待機
-ナイター 桐生7R: 締切まで75分 → 待機
-ナイター 大村7R: 締切まで81分 → 待機
-ナイター 若松7R: 締切まで87分 → 待機
-ナイター 蒲郡8R: 締切まで93分 → 待機
-ナイター 丸亀8R: 締切まで99分 → 待機
-ナイター 桐生8R: 締切まで105分 → 待機
-ナイター 大村8R: 締切まで111分 → 待機
-ナイター 若松8R: 締切まで117分 → 待機
-ナイター 蒲郡9R: 締切まで123分 → 待機
-ナイター 丸亀9R: 締切まで129分 → 待機
-ナイター 桐生9R: 締切まで135分 → 待機
-ナイター 大村9R: 締切まで141分 → 待機
-ナイター 若松9R: 締切まで147分 → 待機
-ナイター 蒲郡10R: 締切まで154分 → 待機
-ナイター 丸亀10R: 締切まで160分 → 待機
-ナイター 桐生10R: 締切まで166分 → 待機
-ナイター 大村10R: 締切まで173分 → 待機
-ナイター 若松10R: 締切まで180分 → 待機
-ナイター 蒲郡11R: 締切まで187分 → 待機
-ナイター 丸亀11R: 締切まで193分 → 待機
-ナイター 桐生11R: 締切まで198分 → 待機
-ナイター 大村11R: 締切まで203分 → 待機
-ナイター 若松11R: 締切まで208分 → 待機
-ナイター 蒲郡12R: 締切まで221分 → 待機
-ナイター 丸亀12R: 締切まで225分 → 待機
-ナイター 桐生12R: 締切まで229分 → 待機
-ナイター 大村12R: 締切まで233分 → 待機
-ナイター 若松12R: 締切まで236分 → 待機
+直前情報ページ status_code=200 本文長=46374文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.69, 2: 6.69, 3: 6.72, 4: 6.72, 5: 6.68, 6: 6.67}
+チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: -0.5, 3: -0.5, 4: -0.5, 5: -0.5, 6: -0.5}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 蒲郡5R: 集中度26.8% (本予想11/0R・残り42R・下限47%)
+実験枠② 5R 4点: 5-1-2(75.8倍) 5-1-6(93.5倍) 5-2-6(68.1倍) 5-2-1(75.1倍)
+単複記録 07 5R 1号艇 単1.1 複1.8 進入1  売上 賭け
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 蒲郡5R: 一番の買い目1-2-5 確率8.3% 級None 本予想レースFalse
+似たレース 蒲郡5R: 本命率0%
+ナイター 住之江11R: 締切まで11分 → 待機
+ナイター 丸亀5R: 締切まで13分 → 待機
+ナイター 桐生5R: 締切まで18分 → 待機
+ナイター 大村5R: 締切まで23分 → 待機
+ナイター 若松5R: 締切まで29分 → 待機
+ナイター 蒲郡6R: 締切まで34分 → 待機
+ナイター 丸亀6R: 締切まで39分 → 待機
+ナイター 桐生6R: 締切まで44分 → 待機
+ナイター 住之江12R: 締切まで47分 → 待機
+ナイター 大村6R: 締切まで49分 → 待機
+ナイター 若松6R: 締切まで54分 → 待機
+ナイター 蒲郡7R: 締切まで59分 → 待機
+ナイター 丸亀7R: 締切まで65分 → 待機
+ナイター 桐生7R: 締切まで71分 → 待機
+ナイター 大村7R: 締切まで77分 → 待機
+ナイター 若松7R: 締切まで83分 → 待機
+ナイター 蒲郡8R: 締切まで89分 → 待機
+ナイター 丸亀8R: 締切まで95分 → 待機
+ナイター 桐生8R: 締切まで101分 → 待機
+ナイター 大村8R: 締切まで107分 → 待機
+ナイター 若松8R: 締切まで113分 → 待機
+ナイター 蒲郡9R: 締切まで119分 → 待機
+ナイター 丸亀9R: 締切まで125分 → 待機
+ナイター 桐生9R: 締切まで131分 → 待機
+ナイター 大村9R: 締切まで137分 → 待機
+ナイター 若松9R: 締切まで143分 → 待機
+ナイター 蒲郡10R: 締切まで150分 → 待機
+ナイター 丸亀10R: 締切まで156分 → 待機
+ナイター 桐生10R: 締切まで162分 → 待機
+ナイター 大村10R: 締切まで169分 → 待機
+ナイター 若松10R: 締切まで176分 → 待機
+ナイター 蒲郡11R: 締切まで183分 → 待機
+ナイター 丸亀11R: 締切まで189分 → 待機
+ナイター 桐生11R: 締切まで194分 → 待機
+ナイター 大村11R: 締切まで199分 → 待機
+ナイター 若松11R: 締切まで204分 → 待機
+ナイター 蒲郡12R: 締切まで217分 → 待機
+ナイター 丸亀12R: 締切まで221分 → 待機
+ナイター 桐生12R: 締切まで225分 → 待機
+ナイター 大村12R: 締切まで229分 → 待機
+ナイター 若松12R: 締切まで232分 → 待機
