@@ -2,9 +2,9 @@
  "bank": 45600,
  "chain": 1,
  "pending": {
-  "stadium_code": "12",
-  "race_number": 12,
-  "name": "住之江",
+  "stadium_code": "24",
+  "race_number": 7,
+  "name": "大村",
   "alloc": [
    [
     "1=2=3",
