@@ -1,24 +1,7 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": {
-  "stadium_code": "20",
-  "race_number": 9,
-  "name": "若松",
-  "alloc": [
-   [
-    "1-3-2",
-    4300
-   ],
-   [
-    "1-2-3",
-    5700
-   ]
-  ],
-  "stake": 10000,
-  "chain_races": [],
-  "date": "2026-12-27"
- },
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -70,6 +53,13 @@
     "大村7R"
    ],
    "final": 91200
+  },
+  {
+   "result": "日またぎ終了",
+   "races": [
+    "若松9R"
+   ],
+   "final": 30210
   }
  ],
  "chain_races": []
