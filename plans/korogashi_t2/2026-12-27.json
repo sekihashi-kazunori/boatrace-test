@@ -1,22 +1,24 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 31490,
+ "chain": 1,
  "pending": {
-  "stadium_code": "04",
+  "stadium_code": "22",
   "race_number": 12,
-  "name": "平和島",
+  "name": "福岡",
   "alloc": [
    [
-    "1-2-3",
-    6700
+    "1-3-4",
+    24000
    ],
    [
-    "1-3-2",
-    3300
+    "1-4-3",
+    7400
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 31400,
+  "chain_races": [
+   "平和島12R"
+  ],
   "date": "2026-12-27"
  },
  "log": [
@@ -71,5 +73,7 @@
    "final": 46000
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "平和島12R"
+ ]
 }
