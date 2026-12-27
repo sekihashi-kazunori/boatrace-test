@@ -1,22 +1,24 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 20000,
+ "chain": 1,
  "pending": {
-  "stadium_code": "05",
+  "stadium_code": "04",
   "race_number": 12,
-  "name": "多摩川",
+  "name": "平和島",
   "alloc": [
    [
     "1-2-3",
-    6000
+    13300
    ],
    [
     "1-3-2",
-    4000
+    6700
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 20000,
+  "chain_races": [
+   "多摩川12R"
+  ],
   "date": "2026-12-27"
  },
  "log": [
@@ -56,5 +58,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "多摩川12R"
+ ]
 }
