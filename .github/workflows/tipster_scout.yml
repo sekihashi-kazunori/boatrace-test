@@ -2,7 +2,11 @@ name: tipster scout (note.com の予想家さがし・研究用)
 
 # 2026-12-27 ご主人様「とりあえず300人くらい探して的中率回収率高い予想屋10人に絞って集計しろ！」
 # 無料で読める部分だけを保存する(有料部分は読まない・買わない)。src/tools/tipster_scout.py
+# 2026-12-27 追加: 記事は公開後に書き換えられるので、締切前に本文を写し取る watch を15分おきに動かす(日本時間 8:00〜22:45)。
 on:
+  schedule:
+    - cron: "*/15 23 * * *"
+    - cron: "*/15 0-13 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -12,10 +16,14 @@ on:
         default: ""
         required: false
 
+concurrency:
+  group: tipster-scout
+  cancel-in-progress: false
+
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 110
     steps:
       - uses: actions/checkout@v4
       - name: python
@@ -23,7 +31,7 @@ jobs:
       - run: pip install requests
       - name: scout
         env:
-          MODE: ${{ inputs.mode }}
+          MODE: ${{ inputs.mode || 'watch' }}
           USERS: ${{ inputs.users }}
           BUDGET_SEC: "5400"
         run: |

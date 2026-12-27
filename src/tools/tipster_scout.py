@@ -130,11 +130,68 @@ def deep(users):
             break
 
 
+def watch(pages=4):
+    """2026-12-27: 記事は公開後に書き換えられる(公開時刻しか分からない)ため、締切前に執事が自分で本文を写し取った
+    買い目だけを採点に使う。新着の記事を見つけたら、その時点の無料部分を captured_at 付きで保存する(最初に見た内容で固定)。"""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    from src.tools.tipster_grade import parse_note
+    now = datetime.now(ZoneInfo("Asia/Tokyo"))
+    day = now.strftime("%Y-%m-%d")
+    seen_p = f"{OUT}/snap/seen.json"
+    seen = load(seen_p, {})
+    au = load(f"{OUT}/authors.json", {})
+    snap_p = f"{OUT}/snap/{day}.jsonl"
+    os.makedirs(f"{OUT}/snap", exist_ok=True)
+    new = got = 0
+    t0 = time.time()
+    for tag in TAGS[:4] + ["競艇無料予想", "ボートレース無料予想"]:
+        for page in range(1, pages + 1):
+            d = get(f"https://note.com/api/v3/hashtags/{requests.utils.quote(tag)}/notes?order=new&page={page}")
+            time.sleep(SLEEP)
+            if not d:
+                break
+            fresh = 0
+            for n in (d.get("data") or {}).get("notes", []):
+                k = n.get("key")
+                name = n.get("name") or ""
+                if not k or k in seen or not any(w in name + (n.get("body") or "") for w in BOATWORDS):
+                    continue
+                fresh += 1
+                u = (n.get("user") or {}).get("urlname")
+                a = au.setdefault(u, {"nickname": (n.get("user") or {}).get("nickname"), "seen": {}, "tags": []})
+                a["seen"][k] = {"name": name, "price": n.get("price"), "at": n.get("publish_at")}
+                cap = datetime.now(ZoneInfo("Asia/Tokyo")).isoformat(timespec="seconds")
+                b = get(f"https://note.com/api/v3/notes/{k}")
+                time.sleep(SLEEP)
+                body = (((b or {}).get("data") or {}).get("body")) or ""
+                rec = {"key": k, "user": u, "name": name, "price": n.get("price"), "at": n.get("publish_at"),
+                       "captured_at": cap}
+                _, rs = parse_note({"name": name, "at": n.get("publish_at"), "body": body})
+                if rs:
+                    rec["body"] = body
+                    rec["picks"] = [list(x) for x in rs]
+                    got += 1
+                with open(snap_p, "a") as fo:
+                    fo.write(json.dumps(rec, ensure_ascii=False) + "\n")
+                seen[k] = day
+                new += 1
+            if fresh == 0 or time.time() - t0 > 600:
+                break
+    cut = sorted(set(seen.values()))[-3:] if seen else []
+    seen = {k: v for k, v in seen.items() if v in cut}
+    save(seen_p, seen)
+    save(f"{OUT}/authors.json", au)
+    print("new", new, "with picks", got, "authors", len(au))
+
+
 if __name__ == "__main__":
     m = sys.argv[1]
     if m == "tags":
         tags()
     elif m == "sample":
         sample()
+    elif m == "watch":
+        watch()
     elif m == "deep":
         deep([x for x in sys.argv[2].split(",") if x])
