@@ -1,31 +1,6 @@
-直前情報ページ status_code=200 本文長=46550文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 2, 'wave': 1, 'weather': '晴'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.69, 2: 6.78, 3: 6.78, 4: 6.85, 5: 6.78, 6: 6.78}
-チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: 0.0, 3: -0.5, 4: -0.5, 5: 0.0, 6: 0.0}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-v2モデル(1着・2着・3着)を使用
-【実験枠】ナイター 桐生11R 1-2-5 24.9倍(モデル/世間=1.7倍)
-ナイター 桐生11R: 集中度36.8% (本予想19/0R・残り7R・下限47%)
-実験枠② 11R 1点: 5-1-3(92.5倍)
-単複記録 01 11R 1号艇 単1.0 複1.0 進入1  売上 賭け
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-執事の本予想 桐生11R: 一番の買い目1-3-2 確率8.0% 級None 本予想レースFalse
-似たレース 桐生11R: 本命率13%
-さん吉型 桐生11R: 見送り(1着確率72% 期待値0.93)
-ナイター 大村11R: 締切まで13分 → 待機
-ナイター 若松11R: 締切まで19分 → 待機
-ナイター 蒲郡12R: 締切まで33分 → 待機
-ナイター 桐生12R: 締切まで38分 → 待機
-ナイター 大村12R: 締切まで43分 → 待機
-ナイター 若松12R: 締切まで48分 → 待機
+ナイター 大村11R: 締切まで10分 → 待機
+ナイター 若松11R: 締切まで16分 → 待機
+ナイター 蒲郡12R: 締切まで30分 → 待機
+ナイター 桐生12R: 締切まで35分 → 待機
+ナイター 大村12R: 締切まで40分 → 待機
+ナイター 若松12R: 締切まで45分 → 待機
