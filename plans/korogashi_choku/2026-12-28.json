@@ -1,7 +1,22 @@
 {
  "bank": 67860,
  "chain": 1,
- "pending": null,
+ "pending": {
+  "stadium_code": "01",
+  "race_number": 8,
+  "name": "桐生",
+  "alloc": [
+   [
+    "1=2=5",
+    67800
+   ]
+  ],
+  "stake": 67800,
+  "chain_races": [
+   "蒲郡7R"
+  ],
+  "date": "2026-12-28"
+ },
  "log": [
   {
    "result": "失敗",
