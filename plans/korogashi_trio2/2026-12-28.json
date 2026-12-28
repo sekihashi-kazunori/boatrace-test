@@ -1,18 +1,20 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 20000,
+ "chain": 1,
  "pending": {
-  "stadium_code": "12",
-  "race_number": 8,
-  "name": "住之江",
+  "stadium_code": "22",
+  "race_number": 11,
+  "name": "福岡",
   "alloc": [
    [
-    "1=2=4",
-    10000
+    "1=2=3",
+    20000
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 20000,
+  "chain_races": [
+   "住之江8R"
+  ],
   "date": "2026-12-28"
  },
  "log": [
@@ -53,5 +55,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "住之江8R"
+ ]
 }
