@@ -1,22 +1,24 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 25160,
+ "chain": 1,
  "pending": {
   "stadium_code": "17",
-  "race_number": 2,
+  "race_number": 4,
   "name": "宮島",
   "alloc": [
    [
-    "1-2-4",
-    7400
+    "1-2-3",
+    16500
    ],
    [
-    "1-4-2",
-    2600
+    "1-3-2",
+    8600
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 25100,
+  "chain_races": [
+   "宮島2R"
+  ],
   "date": "2026-12-28"
  },
  "log": [
@@ -28,5 +30,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "宮島2R"
+ ]
 }
