@@ -494,3 +494,11 @@ v2モデル(1着・2着・3着)を使用
 チルト取得件数: 0件（本来6件） 中身={}
 抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fd06017d1d0>]
 [save_entries] 6 entries saved
+直前情報ページ status_code=200 本文長=44031文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 0, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 0件（本来6件） 中身={}
+チルト取得件数: 0件（本来6件） 中身={}
+抽出結果: 6件 中身=[<src.storage.db.RaceEntry object at 0x7fd06017c670>]
+[save_entries] 6 entries saved
