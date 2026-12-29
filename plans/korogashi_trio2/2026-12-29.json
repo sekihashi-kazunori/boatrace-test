@@ -3,11 +3,11 @@
  "chain": 0,
  "pending": {
   "stadium_code": "21",
-  "race_number": 3,
+  "race_number": 4,
   "name": "芦屋",
   "alloc": [
    [
-    "1=2=5",
+    "1=2=3",
     10000
    ]
   ],
@@ -21,6 +21,13 @@
    "races": [
     "芦屋1R",
     "芦屋2R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "芦屋3R"
    ],
    "final": 0
   }
