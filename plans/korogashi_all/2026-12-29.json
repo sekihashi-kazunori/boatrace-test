@@ -1,20 +1,22 @@
 {
- "bank": 23200,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": {
   "stadium_code": "24",
-  "race_number": 3,
+  "race_number": 6,
   "name": "大村",
   "alloc": [
    [
-    "1=2=3",
-    23200
+    "1-2-5",
+    6800
+   ],
+   [
+    "1-5-2",
+    3200
    ]
   ],
-  "stake": 23200,
-  "chain_races": [
-   "福岡11R"
-  ],
+  "stake": 10000,
+  "chain_races": [],
   "date": "2026-12-29"
  },
  "log": [
@@ -54,9 +56,15 @@
     "多摩川11R"
    ],
    "final": 41790
+  },
+  {
+   "result": "成功",
+   "races": [
+    "福岡11R",
+    "大村3R"
+   ],
+   "final": 76560
   }
  ],
- "chain_races": [
-  "福岡11R"
- ]
+ "chain_races": []
 }
