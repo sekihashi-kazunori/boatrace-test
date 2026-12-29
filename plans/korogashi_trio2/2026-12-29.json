@@ -2,9 +2,9 @@
  "bank": 10000,
  "chain": 0,
  "pending": {
-  "stadium_code": "21",
-  "race_number": 4,
-  "name": "芦屋",
+  "stadium_code": "22",
+  "race_number": 1,
+  "name": "福岡",
   "alloc": [
    [
     "1=2=3",
@@ -28,6 +28,13 @@
    "result": "失敗",
    "races": [
     "芦屋3R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "芦屋4R"
    ],
    "final": 0
   }
