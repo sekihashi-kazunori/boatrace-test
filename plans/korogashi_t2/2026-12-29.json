@@ -1,22 +1,24 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 23200,
+ "chain": 1,
  "pending": {
-  "stadium_code": "22",
-  "race_number": 11,
-  "name": "福岡",
+  "stadium_code": "24",
+  "race_number": 3,
+  "name": "大村",
   "alloc": [
    [
     "1-2-3",
-    7100
+    17300
    ],
    [
     "1-3-2",
-    2900
+    5900
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 23200,
+  "chain_races": [
+   "福岡11R"
+  ],
   "date": "2026-12-29"
  },
  "log": [
@@ -58,5 +60,7 @@
    "final": 48960
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "福岡11R"
+ ]
 }
