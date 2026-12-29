@@ -1,18 +1,20 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 25000,
+ "chain": 1,
  "pending": {
-  "stadium_code": "23",
-  "race_number": 10,
-  "name": "唐津",
+  "stadium_code": "05",
+  "race_number": 11,
+  "name": "多摩川",
   "alloc": [
    [
-    "1=2=4",
-    10000
+    "1=2=3",
+    25000
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 25000,
+  "chain_races": [
+   "唐津10R"
+  ],
   "date": "2026-12-29"
  },
  "log": [
@@ -46,5 +48,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "唐津10R"
+ ]
 }
