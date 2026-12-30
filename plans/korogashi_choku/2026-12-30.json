@@ -2,9 +2,9 @@
  "bank": 10000,
  "chain": 0,
  "pending": {
-  "stadium_code": "05",
+  "stadium_code": "06",
   "race_number": 12,
-  "name": "多摩川",
+  "name": "浜名湖",
   "alloc": [
    [
     "1-2-3",
@@ -32,6 +32,13 @@
    "result": "失敗",
    "races": [
     "唐津5R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "多摩川12R"
    ],
    "final": 0
   }
