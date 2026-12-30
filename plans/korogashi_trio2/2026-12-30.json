@@ -3,7 +3,7 @@
  "chain": 0,
  "pending": {
   "stadium_code": "20",
-  "race_number": 7,
+  "race_number": 8,
   "name": "若松",
   "alloc": [
    [
@@ -52,6 +52,13 @@
    "races": [
     "津12R",
     "若松6R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "若松7R"
    ],
    "final": 0
   }
