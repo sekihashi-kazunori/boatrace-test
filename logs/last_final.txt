@@ -1,84 +1,18 @@
-直前情報ページ status_code=200 本文長=46775文字
-'展示タイム'という文字列が本文に含まれるか: False
-'チルト'という文字列が本文に含まれるか: True
-水面気象: {'wind': 1, 'wave': 1, 'weather': '曇り'}
-展示タイム取得件数: 6件（本来6件） 中身={1: 6.66, 2: 6.69, 3: 6.83, 4: 6.8, 5: 6.82, 6: 6.76}
-チルト取得件数: 6件（本来6件） 中身={1: 0.0, 2: 0.0, 3: -0.5, 4: 0.0, 5: -0.5, 6: 0.0}
-[save_entries] 6 entries saved
-3連単オッズ取得件数: 120件（本来120件）
-v2モデル(1着・2着・3着)を使用
-ナイター 丸亀8R: 集中度50.7% (本予想16/0R・残り19R・下限47%)
-ナイター 丸亀8R: 割高な本命を外す 1-4-2(0.74)
-検証枠 丸亀 A1 5〜8R 1-2-全: 8R 記録
-実験枠② 8R 1点: 1-2-4(3.0倍)
-単複記録 15 8R 1号艇 単1.0 複1.0 進入1  売上 賭け
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
-https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
-  warnings.warn(
-執事の本予想 丸亀8R: 一番の買い目1-2-4 確率19.2% 級S 本予想レースFalse
-似たレース 丸亀8R: 本命率37%
-さん吉型 丸亀8R: 見送り(1着確率65% 期待値0.73)
-予想家会議 丸亀8R: 執事1-2-4 / みなも1-2-4 / 公式PC1-2-4 → 3連単 1-2-4 1-4-2 + 3連複 1=2=4
-良い頭(展示1位・ST1位) 丸亀8R を紙上に記録
-コロガシ4点(紙上・比較): 前のレースの結果待ちなので 丸亀8R は見送り(次の本予想レースで)
-3着の押さえ v_3rd: 丸亀8R 1-2-3 / 1-4-3
-🎩 **執事の本予想** 丸亀8R(締切18:32)  自信S・似たレースの本命率37%
-【3連単】
-・鉄板 1-2-4 100円(3.0倍)
-・鉄板 1-4-2 100円(6.1倍)
-投資：200円(3連単200円) ※紙上
-【根拠】1号艇(A1・頭): 勝率1位・当地1位・展示1位・展示でF(.11) / 2号艇(A2・相手): 勝率2位・当地2位・展示2位・展示ST1位(.01) / 4号艇(A2・相手): 展示でF(.06) / 風1m
-Discord response: 204 
-🎲 **コロガシ(2戦目)** 丸亀8R(締切18:32)  元手26,000円
-・3連複 1=2=4 26,000円
-※2戦目。当たれば2連チャン成功！
-Discord response: 204 
-直線コロガシ: 丸亀8R 頭の艇の直線 1位
-🎲 **直線コロガシ(紙上の試し)(1戦目)** 丸亀8R(締切18:32)  元手10,000円
-・1-2-4 6,700円(3.0倍)
-・1-4-2 3,300円(6.1倍)
-※1戦目。当たったら払戻を全部、次の本予想レースへ(2連チャンが目標)
-Discord response: 204 
-コロガシ(12/22までの全レース版・比較): 前のレースの結果待ちなので 丸亀8R は見送り(次の本予想レースで)
-夢コロガシ(12/22までの全レース版・比較): 前のレースの結果待ちなので 丸亀8R は見送り(次の本予想レースで)
-コロガシ(自信Sだけ・比較): 前のレースの結果待ちなので 丸亀8R は見送り(次の本予想レースで)
-コロガシ(2戦目も3連単2点・比較): 前のレースの結果待ちなので 丸亀8R は見送り(次の本予想レースで)
-コロガシ(2戦目は流れの良い場だけ・比較): 丸亀8R は流れの条件に合わないので2戦目は見送り
-コロガシ(1戦目も3連複・比較): 前のレースの結果待ちなので 丸亀8R は見送り(次の本予想レースで)
-🎲 **夢コロガシ(2戦目)** 丸亀8R(締切18:32)  元手26,000円
-・1-2-4 17,400円(3.0倍)
-・1-4-2 8,600円(6.1倍)
-※2戦目。当たったら払戻を全部、次の本予想レースへ(3連チャンが目標)
-Discord response: 204 
-夢コロガシ(自信Sだけ・比較): 前のレースの結果待ちなので 丸亀8R は見送り(次の本予想レースで)
-🎲 **コロガシ(頭の展示1〜2位だけ・比較)(2戦目)** 丸亀8R(締切18:32)  元手26,000円
-・3連複 1=2=4 26,000円
-※2戦目。当たれば2連チャン成功！
-🎲 **夢コロガシ(頭の展示1〜2位だけ・比較)(2戦目)** 丸亀8R(締切18:32)  元手26,000円
-・1-2-4 17,400円(3.0倍)
-・1-4-2 8,600円(6.1倍)
-※2戦目。当たったら払戻を全部、次の本予想レースへ(3連チャンが目標)
-ナイター 桐生8R: 締切まで16分 → 待機
-ナイター 若松8R: 締切まで23分 → 待機
-ナイター 下関9R: 締切まで31分 → 待機
-ナイター 丸亀9R: 締切まで39分 → 待機
-ナイター 桐生9R: 締切まで46分 → 待機
-ナイター 若松9R: 締切まで53分 → 待機
-ナイター 下関10R: 締切まで61分 → 待機
-ナイター 丸亀10R: 締切まで69分 → 待機
-ナイター 桐生10R: 締切まで77分 → 待機
-ナイター 若松10R: 締切まで85分 → 待機
-ナイター 下関11R: 締切まで94分 → 待機
-ナイター 丸亀11R: 締切まで101分 → 待機
-ナイター 桐生11R: 締切まで107分 → 待機
-ナイター 若松11R: 締切まで113分 → 待機
-ナイター 下関12R: 締切まで127分 → 待機
-ナイター 丸亀12R: 締切まで132分 → 待機
-ナイター 桐生12R: 締切まで137分 → 待機
-ナイター 若松12R: 締切まで142分 → 待機
+ナイター 桐生8R: 締切まで13分 → 待機
+ナイター 若松8R: 締切まで20分 → 待機
+ナイター 下関9R: 締切まで28分 → 待機
+ナイター 丸亀9R: 締切まで36分 → 待機
+ナイター 桐生9R: 締切まで43分 → 待機
+ナイター 若松9R: 締切まで50分 → 待機
+ナイター 下関10R: 締切まで58分 → 待機
+ナイター 丸亀10R: 締切まで66分 → 待機
+ナイター 桐生10R: 締切まで74分 → 待機
+ナイター 若松10R: 締切まで82分 → 待機
+ナイター 下関11R: 締切まで91分 → 待機
+ナイター 丸亀11R: 締切まで98分 → 待機
+ナイター 桐生11R: 締切まで104分 → 待機
+ナイター 若松11R: 締切まで110分 → 待機
+ナイター 下関12R: 締切まで124分 → 待機
+ナイター 丸亀12R: 締切まで129分 → 待機
+ナイター 桐生12R: 締切まで134分 → 待機
+ナイター 若松12R: 締切まで139分 → 待機
