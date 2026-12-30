@@ -1,18 +1,20 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 28000,
+ "chain": 1,
  "pending": {
-  "stadium_code": "09",
-  "race_number": 12,
-  "name": "津",
+  "stadium_code": "20",
+  "race_number": 6,
+  "name": "若松",
   "alloc": [
    [
-    "1=2=3",
-    10000
+    "1=4=5",
+    28000
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 28000,
+  "chain_races": [
+   "津12R"
+  ],
   "date": "2026-12-30"
  },
  "log": [
@@ -48,5 +50,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "津12R"
+ ]
 }
