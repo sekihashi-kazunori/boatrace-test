@@ -1,24 +1,7 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": {
-  "stadium_code": "15",
-  "race_number": 8,
-  "name": "丸亀",
-  "alloc": [
-   [
-    "1-2-4",
-    6700
-   ],
-   [
-    "1-4-2",
-    3300
-   ]
-  ],
-  "stake": 10000,
-  "chain_races": [],
-  "date": "2026-12-30"
- },
+ "pending": null,
  "log": [
   {
    "result": "成功",
@@ -46,6 +29,13 @@
    "result": "失敗",
    "races": [
     "浜名湖12R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "丸亀8R"
    ],
    "final": 0
   }
