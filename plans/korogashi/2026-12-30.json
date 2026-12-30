@@ -1,7 +1,22 @@
 {
  "bank": 26000,
  "chain": 1,
- "pending": null,
+ "pending": {
+  "stadium_code": "15",
+  "race_number": 8,
+  "name": "丸亀",
+  "alloc": [
+   [
+    "1=2=4",
+    26000
+   ]
+  ],
+  "stake": 26000,
+  "chain_races": [
+   "津12R"
+  ],
+  "date": "2026-12-30"
+ },
  "log": [
   {
    "result": "失敗",
