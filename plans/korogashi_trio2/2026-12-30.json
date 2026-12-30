@@ -1,18 +1,20 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 30000,
+ "chain": 1,
  "pending": {
-  "stadium_code": "19",
-  "race_number": 1,
-  "name": "下関",
+  "stadium_code": "05",
+  "race_number": 12,
+  "name": "多摩川",
   "alloc": [
    [
-    "1=2=4",
-    10000
+    "1=2=3",
+    30000
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 30000,
+  "chain_races": [
+   "下関1R"
+  ],
   "date": "2026-12-30"
  },
  "log": [
@@ -40,5 +42,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "下関1R"
+ ]
 }
