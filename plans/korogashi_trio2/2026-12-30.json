@@ -2,9 +2,9 @@
  "bank": 10000,
  "chain": 0,
  "pending": {
-  "stadium_code": "20",
-  "race_number": 8,
-  "name": "若松",
+  "stadium_code": "19",
+  "race_number": 10,
+  "name": "下関",
   "alloc": [
    [
     "1=2=3",
@@ -59,6 +59,13 @@
    "result": "失敗",
    "races": [
     "若松7R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "若松8R"
    ],
    "final": 0
   }
