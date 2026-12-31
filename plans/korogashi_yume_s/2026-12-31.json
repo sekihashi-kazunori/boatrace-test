@@ -1,7 +1,24 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": null,
+ "pending": {
+  "stadium_code": "08",
+  "race_number": 6,
+  "name": "常滑",
+  "alloc": [
+   [
+    "1-4-2",
+    6200
+   ],
+   [
+    "1-2-4",
+    3800
+   ]
+  ],
+  "stake": 10000,
+  "chain_races": [],
+  "date": "2026-12-31"
+ },
  "log": [
   {
    "result": "失敗",
