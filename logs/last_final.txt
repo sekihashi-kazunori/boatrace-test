@@ -1,25 +1,73 @@
-ナイター 下関9R: 締切まで10分 → 待機
-ナイター 丸亀9R: 締切まで16分 → 待機
-ナイター 大村4R: 締切まで21分 → 待機
-ナイター 桐生9R: 締切まで29分 → 待機
-ナイター 若松9R: 締切まで36分 → 待機
-ナイター 下関10R: 締切まで42分 → 待機
-ナイター 大村5R: 締切まで48分 → 待機
-ナイター 丸亀10R: 締切まで54分 → 待機
-ナイター 桐生10R: 締切まで60分 → 待機
-ナイター 若松10R: 締切まで67分 → 待機
-ナイター 大村6R: 締切まで74分 → 待機
-ナイター 下関11R: 締切まで80分 → 待機
-ナイター 丸亀11R: 締切まで86分 → 待機
-ナイター 桐生11R: 締切まで91分 → 待機
-ナイター 若松11R: 締切まで96分 → 待機
-ナイター 大村7R: 締切まで103分 → 待機
-ナイター 下関12R: 締切まで109分 → 待機
-ナイター 丸亀12R: 締切まで114分 → 待機
-ナイター 桐生12R: 締切まで119分 → 待機
-ナイター 若松12R: 締切まで123分 → 待機
-ナイター 大村8R: 締切まで131分 → 待機
-ナイター 大村9R: 締切まで154分 → 待機
-ナイター 大村10R: 締切まで177分 → 待機
-ナイター 大村11R: 締切まで200分 → 待機
-ナイター 大村12R: 締切まで223分 → 待機
+直前情報ページ status_code=200 本文長=46682文字
+'展示タイム'という文字列が本文に含まれるか: False
+'チルト'という文字列が本文に含まれるか: True
+水面気象: {'wind': 0, 'wave': 1, 'weather': '曇り'}
+展示タイム取得件数: 6件（本来6件） 中身={1: 6.78, 2: 6.8, 3: 6.77, 4: 6.82, 5: 6.79, 6: 6.74}
+チルト取得件数: 6件（本来6件） 中身={1: -0.5, 2: -0.5, 3: 0.0, 4: -0.5, 5: -0.5, 6: -0.5}
+[save_entries] 6 entries saved
+3連単オッズ取得件数: 120件（本来120件）
+v2モデル(1着・2着・3着)を使用
+ナイター 下関9R: 集中度46.6% (本予想16/0R・残り25R・下限47%)
+単複記録 19 9R 1号艇 単1.0 複1.0 進入1  売上 賭け
+執事の本予想 下関9R: 本命水面(1号艇8R中5勝)
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator _BinMapper from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/runner/venv/lib/python3.14/site-packages/sklearn/base.py:525: InconsistentVersionWarning: Trying to unpickle estimator HistGradientBoostingClassifier from version 1.9.1 when using version 1.10.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+執事の本予想 下関9R: 一番の買い目1-2-6 確率14.2% 級A 本予想レースFalse
+似たレース 下関9R: 本命率50%
+🎯的中率重視 下関9R: 本命率50% 3連複 1=2=6(34%) / 1=4=6(20%)
+さん吉型 下関9R: 見送り(1着確率69% 期待値0.74)
+予想家会議 下関9R: 執事1-2-6 / みなも1-6-2 / 公式PC6-1-2 → 3連単 1-2-6 1-6-2 + 3連複 1=2=6
+コロガシ4点(紙上・比較): 前のレースの結果待ちなので 下関9R は見送り(次の本予想レースで)
+3着の押さえ v_3rd: 下関9R 1-2-4 / 1-6-4
+🎩 **執事の本予想** 下関9R(締切18:52)  自信A・🎯的中率重視(似たレースの本命率50%)
+【3連単】
+・鉄板 1-2-6 100円(6.4倍)
+・鉄板 1-6-2 100円(6.2倍)
+投資：200円(3連単200円) ※紙上
+【根拠】1号艇(A2・頭): 勝率2位・当地2位・モーター2位 / 6号艇(A1・相手): 勝率1位・当地1位・モーター1位・展示1位・展示ST1位(.03) / 2号艇(B1・相手): 目立つ数字なし / 風0m
+Discord response: 204 
+コロガシ: 下関9R は頭の艇の展示が3位なので見送り
+直線コロガシ: 下関9R 頭の艇の直線 2位
+直線コロガシ(紙上の試し): 下関9R は頭の艇の展示が3位なので見送り
+コロガシ(12/22までの全レース版・比較): 前のレースの結果待ちなので 下関9R は見送り(次の本予想レースで)
+夢コロガシ(12/22までの全レース版・比較): 前のレースの結果待ちなので 下関9R は見送り(次の本予想レースで)
+コロガシ(2戦目も3連単2点・比較): 前のレースの結果待ちなので 下関9R は見送り(次の本予想レースで)
+コロガシ(2戦目は流れの良い場だけ・比較): 下関9R は流れの条件に合わないので2戦目は見送り
+🎲 コロガシ(1戦目も3連複・比較) 丸亀8R ◎的中 1-2-4(170円) → 10,000円が17,000円に！ 1連チャン
+🎲 **コロガシ(1戦目も3連複・比較)(2戦目)** 下関9R(締切18:52)  元手17,000円
+・3連複 1=2=6 17,000円
+※2戦目。当たれば2連チャン成功！
+夢コロガシ: 下関9R は頭の艇の展示が3位なので見送り
+コロガシ(頭の展示1〜2位だけ・比較): 下関9R は頭の艇の展示が3位なので見送り
+夢コロガシ(頭の展示1〜2位だけ・比較): 下関9R は頭の艇の展示が3位なので見送り
+ナイター 丸亀9R: 締切まで13分 → 待機
+ナイター 大村4R: 締切まで18分 → 待機
+ナイター 桐生9R: 締切まで26分 → 待機
+ナイター 若松9R: 締切まで33分 → 待機
+ナイター 下関10R: 締切まで39分 → 待機
+ナイター 大村5R: 締切まで45分 → 待機
+ナイター 丸亀10R: 締切まで51分 → 待機
+ナイター 桐生10R: 締切まで57分 → 待機
+ナイター 若松10R: 締切まで64分 → 待機
+ナイター 大村6R: 締切まで71分 → 待機
+ナイター 下関11R: 締切まで77分 → 待機
+ナイター 丸亀11R: 締切まで83分 → 待機
+ナイター 桐生11R: 締切まで88分 → 待機
+ナイター 若松11R: 締切まで93分 → 待機
+ナイター 大村7R: 締切まで100分 → 待機
+ナイター 下関12R: 締切まで106分 → 待機
+ナイター 丸亀12R: 締切まで111分 → 待機
+ナイター 桐生12R: 締切まで116分 → 待機
+ナイター 若松12R: 締切まで120分 → 待機
+ナイター 大村8R: 締切まで128分 → 待機
+ナイター 大村9R: 締切まで151分 → 待機
+ナイター 大村10R: 締切まで174分 → 待機
+ナイター 大村11R: 締切まで197分 → 待機
+ナイター 大村12R: 締切まで220分 → 待機

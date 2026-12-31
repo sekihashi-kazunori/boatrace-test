@@ -1,18 +1,20 @@
 {
- "bank": 10000,
- "chain": 0,
+ "bank": 17000,
+ "chain": 1,
  "pending": {
-  "stadium_code": "15",
-  "race_number": 8,
-  "name": "丸亀",
+  "stadium_code": "19",
+  "race_number": 9,
+  "name": "下関",
   "alloc": [
    [
-    "1=2=4",
-    10000
+    "1=2=6",
+    17000
    ]
   ],
-  "stake": 10000,
-  "chain_races": [],
+  "stake": 17000,
+  "chain_races": [
+   "丸亀8R"
+  ],
   "date": "2026-12-31"
  },
  "log": [
@@ -83,5 +85,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "丸亀8R"
+ ]
 }
