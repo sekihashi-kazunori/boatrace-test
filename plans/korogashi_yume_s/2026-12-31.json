@@ -1,23 +1,15 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": {
-  "stadium_code": "23",
-  "race_number": 3,
-  "name": "唐津",
-  "alloc": [
-   [
-    "1-4-2",
-    7600
+ "pending": null,
+ "log": [
+  {
+   "result": "失敗",
+   "races": [
+    "唐津3R"
    ],
-   [
-    "1-2-4",
-    2400
-   ]
-  ],
-  "stake": 10000,
-  "chain_races": [],
-  "date": "2026-12-31"
- },
- "log": []
+   "final": 0
+  }
+ ],
+ "chain_races": []
 }

@@ -2,12 +2,12 @@
  "bank": 10000,
  "chain": 0,
  "pending": {
-  "stadium_code": "23",
-  "race_number": 3,
-  "name": "唐津",
+  "stadium_code": "08",
+  "race_number": 1,
+  "name": "常滑",
   "alloc": [
    [
-    "1=2=4",
+    "1=4=5",
     10000
    ]
   ],
@@ -21,6 +21,13 @@
    "races": [
     "唐津1R",
     "唐津2R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "唐津3R"
    ],
    "final": 0
   }

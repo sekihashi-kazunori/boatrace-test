@@ -1,7 +1,22 @@
 {
  "bank": 30780,
  "chain": 1,
- "pending": null,
+ "pending": {
+  "stadium_code": "08",
+  "race_number": 1,
+  "name": "常滑",
+  "alloc": [
+   [
+    "1=4=5",
+    30700
+   ]
+  ],
+  "stake": 30700,
+  "chain_races": [
+   "唐津1R"
+  ],
+  "date": "2026-12-31"
+ },
  "log": [],
  "chain_races": [
   "唐津1R"

@@ -1,30 +1,18 @@
 {
- "bank": 25840,
- "chain": 1,
- "pending": {
-  "stadium_code": "23",
-  "race_number": 3,
-  "name": "唐津",
-  "alloc": [
-   [
-    "1-4-2",
-    19700
+ "bank": 10000,
+ "chain": 0,
+ "pending": null,
+ "log": [
+  {
+   "result": "失敗",
+   "races": [
+    "下関10R",
+    "唐津3R"
    ],
-   [
-    "1-2-4",
-    6100
-   ]
-  ],
-  "stake": 25800,
-  "chain_races": [
-   "下関10R"
-  ],
-  "date": "2026-12-31"
- },
- "log": [],
- "chain_races": [
-  "下関10R"
+   "final": 0
+  }
  ],
+ "chain_races": [],
  "carried_from": "2026-12-30",
  "carried_chain": 1
 }
