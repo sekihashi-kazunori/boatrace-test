@@ -1,7 +1,22 @@
 {
  "bank": 21120,
  "chain": 1,
- "pending": null,
+ "pending": {
+  "stadium_code": "19",
+  "race_number": 5,
+  "name": "下関",
+  "alloc": [
+   [
+    "1=2=4",
+    21100
+   ]
+  ],
+  "stake": 21100,
+  "chain_races": [
+   "唐津10R"
+  ],
+  "date": "2026-12-31"
+ },
  "log": [
   {
    "result": "失敗",
