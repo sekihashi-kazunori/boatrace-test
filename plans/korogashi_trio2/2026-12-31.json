@@ -1,20 +1,18 @@
 {
- "bank": 17000,
- "chain": 1,
+ "bank": 10000,
+ "chain": 0,
  "pending": {
-  "stadium_code": "19",
-  "race_number": 9,
-  "name": "下関",
+  "stadium_code": "24",
+  "race_number": 5,
+  "name": "大村",
   "alloc": [
    [
-    "1=2=6",
-    17000
+    "1=2=4",
+    10000
    ]
   ],
-  "stake": 17000,
-  "chain_races": [
-   "丸亀8R"
-  ],
+  "stake": 10000,
+  "chain_races": [],
   "date": "2026-12-31"
  },
  "log": [
@@ -83,9 +81,15 @@
     "桐生7R"
    ],
    "final": 0
+  },
+  {
+   "result": "成功",
+   "races": [
+    "丸亀8R",
+    "下関9R"
+   ],
+   "final": 39100
   }
  ],
- "chain_races": [
-  "丸亀8R"
- ]
+ "chain_races": []
 }
