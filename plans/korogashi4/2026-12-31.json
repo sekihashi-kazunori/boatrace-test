@@ -1,34 +1,7 @@
 {
- "bank": 29000,
- "chain": 1,
- "pending": {
-  "stadium_code": "24",
-  "race_number": 5,
-  "name": "大村",
-  "alloc": [
-   [
-    "1-4-6",
-    7300
-   ],
-   [
-    "1-2-4",
-    7300
-   ],
-   [
-    "1-4-2",
-    7200
-   ],
-   [
-    "1-2-6",
-    7200
-   ]
-  ],
-  "stake": 29000,
-  "chain_races": [
-   "大村4R"
-  ],
-  "date": "2026-12-31"
- },
+ "bank": 10000,
+ "chain": 0,
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -97,9 +70,15 @@
     "若松8R"
    ],
    "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "大村4R",
+    "大村5R"
+   ],
+   "final": 0
   }
  ],
- "chain_races": [
-  "大村4R"
- ]
+ "chain_races": []
 }
