@@ -1,24 +1,7 @@
 {
  "bank": 10000,
  "chain": 0,
- "pending": {
-  "stadium_code": "19",
-  "race_number": 12,
-  "name": "下関",
-  "alloc": [
-   [
-    "1-2-4",
-    7400
-   ],
-   [
-    "1-4-2",
-    2600
-   ]
-  ],
-  "stake": 10000,
-  "chain_races": [],
-  "date": "2027-01-01"
- },
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -59,6 +42,13 @@
    "result": "失敗",
    "races": [
     "下関11R"
+   ],
+   "final": 0
+  },
+  {
+   "result": "失敗",
+   "races": [
+    "下関12R"
    ],
    "final": 0
   }
