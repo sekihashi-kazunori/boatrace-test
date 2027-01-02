@@ -227,6 +227,11 @@ def run_session(
     )
 
     if plan_only:
+        # 2027-01-02: 開催場があるのに候補0R(出走表がまだ出ていない深夜など)の時は保存しない。
+        # 空のファイルが残ると見張りが当日の厳選を飛ばし、そのセッションの本予想が全滅する。
+        if not race_candidates and stadium_codes:
+            print(f"開催{len(stadium_codes)}場なのに候補0R → 厳選を保存しない(後で取り直す)")
+            return
         save_plan(target_date, session_name, selected, race_candidates, gen_keys)
         # 2026-10-14: 江戸川・津は検証扱いになったため、セッション開始時の案内はDiscordに流さない
         notify_console(f"【{session_name_ja}】江戸川・津の対象 {len(selected)}R")

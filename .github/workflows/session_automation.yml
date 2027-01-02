@@ -65,7 +65,15 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
 
-        run: python -u -m src.pipeline.session_pipeline --session ${{ steps.vars.outputs.session }}
+        # 2027-01-02: GitHubの定時起動が9時間遅れ(1/1 15:30の nighter が 1/2 0:16 に起動)、日付をまたいで
+        # 「1/2 のナイター厳選」を0Rで保存 → 見張りが「もう有る」と厳選を飛ばし、1/2 のナイター本予想が全滅した。
+        # 定時起動が日本時間0:00〜5:59に走った時は厳選しない(見張りが当日に厳選する)。
+        run: |
+          H=$(TZ=Asia/Tokyo date +%H)
+          if [ "${{ github.event_name }}" = "schedule" ] && (( 10#$H < 6 )); then
+            echo "定時起動が日付をまたいで遅れたため厳選しない (JST ${H}時)"; exit 0
+          fi
+          python -u -m src.pipeline.session_pipeline --session ${{ steps.vars.outputs.session }}
 
       - name: tenji-go saishuu yosou
         if: steps.vars.outputs.action == 'final'
