@@ -1,24 +1,7 @@
 {
- "bank": 10000,
- "chain": 0,
- "pending": {
-  "stadium_code": "12",
-  "race_number": 1,
-  "name": "住之江",
-  "alloc": [
-   [
-    "1-2-4",
-    5800
-   ],
-   [
-    "1-4-2",
-    4200
-   ]
-  ],
-  "stake": 10000,
-  "chain_races": [],
-  "date": "2027-01-02"
- },
+ "bank": 40740,
+ "chain": 1,
+ "pending": null,
  "log": [
   {
    "result": "失敗",
@@ -42,5 +25,7 @@
    "final": 0
   }
  ],
- "chain_races": []
+ "chain_races": [
+  "住之江1R"
+ ]
 }
